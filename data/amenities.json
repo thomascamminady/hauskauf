@@ -270,7 +270,7 @@
     "name": "Adler-Apotheke"
    },
    "doctors_1km": 48,
-   "cafes_restaurants_1km": 91,
+   "cafes_restaurants_1km": 90,
    "rail": {
     "m": 92,
     "name": "Weberstraße"
@@ -393,7 +393,7 @@
     "name": "Burg-Apotheke Endenich"
    },
    "doctors_1km": 5,
-   "cafes_restaurants_1km": 19,
+   "cafes_restaurants_1km": 18,
    "rail": {
     "m": 1111,
     "name": "Bonn-Endenich Nord"
@@ -1222,5 +1222,5 @@
    "godesberg_km": 12.2
   }
  },
- "source": "OpenStreetMap via Overpass API (© OpenStreetMap contributors, ODbL). Distances are straight-line from the approximate district centre, read 2026-11-16."
+ "source": "OpenStreetMap via Overpass API (© OpenStreetMap contributors, ODbL). Distances are straight-line from the approximate district centre, read 2026-12-02."
 }
