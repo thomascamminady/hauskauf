@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "runs": [
   {
    "date": "2026-11-15",
@@ -333,6 +333,22 @@
    "requests": 16,
    "offers": 11,
    "errors": []
+  },
+  {
+   "date": "2026-12-04",
+   "source": "immowelt",
+   "ok": true,
+   "requests": 87,
+   "offers": 396,
+   "errors": []
+  },
+  {
+   "date": "2026-12-04",
+   "source": "ohnemakler",
+   "ok": true,
+   "requests": 16,
+   "offers": 11,
+   "errors": []
   }
  ],
  "offers": {
@@ -352,7 +368,7 @@
    "image": "https://mms.immowelt.de/c/0/3/c/c03c74fd-16c0-46bf-996d-47390dc41273.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -380,7 +396,7 @@
    "image": "https://mms.immowelt.de/9/d/a/9/9da9942b-f9a9-481d-a5b6-c49d6c538363.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -407,7 +423,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -432,7 +448,7 @@
    "image": "https://mms.immowelt.de/6/8/8/d/688dd3c8-1ae4-46a9-94a5-0ca31fbbaa53.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -485,7 +501,7 @@
    "image": "https://mms.immowelt.de/5/5/b/e/55bebdda-31e3-4bb1-b860-680fa3c8d5d9.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -511,7 +527,7 @@
    "image": "https://mms.immowelt.de/8/f/d/6/8fd6a78e-78bc-4a9f-94da-b7422d5cc08f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -533,12 +549,38 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
      "2026-11-23",
      625000
+    ]
+   ]
+  },
+  "immowelt:035d98d3-f0ff-4c3b-a4b8-c446f7ff6d2c": {
+   "source": "immowelt",
+   "source_id": "035d98d3-f0ff-4c3b-a4b8-c446f7ff6d2c",
+   "url": "https://www.immowelt.de/expose/035d98d3-f0ff-4c3b-a4b8-c446f7ff6d2c",
+   "kind": "house",
+   "title": "Mehrfamilienhaus · als Kapitalanlage geeignet",
+   "price": 735000,
+   "size_m2": 243.8,
+   "rooms": 9.0,
+   "zip": "53229",
+   "district": "Holzlar",
+   "plot_m2": 732.0,
+   "energy_class": "D",
+   "image": "https://mms.immowelt.de/2/8/4/6/2846fcfb-da23-459c-85fd-4f7eae91f6ac.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     735000
     ]
    ]
   },
@@ -612,7 +654,7 @@
    "image": "https://mms.immowelt.de/3/0/8/9/3089eb52-b4c1-4bec-8ef0-14f3bc65a1ca.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -638,7 +680,7 @@
    "image": "https://mms.immowelt.de/5/2/6/f/526ffe80-d8d4-459c-880f-9a7ba3733781.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -694,7 +736,7 @@
    "image": "https://mms.immowelt.de/4/2/3/d/423d76c7-e22d-4e17-ac7a-6c29afe851f6.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -720,7 +762,7 @@
    "image": "https://mms.immowelt.de/2/1/f/0/21f0c0d8-59b9-4873-b715-97fb7cf74279.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -746,7 +788,7 @@
    "image": "https://mms.immowelt.de/0/e/c/c/0ecc51fe-e9ae-4272-b418-cb00f1612ffc.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -772,7 +814,7 @@
    "image": "https://mms.immowelt.de/d/c/8/c/dc8c62dd-883c-447d-a998-9b73a4c2dcdd.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -785,6 +827,35 @@
     ]
    ],
    "new_build": false
+  },
+  "immowelt:076530a2-4c1b-43bc-a444-329bb3d4a04e": {
+   "source": "immowelt",
+   "source_id": "076530a2-4c1b-43bc-a444-329bb3d4a04e",
+   "url": "https://www.immowelt.de/expose/076530a2-4c1b-43bc-a444-329bb3d4a04e",
+   "kind": "house",
+   "title": "Einfamilienhaus",
+   "price": 680000,
+   "size_m2": 146.0,
+   "rooms": 6.5,
+   "zip": "53177",
+   "district": "Schweinheim",
+   "plot_m2": 828.0,
+   "energy_class": "B",
+   "image": "https://mms.immowelt.de/9/3/6/c/936cb56a-441a-4106-9554-e59d2874d8a7.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     680000
+    ]
+   ],
+   "same_as": [
+    "kleinanzeigen:3383396471"
+   ]
   },
   "immowelt:07a8e0da-f4c5-41ca-8deb-d391c9b70e86": {
    "source": "immowelt",
@@ -802,7 +873,7 @@
    "image": "https://mms.immowelt.de/a/9/b/d/a9bdda00-7ab1-4ef9-8a6d-b94b7691f45c.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -828,7 +899,7 @@
    "image": "https://mms.immowelt.de/f/7/5/1/f751ff47-2f42-4af9-a0ee-0755961fe8f3.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -858,7 +929,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -883,7 +954,7 @@
    "image": "https://mms.immowelt.de/f/1/b/3/f1b34dbb-37d9-4155-a111-b8c75edd5ebc.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -909,7 +980,7 @@
    "image": "https://mms.immowelt.de/7/2/7/3/727318f2-dd9a-437c-9238-1f50105066b1.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -935,7 +1006,7 @@
    "image": "https://mms.immowelt.de/7/c/0/5/7c050a21-c50a-468e-a676-f2171bdcb9d4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -988,7 +1059,7 @@
    "image": "https://mms.immowelt.de/5/3/5/e/535ef83b-5794-4ab9-a98b-3bdeb19e32b6.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -1010,7 +1081,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1036,12 +1107,38 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
      "2026-11-25",
      274000
+    ]
+   ]
+  },
+  "immowelt:0b7b2487-6f31-446e-9d34-13e1b8ee8307": {
+   "source": "immowelt",
+   "source_id": "0b7b2487-6f31-446e-9d34-13e1b8ee8307",
+   "url": "https://www.immowelt.de/expose/0b7b2487-6f31-446e-9d34-13e1b8ee8307",
+   "kind": "house",
+   "title": "Reihenmittelhaus",
+   "price": 410000,
+   "size_m2": 200.0,
+   "rooms": 6.5,
+   "zip": "53117",
+   "district": null,
+   "plot_m2": 220.0,
+   "energy_class": "E",
+   "image": "https://mms.immowelt.de/9/4/9/f/949fd575-3525-49bf-bb78-9437eecc2eba.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     410000
     ]
    ]
   },
@@ -1061,7 +1158,7 @@
    "image": "https://mms.immowelt.de/0/8/3/8/0838c621-7698-47b8-b513-fc39fa1f639c.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1087,7 +1184,7 @@
    "image": "https://mms.immowelt.de/0/f/7/6/0f76c175-a2b4-4110-9027-a53210906548.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1116,7 +1213,7 @@
    "image": "https://mms.immowelt.de/9/c/3/4/9c34df40-9c8c-43cd-932e-e30d84c4687a.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1142,7 +1239,7 @@
    "image": "https://mms.immowelt.de/8/d/d/b/8ddbaf05-678a-4249-9987-bf42766a810c.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1169,7 +1266,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1194,7 +1291,7 @@
    "image": "https://mms.immowelt.de/9/c/1/7/9c17d3a2-1d85-4da1-affd-fc4b9db96a0c.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1223,7 +1320,7 @@
    "image": "https://mms.immowelt.de/8/f/5/f/8f5f4382-0007-4d2b-9eee-1053b1b557c1.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1256,7 +1353,7 @@
    "image": "https://mms.immowelt.de/5/9/1/b/591bfb08-59f3-490b-895d-c3af6f40ea4e.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -1278,7 +1375,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1287,7 +1384,7 @@
     ]
    ],
    "same_as": [
-    "immowelt:5309427e-32f1-4045-b6d2-79f32a6f58cc",
+    "immowelt:c2c6c35c-1a19-43ac-9548-c28f06c595d4",
     "kleinanzeigen:3582780473"
    ]
   },
@@ -1307,7 +1404,7 @@
    "image": "https://mms.immowelt.de/f/7/f/b/f7fb3b55-5d58-44f8-9003-3448d261ff22.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1318,6 +1415,61 @@
    "new_build": false,
    "same_as": [
     "kleinanzeigen:3487917248"
+   ]
+  },
+  "immowelt:125008d3-5b68-4196-b375-a5b299df9e8d": {
+   "source": "immowelt",
+   "source_id": "125008d3-5b68-4196-b375-a5b299df9e8d",
+   "url": "https://www.immowelt.de/expose/125008d3-5b68-4196-b375-a5b299df9e8d",
+   "kind": "house",
+   "title": "Mehrfamilienhaus",
+   "price": 650000,
+   "size_m2": 188.6,
+   "rooms": 5.0,
+   "zip": "53119",
+   "district": "Zentrum",
+   "plot_m2": 213.8,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/f/d/a/c/fdac7781-771c-410a-a6b7-ed7de02ed5b5.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     650000
+    ]
+   ],
+   "same_as": [
+    "immowelt:2ebdb2ce-7bc4-453d-8b70-0afd2df322d6"
+   ]
+  },
+  "immowelt:12eafc5d-60e1-4bef-86e4-b390721fab58": {
+   "source": "immowelt",
+   "source_id": "12eafc5d-60e1-4bef-86e4-b390721fab58",
+   "url": "https://www.immowelt.de/expose/12eafc5d-60e1-4bef-86e4-b390721fab58",
+   "kind": "house",
+   "title": "Einfamilienhaus",
+   "price": 1347000,
+   "size_m2": 284.0,
+   "rooms": 5.0,
+   "zip": "53177",
+   "district": "Schweinheim",
+   "plot_m2": 971.0,
+   "energy_class": "D",
+   "image": "https://mms.immowelt.de/d/e/e/6/dee66797-12c4-4663-b2bd-271987787a4c.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     1347000
+    ]
    ]
   },
   "immowelt:132931cc-22ba-43e3-9a50-601f6953c062": {
@@ -1346,6 +1498,36 @@
    ],
    "new_build": false,
    "gone": "2026-12-01"
+  },
+  "immowelt:1354facd-de72-4423-8529-8067b026885f": {
+   "source": "immowelt",
+   "source_id": "1354facd-de72-4423-8529-8067b026885f",
+   "url": "https://www.immowelt.de/expose/1354facd-de72-4423-8529-8067b026885f",
+   "kind": "flat",
+   "title": "Wohnung",
+   "price": 360000,
+   "size_m2": 103.2,
+   "rooms": null,
+   "zip": "53127",
+   "district": "Ippendorf",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/8/1/d/8/81d8ece2-c31d-484d-a93c-4c2c50960bd2.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     360000
+    ]
+   ],
+   "same_as": [
+    "immowelt:1955f052-d8d9-4166-ba19-2aab7dba4d07",
+    "kleinanzeigen:3582780473"
+   ]
   },
   "immowelt:13778886-1d8b-4958-a832-3fdc5737ad1a": {
    "source": "immowelt",
@@ -1390,7 +1572,7 @@
    "image": "https://mms.immowelt.de/d/0/8/4/d084790a-43e6-4c76-842f-b0aefe9b4d70.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1444,13 +1626,42 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
      "2026-11-23",
      749000
     ]
+   ]
+  },
+  "immowelt:1515d4d5-d200-470f-bf71-d61d83c05104": {
+   "source": "immowelt",
+   "source_id": "1515d4d5-d200-470f-bf71-d61d83c05104",
+   "url": "https://www.immowelt.de/expose/1515d4d5-d200-470f-bf71-d61d83c05104",
+   "kind": "house",
+   "title": "Mehrfamilienhaus",
+   "price": 970000,
+   "size_m2": 590.9,
+   "rooms": null,
+   "zip": "53123",
+   "district": "Duisdorf",
+   "plot_m2": 590.9,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/6/6/5/c/665cfeac-e98c-4015-9c3a-2fb2cdba0664.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     970000
+    ]
+   ],
+   "same_as": [
+    "immowelt:9db1f7d3-4eee-41e1-9eac-728e840dba31"
    ]
   },
   "immowelt:1575114d-b78d-4706-933c-b32a98bf74d0": {
@@ -1496,7 +1707,7 @@
    "image": "https://mms.immowelt.de/9/d/4/5/9d453922-4eb2-4381-841f-8eff652d152f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1522,7 +1733,7 @@
    "image": "https://mms.immowelt.de/3/5/a/9/35a9e87b-a75b-4123-bf8e-511c2a82c749.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1633,7 +1844,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1643,6 +1854,32 @@
    ],
    "same_as": [
     "kleinanzeigen:3577061948"
+   ]
+  },
+  "immowelt:17385c14-4a4c-484e-a9b8-767ddfb5a34a": {
+   "source": "immowelt",
+   "source_id": "17385c14-4a4c-484e-a9b8-767ddfb5a34a",
+   "url": "https://www.immowelt.de/expose/17385c14-4a4c-484e-a9b8-767ddfb5a34a",
+   "kind": "house",
+   "title": "Einfamilienhaus · provisionsfrei",
+   "price": 1040000,
+   "size_m2": 245.0,
+   "rooms": 8.0,
+   "zip": "53173",
+   "district": "Plittersdorf",
+   "plot_m2": 504.0,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/b/9/2/b/b92b321a-8bd8-4e71-afdc-c3033f4f6a57.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     1040000
+    ]
    ]
   },
   "immowelt:17b8d2f2-a853-40bd-8e18-e1407e9733ac": {
@@ -1661,7 +1898,7 @@
    "image": "https://mms.immowelt.de/9/5/3/7/95375134-5d43-4144-bc77-54de4c49a6d9.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1714,7 +1951,7 @@
    "image": "https://mms.immowelt.de/b/d/d/d/bddda9a3-61d4-4594-b539-7e66cefdbc1b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1741,7 +1978,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1750,6 +1987,7 @@
     ]
    ],
    "same_as": [
+    "immowelt:1354facd-de72-4423-8529-8067b026885f",
     "kleinanzeigen:3582780473"
    ]
   },
@@ -1796,7 +2034,7 @@
    "image": "https://mms.immowelt.de/c/2/3/4/c23485db-c8e1-4921-bedc-7404d2c69ec5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1876,7 +2114,7 @@
    "image": "https://mms.immowelt.de/b/8/2/8/b82820c0-0c8f-4e4c-8ef3-9a1ce229e225.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1903,7 +2141,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -1931,7 +2169,7 @@
    "image": "https://mms.immowelt.de/3/2/5/b/325b700d-ce41-4681-93ac-b1751f0384bf.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2011,7 +2249,7 @@
    "image": "https://mms.immowelt.de/e/e/e/7/eee74a30-3cee-487f-8140-16fbaa988542.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2092,7 +2330,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2118,7 +2356,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2145,7 +2383,7 @@
    "image": "https://mms.immowelt.de/a/4/7/8/a478cef3-37aa-4e6d-8421-307c8d4ccac5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2171,7 +2409,7 @@
    "image": "https://mms.immowelt.de/5/6/0/f/560f115e-0ee0-4d83-b672-f229c375c0d5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2198,14 +2436,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      210000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-04"
   },
   "immowelt:24684b76-ea04-4f80-aede-5af218728952": {
    "source": "immowelt",
@@ -2251,7 +2490,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2260,7 +2499,6 @@
     ]
    ],
    "same_as": [
-    "immowelt:eef2560a-e400-4b8c-ad40-46fffd1b4cdd",
     "kleinanzeigen:3584445890"
    ]
   },
@@ -2280,7 +2518,7 @@
    "image": "https://mms.immowelt.de/5/0/e/b/50eb4561-0d03-4f41-b301-4c19f3ae6fb9.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2309,7 +2547,7 @@
    "image": "https://mms.immowelt.de/e/c/e/0/ece0ce66-017c-41d6-82bd-08a0be60dfea.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2339,7 +2577,7 @@
    "image": "https://mms.immowelt.de/d/b/f/e/dbfeb9a1-15b7-46cc-a213-06785ba7938e.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2396,7 +2634,7 @@
    "image": "https://mms.immowelt.de/0/8/4/f/084f4268-52aa-4217-b12a-6a5dab79e9f4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2422,7 +2660,7 @@
    "image": "https://mms.immowelt.de/4/2/6/8/4268ea8f-ae94-4e9c-86a1-b2434af8ee5e.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2448,7 +2686,7 @@
    "image": "https://mms.immowelt.de/1/0/a/f/10afbddf-a993-4f5c-9495-17694c26d329.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2478,7 +2716,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2531,7 +2769,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2559,7 +2797,7 @@
    "image": "https://mms.immowelt.de/f/7/e/0/f7e0f69a-60fe-4923-b11c-584a8e9ce9e0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2666,7 +2904,7 @@
    "image": "https://mms.immowelt.de/e/1/6/0/e16052d6-ff43-43ff-b395-e230f711f9c4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2693,7 +2931,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2745,7 +2983,7 @@
    "image": "https://mms.immowelt.de/9/9/b/3/99b3c4cc-41b7-43b1-a283-18c0b3037f80.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2799,14 +3037,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      1490000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-04"
   },
   "immowelt:2a9db2b9-7790-443c-92eb-bb41688b1829": {
    "source": "immowelt",
@@ -2824,7 +3063,7 @@
    "image": "https://mms.immowelt.de/4/e/3/4/4e340829-0641-43be-aa5d-d309d28a9f93.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2907,7 +3146,7 @@
    "image": "https://mms.immowelt.de/b/b/d/1/bbd1a5d6-78df-4e7a-a021-9bcd5d9dd0d7.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2935,16 +3174,14 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      650000
     ]
    ],
-   "same_as": [
-    "immowelt:e6b755ec-b7d2-40ca-8512-392659ba5733"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:2d5c963b-7e8b-4210-97ff-3671510e745b": {
    "source": "immowelt",
@@ -2962,7 +3199,7 @@
    "image": "https://mms.immowelt.de/f/f/9/f/ff9f6124-0481-45f8-88a7-236a9d9c0834.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -2992,7 +3229,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3021,13 +3258,16 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
      "2026-12-01",
      650000
     ]
+   ],
+   "same_as": [
+    "immowelt:125008d3-5b68-4196-b375-a5b299df9e8d"
    ]
   },
   "immowelt:2ec4b5b6-a06c-4664-8a77-8b376bfad311": {
@@ -3046,7 +3286,7 @@
    "image": "https://mms.immowelt.de/b/3/3/0/b330a0e1-fe93-4c2a-a50a-8c92d6df80bf.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3129,7 +3369,7 @@
    "image": "https://mms.immowelt.de/8/7/7/7/877790d3-1a20-4865-800b-a9ca446a49c5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3156,7 +3396,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3181,7 +3421,7 @@
    "image": "https://mms.immowelt.de/1/1/1/3/11130db2-a7e4-4161-bb35-5a5ea8e51c46.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3207,7 +3447,7 @@
    "image": "https://mms.immowelt.de/4/3/d/4/43d49e2d-de06-4aea-b390-6d011b966045.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3233,7 +3473,7 @@
    "image": "https://mms.immowelt.de/4/5/9/d/459dd621-9a49-4d79-bc62-2c24035df67d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3263,14 +3503,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      749000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-04"
   },
   "immowelt:324aa8e6-9bfb-475e-9b2b-d130aa262f8d": {
    "source": "immowelt",
@@ -3288,7 +3529,7 @@
    "image": "https://mms.immowelt.de/7/5/8/a/758a98b9-aa1a-4f3e-b16c-1d708b2154c2.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3314,7 +3555,7 @@
    "image": "https://mms.immowelt.de/0/b/d/8/0bd8ed78-9d23-4cee-9993-3c9404d3cb25.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3340,7 +3581,7 @@
    "image": "https://mms.immowelt.de/b/3/f/2/b3f2306e-8cd1-4f5e-84b8-b33490ac9c87.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3366,7 +3607,7 @@
    "image": "https://mms.immowelt.de/b/1/0/3/b1030e75-c096-4fa1-98d9-4f02123f486a.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3395,7 +3636,7 @@
    "image": "https://mms.immowelt.de/6/b/4/a/6b4a693f-2552-4614-b173-83b7bb595589.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3423,17 +3664,14 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      370000
     ]
    ],
-   "same_as": [
-    "immowelt:77e6ed4c-06b9-4790-b953-e8226bd43f8d",
-    "kleinanzeigen:3584452356"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:3570b884-db86-4518-83ed-ac66a00ef0d6": {
    "source": "immowelt",
@@ -3451,7 +3689,7 @@
    "image": "https://mms.immowelt.de/5/0/1/2/5012acf2-bce2-4012-be05-553437a18223.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3480,7 +3718,7 @@
    "image": "https://mms.immowelt.de/7/b/d/f/7bdf358e-c939-43e1-8fcc-8f0fd9aff2a9.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3496,7 +3734,7 @@
    "url": "https://www.immowelt.de/expose/374ac69f-32b4-4955-b5d5-22bef31bf48d",
    "kind": "house",
    "title": "Doppelhaushälfte",
-   "price": null,
+   "price": 1150000,
    "size_m2": 252.0,
    "rooms": 8.0,
    "zip": "53229",
@@ -3506,7 +3744,7 @@
    "image": "https://mms.immowelt.de/1/8/2/b/182b998f-eb1b-467f-981a-4133b0f63b8a.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -3527,7 +3765,7 @@
    "image": "https://mms.immowelt.de/d/d/d/6/ddd638a9-5ea0-49b2-b46c-2feb672c9230.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3553,7 +3791,7 @@
    "image": "https://mms.immowelt.de/7/a/7/8/7a78ed6f-aa53-42c2-b5f2-d050d0ae8f1d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3609,7 +3847,7 @@
    "image": "https://mms.immowelt.de/4/a/f/f/4afff04d-a52b-4d30-9fec-c6a0a37e8e78.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3638,7 +3876,7 @@
    "image": "https://mms.immowelt.de/a/d/b/b/adbbccc7-498b-473d-8189-854f97d659bf.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3668,7 +3906,7 @@
    "image": "https://mms.immowelt.de/5/e/1/0/5e10d7c2-07cf-4728-bc0b-d324ca816480.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3694,7 +3932,7 @@
    "image": "https://mms.immowelt.de/5/b/1/e/5b1ec0cf-dddd-43a3-ac84-0ec7be83c5d4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3721,7 +3959,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3747,7 +3985,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3772,7 +4010,7 @@
    "image": "https://mms.immowelt.de/d/f/a/9/dfa9cc60-66e3-458f-8e73-5de83a669b0f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3802,7 +4040,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -3810,9 +4048,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3520899073"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:3e0fd0c8-a4b7-4325-aa8e-17478c1ece7c": {
    "source": "immowelt",
@@ -3831,7 +4067,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3856,7 +4092,7 @@
    "image": "https://mms.immowelt.de/4/4/6/9/4469b7b2-ea75-4a0d-97cf-b9d33e13f6fd.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3882,7 +4118,7 @@
    "image": "https://mms.immowelt.de/5/1/9/8/5198e4ae-9b3d-44ea-a5a3-3102dd92bbc0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3938,7 +4174,7 @@
    "image": "https://mms.immowelt.de/c/d/6/e/cd6e19ee-2cd1-4b64-b0d9-080cc76e683a.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -3997,8 +4233,8 @@
    "image": "https://mms.immowelt.de/d/d/5/b/dd5b0f52-e879-4471-8e66-1efb122e0b56.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-17",
-   "active": false,
+   "last_seen": "2026-12-04",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -4006,7 +4242,37 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-04",
+   "same_as": [
+    "kleinanzeigen:3566321893"
+   ]
+  },
+  "immowelt:428722bb-5be5-4513-9c67-c7a2e5775d16": {
+   "source": "immowelt",
+   "source_id": "428722bb-5be5-4513-9c67-c7a2e5775d16",
+   "url": "https://www.immowelt.de/expose/428722bb-5be5-4513-9c67-c7a2e5775d16",
+   "kind": "house",
+   "title": "Einfamilienhaus · provisionsfrei",
+   "price": 398000,
+   "size_m2": 102.0,
+   "rooms": 3.0,
+   "zip": "53225",
+   "district": "Beuel-Mitte",
+   "plot_m2": 359.0,
+   "energy_class": "G",
+   "image": "https://mms.immowelt.de/9/a/e/2/9ae28116-42b4-420e-a46f-05a10b1c37f9.png?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     398000
+    ]
+   ]
   },
   "immowelt:42893506-c627-457f-bfa7-9d3b21846379": {
    "source": "immowelt",
@@ -4025,7 +4291,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4053,7 +4319,7 @@
    "image": "https://mms.immowelt.de/8/b/2/a/8b2a66d1-bc76-4416-bb46-122212f9e1db.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4079,7 +4345,7 @@
    "image": "https://mms.immowelt.de/e/4/e/a/e4ead0b1-21b1-4b1c-9927-27a33de08ff1.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4105,7 +4371,7 @@
    "image": "https://mms.immowelt.de/4/2/0/5/42056adb-66d5-47b3-9ef0-9af133ac73a5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4132,7 +4398,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4158,14 +4424,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      295000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-04"
   },
   "immowelt:464d30f7-38dc-49bc-8dc4-6d4b88b7aee0": {
    "source": "immowelt",
@@ -4183,7 +4450,7 @@
    "image": "https://mms.immowelt.de/b/c/5/2/bc526cda-5d7b-4582-bb61-4f126160b134.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -4204,7 +4471,7 @@
    "image": "https://mms.immowelt.de/4/b/e/f/4bef2478-c1f7-48f3-86c5-11c95c85c6f5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4259,7 +4526,7 @@
    "image": "https://mms.immowelt.de/b/6/c/5/b6c562cf-4ee9-4121-b7af-7b4f5b5e18fa.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4320,7 +4587,7 @@
    "image": "https://mms.immowelt.de/3/b/8/7/3b87376e-9a34-4441-950e-11095393cc69.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4350,7 +4617,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4375,7 +4642,7 @@
    "image": "https://mms.immowelt.de/4/b/e/9/4be9c813-df11-4a98-8c95-6dce3372c1f1.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4445,7 +4712,7 @@
    "image": "https://mms.immowelt.de/7/0/9/9/7099f19f-139e-4c0f-9e8b-52d5380e9647.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4471,7 +4738,7 @@
    "image": "https://mms.immowelt.de/3/b/2/e/3b2ef3a8-d342-489e-8575-8557714317d8.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4500,7 +4767,7 @@
    "image": "https://mms.immowelt.de/3/6/e/1/36e1dbd0-0ff8-487b-a7bd-bfb87074a920.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4509,6 +4776,32 @@
     ]
    ],
    "new_build": false
+  },
+  "immowelt:4af879ac-8860-4b34-9c2b-6124ad292228": {
+   "source": "immowelt",
+   "source_id": "4af879ac-8860-4b34-9c2b-6124ad292228",
+   "url": "https://www.immowelt.de/expose/4af879ac-8860-4b34-9c2b-6124ad292228",
+   "kind": "flat",
+   "title": "Wohnung",
+   "price": 269000,
+   "size_m2": 7600.0,
+   "rooms": 3.0,
+   "zip": "53179",
+   "district": "Mehlem",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/e/4/a/7/e4a7c31e-6e4b-46b3-a7dc-30fc195ee110.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     269000
+    ]
+   ]
   },
   "immowelt:4b197168-378f-4730-be34-f261b9407e13": {
    "source": "immowelt",
@@ -4553,7 +4846,7 @@
    "image": "https://mms.immowelt.de/2/3/5/5/23558876-226d-4f45-951a-a5fb772fbe92.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4582,7 +4875,7 @@
    "image": "https://mms.immowelt.de/0/7/5/2/07525d9f-0a2c-4d45-bbd5-c670446ec93b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4608,7 +4901,7 @@
    "image": "https://mms.immowelt.de/4/a/c/e/4ace01a6-2df5-4df9-8995-ca698b96e241.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4634,7 +4927,7 @@
    "image": "https://mms.immowelt.de/5/4/4/3/54438df8-09cd-4fd7-ba69-241659b5a144.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4661,12 +4954,38 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
      "2026-12-01",
      199000
+    ]
+   ]
+  },
+  "immowelt:4da7b9c6-add2-418a-90c4-e7bd60ecfb18": {
+   "source": "immowelt",
+   "source_id": "4da7b9c6-add2-418a-90c4-e7bd60ecfb18",
+   "url": "https://www.immowelt.de/expose/4da7b9c6-add2-418a-90c4-e7bd60ecfb18",
+   "kind": "house",
+   "title": "Einfamilienhaus",
+   "price": 1040000,
+   "size_m2": 504.0,
+   "rooms": null,
+   "zip": "53173",
+   "district": "Plittersdorf",
+   "plot_m2": 504.0,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/3/6/0/d/360d5fd4-819e-4494-9d81-953517190bf4.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     1040000
     ]
    ]
   },
@@ -4686,7 +5005,7 @@
    "image": "https://mms.immowelt.de/a/3/a/a/a3aa30ba-4dff-4c54-a18c-398328df17fa.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4739,7 +5058,7 @@
    "image": "https://mms.immowelt.de/f/a/8/2/fa826589-6af2-4c76-b702-ba0d3eefb9d2.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4792,7 +5111,7 @@
    "image": "https://mms.immowelt.de/d/a/b/2/dab266b0-ca29-40d5-95a6-e59cd13a4f38.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4822,7 +5141,7 @@
    "image": "https://mms.immowelt.de/a/6/a/c/a6acade9-1b48-4069-8620-c384a61d7ed5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4863,6 +5182,32 @@
    "new_build": false,
    "gone": "2026-11-23"
   },
+  "immowelt:519753c6-57a8-44d3-8558-216628d83e81": {
+   "source": "immowelt",
+   "source_id": "519753c6-57a8-44d3-8558-216628d83e81",
+   "url": "https://www.immowelt.de/expose/519753c6-57a8-44d3-8558-216628d83e81",
+   "kind": "house",
+   "title": "Haus · als Kapitalanlage geeignet",
+   "price": 475000,
+   "size_m2": 200.0,
+   "rooms": 6.0,
+   "zip": "53179",
+   "district": "Mehlem",
+   "plot_m2": null,
+   "energy_class": "E",
+   "image": "https://mms.immowelt.de/c/6/6/1/c661d5cd-574b-47fe-a6ab-4df7d46e58ba.png?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     475000
+    ]
+   ]
+  },
   "immowelt:519ad0d5-4d12-4b1e-bc37-44ec7ee3e39b": {
    "source": "immowelt",
    "source_id": "519ad0d5-4d12-4b1e-bc37-44ec7ee3e39b",
@@ -4879,7 +5224,7 @@
    "image": "https://mms.immowelt.de/9/e/0/9/9e09a1ee-2fd9-4fc6-ab11-e9ab9d15c1b8.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -4932,7 +5277,7 @@
    "image": "https://mms.immowelt.de/d/8/7/e/d87ec3c8-2034-47ee-a4de-ffd99ba35a0a.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -4955,17 +5300,14 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      360000
     ]
    ],
-   "same_as": [
-    "immowelt:116175e9-d2bd-482e-8290-7f988995f2c0",
-    "kleinanzeigen:3582780473"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:53930aa9-e805-4f3c-a72a-028c87ced577": {
    "source": "immowelt",
@@ -5010,7 +5352,7 @@
    "image": "https://mms.immowelt.de/e/4/a/8/e4a86fa5-3461-485c-b8be-b78a8a111986.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5120,7 +5462,7 @@
    "image": "https://mms.immowelt.de/c/f/5/2/cf5293b7-495d-4aa6-99ab-d81ec0fdfcf4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5149,7 +5491,7 @@
    "image": "https://mms.immowelt.de/7/5/f/9/75f95153-44eb-4b9c-b13c-df476b73636d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5178,7 +5520,7 @@
    "image": "https://mms.immowelt.de/a/c/8/7/ac874840-f2d3-48d1-9f31-1ef1c13a4e57.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5207,7 +5549,7 @@
    "image": "https://mms.immowelt.de/c/2/3/c/c23cea35-22de-4c8e-a42c-759ef5b66577.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5233,7 +5575,7 @@
    "image": "https://mms.immowelt.de/b/4/0/b/b40b7424-83d2-4e2e-9240-b29ba8e86c5e.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5259,7 +5601,7 @@
    "image": "https://mms.immowelt.de/0/7/0/9/07097132-1c6d-4331-818b-4db7de89b363.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5285,7 +5627,7 @@
    "image": "https://mms.immowelt.de/d/7/d/6/d7d68637-6595-4c0e-995c-25d10e52d5b2.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5311,7 +5653,7 @@
    "image": "https://mms.immowelt.de/6/3/d/3/63d392f9-dabf-41a9-869a-6d17f42cd52c.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5340,7 +5682,7 @@
    "image": "https://mms.immowelt.de/e/1/c/3/e1c3ac9c-e829-497f-a1be-98e287a3dea0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5367,7 +5709,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5395,7 +5737,7 @@
    "image": "https://mms.immowelt.de/6/0/7/4/60743ce3-7ea8-47f3-81d1-84bcd2a86c0d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5424,7 +5766,7 @@
    "image": "https://mms.immowelt.de/8/3/0/1/8301c087-8a08-4afd-b9eb-7bc5c6fe154f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5450,7 +5792,7 @@
    "image": "https://mms.immowelt.de/9/9/3/a/993a9407-17ff-4fb4-a72d-35d112174dc2.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5477,7 +5819,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -5485,9 +5827,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3466931760"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:5d1632b0-0a9e-41ad-b458-f517d5b330a4": {
    "source": "immowelt",
@@ -5516,6 +5856,35 @@
    ],
    "gone": "2026-11-27"
   },
+  "immowelt:5e28a7bc-425a-43cf-af18-c4ddf6606cbf": {
+   "source": "immowelt",
+   "source_id": "5e28a7bc-425a-43cf-af18-c4ddf6606cbf",
+   "url": "https://www.immowelt.de/expose/5e28a7bc-425a-43cf-af18-c4ddf6606cbf",
+   "kind": "house",
+   "title": "Mehrfamilienhaus · provisionsfrei",
+   "price": 650000,
+   "size_m2": 187.9,
+   "rooms": 5.0,
+   "zip": "53119",
+   "district": "Zentrum",
+   "plot_m2": 213.0,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/e/0/e/a/e0ea0888-5bfc-4612-982b-ff90b53b692d.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     650000
+    ]
+   ],
+   "same_as": [
+    "immowelt:e6b755ec-b7d2-40ca-8512-392659ba5733"
+   ]
+  },
   "immowelt:5eeb80be-a2c4-4d0c-8be7-8d3d320c0be7": {
    "source": "immowelt",
    "source_id": "5eeb80be-a2c4-4d0c-8be7-8d3d320c0be7",
@@ -5532,7 +5901,7 @@
    "image": "https://mms.immowelt.de/e/f/8/f/ef8f1dae-dd0e-477c-a99f-bbd73f155fae.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5613,14 +5982,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      338000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-04"
   },
   "immowelt:5fd00d9f-2829-48c1-bf5a-d5ed732e2c8b": {
    "source": "immowelt",
@@ -5638,7 +6008,7 @@
    "image": "https://mms.immowelt.de/e/8/1/4/e814a406-3763-4118-a2a1-8a765081b3e5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5665,7 +6035,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5693,7 +6063,7 @@
    "image": "https://mms.immowelt.de/3/9/4/6/3946fc4f-bb36-4269-9f78-0edddfb918f4.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -5768,7 +6138,7 @@
    "image": "https://mms.immowelt.de/2/b/f/0/2bf0584d-4072-4684-8a98-f899c423e84f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5779,6 +6149,32 @@
    "new_build": false,
    "same_as": [
     "kleinanzeigen:3185348995"
+   ]
+  },
+  "immowelt:634b9d69-3520-4eb8-9ca3-6102a20aa9e9": {
+   "source": "immowelt",
+   "source_id": "634b9d69-3520-4eb8-9ca3-6102a20aa9e9",
+   "url": "https://www.immowelt.de/expose/634b9d69-3520-4eb8-9ca3-6102a20aa9e9",
+   "kind": "flat",
+   "title": "Wohnung",
+   "price": 185000,
+   "size_m2": 73.0,
+   "rooms": 3.0,
+   "zip": "53123",
+   "district": "Duisdorf",
+   "plot_m2": null,
+   "energy_class": "C",
+   "image": "https://mms.immowelt.de/9/d/2/1/9d21df81-cc96-4fd2-b8fc-e08d7b286d9a.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     185000
+    ]
    ]
   },
   "immowelt:637c3ead-5af3-4ff4-a859-54be6c2eea5f": {
@@ -5798,7 +6194,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5826,7 +6222,7 @@
    "image": "https://mms.immowelt.de/c/9/0/5/c90557e4-71ab-4e65-99ff-8e54f275c22b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5856,7 +6252,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5884,7 +6280,7 @@
    "image": "https://mms.immowelt.de/2/4/a/9/24a975b1-42b1-454c-90d0-e63a4c2f5af7.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5910,7 +6306,7 @@
    "image": "https://mms.immowelt.de/1/c/7/5/1c75b1dd-aeb6-47df-8216-5efd1e2bba4b.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5939,7 +6335,7 @@
    "image": "https://mms.immowelt.de/6/3/6/c/636ca63d-36af-40a0-bc25-d50e2db6fa57.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5969,7 +6365,7 @@
    "image": "https://mms.immowelt.de/c/2/e/e/c2ee4c11-e532-4d04-b6a8-e7148e925a72.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -5995,7 +6391,7 @@
    "image": "https://mms.immowelt.de/2/7/9/9/2799dbf6-0360-49c5-9f29-def60909de92.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6025,7 +6421,7 @@
    "image": "https://mms.immowelt.de/6/4/e/e/64eefdf1-9cdf-45e2-a1f1-20d74a65c873.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6063,22 +6459,26 @@
    "url": "https://www.immowelt.de/expose/67adf7df-dd92-4543-a409-7c0a7985d7f2",
    "kind": "house",
    "title": "Mehrfamilienhaus · provisionsfrei",
-   "price": 799000,
+   "price": 820000,
    "size_m2": 207.0,
    "rooms": 6.0,
    "zip": "53343",
    "district": "Wachtberg",
    "plot_m2": 550.0,
    "energy_class": "C",
-   "image": "https://mms.immowelt.de/5/e/0/3/5e03cfb6-24b2-4e01-8561-f4e20f29b2a8.jpg?w=480&h=360",
+   "image": "https://mms.immowelt.de/b/c/4/5/bc453203-b914-46be-9a87-6c83d5525348.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
      "2026-11-15",
      799000
+    ],
+    [
+     "2026-12-04",
+     820000
     ]
    ],
    "new_build": false,
@@ -6103,7 +6503,7 @@
    "image": "https://mms.immowelt.de/5/1/a/6/51a6b991-eb71-474a-8098-d10e7b1e0de0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6129,7 +6529,7 @@
    "image": "https://mms.immowelt.de/7/f/d/a/7fda5e3a-8d2f-46cf-a6e5-fb0d92a6bd36.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6182,7 +6582,7 @@
    "image": "https://mms.immowelt.de/4/2/6/7/4267d203-4ab4-4aaf-8580-8e3a0ac12df5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6208,7 +6608,7 @@
    "image": "https://mms.immowelt.de/b/c/4/c/bc4ccb4a-39a5-40a1-a6ca-213f36006757.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6238,7 +6638,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6263,7 +6663,7 @@
    "image": "https://mms.immowelt.de/0/1/1/3/01138f68-76ae-4900-91ef-637a6baae0ae.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6289,7 +6689,7 @@
    "image": "https://mms.immowelt.de/4/b/b/4/4bb46a2c-629e-43eb-8fa9-57c44a265bf1.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6343,7 +6743,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6368,7 +6768,7 @@
    "image": "https://mms.immowelt.de/7/1/a/1/71a168b1-5992-4003-9e30-d202f9d5479b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6394,7 +6794,7 @@
    "image": "https://mms.immowelt.de/5/0/7/6/5076fb76-f23b-4019-9b29-6bd003da1f72.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6426,7 +6826,7 @@
    "image": "https://mms.immowelt.de/e/7/9/e/e79eb42c-6faf-4194-9cc1-31be872cbd43.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6456,7 +6856,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6481,7 +6881,7 @@
    "image": "https://mms.immowelt.de/0/8/0/2/08020dba-c796-4c70-ab4b-a7b5427ea438.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6515,7 +6915,7 @@
    "image": "https://mms.immowelt.de/8/c/4/3/8c43a296-cbb1-46c5-9ad5-4605b06541c6.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6541,7 +6941,7 @@
    "image": "https://mms.immowelt.de/f/0/5/2/f0520286-6d95-4444-b968-dacc09dec950.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6569,7 +6969,7 @@
    "image": "https://mms.immowelt.de/9/4/1/9/9419884c-d775-443c-b540-8e7fdbb268af.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6595,7 +6995,7 @@
    "image": "https://mms.immowelt.de/c/c/d/f/ccdf2c4f-67fe-4ca7-b4fd-98e8e86ff2a9.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6624,7 +7024,7 @@
    "image": "https://mms.immowelt.de/c/1/7/8/c1781e76-c5b8-4ecc-9f2c-0af192fd59c4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6651,7 +7051,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6703,7 +7103,7 @@
    "image": "https://mms.immowelt.de/0/6/f/b/06fb9a24-41f5-480d-9e3f-a0bb8ccc26aa.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6756,7 +7156,7 @@
    "image": "https://mms.immowelt.de/7/6/2/f/762f2e94-d57d-42d6-b6ae-81874105f460.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6783,7 +7183,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6835,7 +7235,7 @@
    "image": "https://mms.immowelt.de/0/0/9/5/0095efa8-1221-4862-96c5-5a4f0754ca76.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6862,10 +7262,10 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": "A+",
-   "image": "https://mms.immowelt.de/e/5/d/2/e5d268c2-40f4-429c-a97e-b1195c596df1.jpg?w=480&h=360",
+   "image": "https://mms.immowelt.de/a/7/1/0/a7102cca-d29a-4d15-ab13-097e1e2f0eb2.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6902,6 +7302,32 @@
    ],
    "gone": "2026-12-01"
   },
+  "immowelt:741245d2-0976-4fae-b21d-9cdcefe7efc0": {
+   "source": "immowelt",
+   "source_id": "741245d2-0976-4fae-b21d-9cdcefe7efc0",
+   "url": "https://www.immowelt.de/expose/741245d2-0976-4fae-b21d-9cdcefe7efc0",
+   "kind": "house",
+   "title": "Einfamilienhaus",
+   "price": 890000,
+   "size_m2": 230.0,
+   "rooms": 8.0,
+   "zip": "53177",
+   "district": "Schweinheim",
+   "plot_m2": 1068.0,
+   "energy_class": "H",
+   "image": "https://mms.immowelt.de/f/9/e/9/f9e918c4-7194-4b49-b69f-c2a2ac114fa8.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     890000
+    ]
+   ]
+  },
   "immowelt:74151606-4f5c-4cfc-97ac-d7f46534b335": {
    "source": "immowelt",
    "source_id": "74151606-4f5c-4cfc-97ac-d7f46534b335",
@@ -6918,7 +7344,7 @@
    "image": "https://mms.immowelt.de/4/2/d/f/42dfb4c7-6c8f-4852-8ed2-8046d9611934.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6950,7 +7376,7 @@
    "image": "https://mms.immowelt.de/c/8/c/9/c8c9e325-0d25-41fe-b6e4-d98129eb3d6d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -6976,7 +7402,7 @@
    "image": "https://mms.immowelt.de/6/8/5/d/685da0a4-939c-49c7-8d4b-ad685c7fb490.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7003,7 +7429,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7028,7 +7454,7 @@
    "image": "https://mms.immowelt.de/f/7/d/9/f7d90526-21b5-4044-8703-f015964a85c1.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7054,7 +7480,7 @@
    "image": "https://mms.immowelt.de/5/b/c/6/5bc694de-1cc1-4740-9b6c-a34e938d9386.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7080,7 +7506,7 @@
    "image": "https://mms.immowelt.de/5/6/b/7/56b7c6cf-7503-4412-91a0-5ee4ce22f5ea.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7107,14 +7533,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      549000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-04"
   },
   "immowelt:77e6ed4c-06b9-4790-b953-e8226bd43f8d": {
    "source": "immowelt",
@@ -7133,7 +7560,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7142,7 +7569,7 @@
     ]
    ],
    "same_as": [
-    "immowelt:3553a77a-a944-4247-a3a8-90bb31907e91",
+    "immowelt:d966ff75-cf18-4295-a973-d67177b40e0e",
     "kleinanzeigen:3584452356"
    ]
   },
@@ -7162,7 +7589,7 @@
    "image": "https://mms.immowelt.de/a/5/3/a/a53a7be2-fb13-446f-8b30-fc5ec53b6e2f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7218,7 +7645,7 @@
    "image": "https://mms.immowelt.de/1/2/9/3/1293f99f-f37f-4d7c-80fa-9776859a0207.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7244,7 +7671,7 @@
    "image": "https://mms.immowelt.de/b/c/3/e/bc3e3829-d6db-4801-9635-bf9bc6d07ed5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7270,7 +7697,7 @@
    "image": "https://mms.immowelt.de/4/6/4/f/464f651e-02de-4848-b6b3-2dc2e5a789e5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7326,7 +7753,7 @@
    "image": "https://mms.immowelt.de/d/7/8/4/d784f145-8d70-4ba3-a502-d5c60d768f22.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7355,7 +7782,7 @@
    "image": "https://mms.immowelt.de/9/d/e/7/9de7207f-afee-4f57-825d-93160246142a.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7381,7 +7808,7 @@
    "image": "https://mms.immowelt.de/b/5/2/6/b526eec0-6cf9-4b73-a676-e8acbc12088d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7412,7 +7839,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7467,7 +7894,7 @@
    "image": "https://mms.immowelt.de/5/0/e/b/50ebc52e-41b7-4d72-b7ba-e9f8c8ee914b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7516,7 +7943,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7541,7 +7968,7 @@
    "image": "https://mms.immowelt.de/5/7/f/6/57f68ee6-c799-490a-b0f8-a86b19e42a1c.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7567,7 +7994,7 @@
    "image": "https://mms.immowelt.de/3/8/7/8/3878fbce-a39a-4975-b352-59d531bee3a4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7629,7 +8056,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": []
   },
@@ -7650,7 +8077,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -7658,9 +8085,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3554969337"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:81c58da8-d279-4440-a0d2-27e89caeee9f": {
    "source": "immowelt",
@@ -7705,7 +8130,7 @@
    "image": "https://mms.immowelt.de/6/6/e/6/66e6a73d-9242-46a3-8f01-f08a1a1253d6.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7758,7 +8183,7 @@
    "image": "https://mms.immowelt.de/5/6/f/9/56f97f34-7c7f-49ee-999c-22672297caf4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7818,7 +8243,7 @@
    "image": "https://mms.immowelt.de/9/3/3/5/93351609-666b-42df-a88a-863b56721771.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7871,7 +8296,7 @@
    "image": "https://mms.immowelt.de/4/c/f/f/4cff483c-2dc1-4990-b025-af0f2dca8c6e.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -7952,7 +8377,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8061,7 +8486,7 @@
    "image": "https://mms.immowelt.de/5/0/7/1/50712500-edd1-466b-9c57-e480609ff3d3.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8087,7 +8512,7 @@
    "image": "https://mms.immowelt.de/8/1/b/1/81b11fe5-1ca0-4b9c-82d0-9568a4e9b545.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8113,7 +8538,7 @@
    "image": "https://mms.immowelt.de/c/8/1/3/c8130ed8-e11b-4dc3-8cf5-212c087f5f60.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8136,10 +8561,10 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": "A+",
-   "image": "https://mms.immowelt.de/7/2/9/2/7292f95a-1bdc-4ca5-a240-ffc696ca83df.jpg?w=480&h=360",
+   "image": "https://mms.immowelt.de/f/3/5/4/f354852c-0e12-4018-aeb1-304e22f079dc.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8192,7 +8617,7 @@
    "image": "https://mms.immowelt.de/0/a/9/f/0a9fd5b2-e4a2-478d-b695-dd3001cdd23b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8223,14 +8648,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      499000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-04"
   },
   "immowelt:8997d098-1dce-47f6-a4cb-b26750e124df": {
    "source": "immowelt",
@@ -8275,7 +8701,7 @@
    "image": "https://mms.immowelt.de/7/c/a/6/7ca6a8a9-e6c8-4130-b76e-45f888a6193b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8305,7 +8731,7 @@
    "image": "https://mms.immowelt.de/b/c/e/1/bce17048-113c-4f2a-b3a2-190561c52c8c.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8320,7 +8746,7 @@
    "source_id": "8c5d8371-c80c-4649-a941-17146f78e47b",
    "url": "https://www.immowelt.de/expose/8c5d8371-c80c-4649-a941-17146f78e47b",
    "kind": "flat",
-   "title": "Wohnung",
+   "title": "Wohnung · provisionsfrei",
    "price": 395000,
    "size_m2": 105.0,
    "rooms": 4.0,
@@ -8328,10 +8754,10 @@
    "district": null,
    "plot_m2": null,
    "energy_class": "G",
-   "image": "https://mms.immowelt.de/b/e/3/5/be351d0c-01d9-428c-b02b-be9210c745fc.jpg?w=480&h=360",
+   "image": "https://mms.immowelt.de/a/e/5/c/ae5c2e55-c16b-4d0f-a606-c2a22e6a35db.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8357,7 +8783,7 @@
    "image": "https://mms.immowelt.de/0/e/b/9/0eb98aa8-edc3-4b7c-8e6f-de556b342728.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8383,7 +8809,7 @@
    "image": "https://mms.immowelt.de/9/e/9/d/9e9d0824-6043-4865-b22b-9e58b141ae97.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8498,7 +8924,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8526,7 +8952,7 @@
    "image": "https://mms.immowelt.de/f/4/f/f/f4ff2a86-bff5-42e5-8c3a-142bcc88b8de.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8552,7 +8978,7 @@
    "image": "https://mms.immowelt.de/e/3/1/1/e3119eff-bc8d-4031-8442-82ee5bb06592.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8561,6 +8987,32 @@
     ]
    ],
    "new_build": false
+  },
+  "immowelt:8fa755bd-a8aa-4259-bb73-ae3615185f8e": {
+   "source": "immowelt",
+   "source_id": "8fa755bd-a8aa-4259-bb73-ae3615185f8e",
+   "url": "https://www.immowelt.de/expose/8fa755bd-a8aa-4259-bb73-ae3615185f8e",
+   "kind": "house",
+   "title": "Haus · als Kapitalanlage geeignet",
+   "price": 549000,
+   "size_m2": 186.0,
+   "rooms": 5.0,
+   "zip": "53229",
+   "district": "Holzlar",
+   "plot_m2": null,
+   "energy_class": "G",
+   "image": "https://mms.immowelt.de/7/4/6/d/746d231b-03fe-462b-832d-ea5d9d421826.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     549000
+    ]
+   ]
   },
   "immowelt:8ff1b6a6-d6b2-49e6-a5ed-a0c53657e614": {
    "source": "immowelt",
@@ -8605,7 +9057,7 @@
    "image": "https://mms.immowelt.de/7/5/5/a/755a78b2-8e4e-4f6e-afbe-166bf1f67daf.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8634,7 +9086,7 @@
    "image": "https://mms.immowelt.de/8/4/a/5/84a5fe01-2a54-4624-85c2-bb6586a249ee.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8715,7 +9167,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8767,7 +9219,7 @@
    "image": "https://mms.immowelt.de/6/2/e/9/62e99fb6-6dbe-4b0c-8eb1-9937ffc44b76.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8793,7 +9245,7 @@
    "image": "https://mms.immowelt.de/2/b/0/c/2b0ce805-8950-406f-a281-7e79d01e008a.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8819,7 +9271,7 @@
    "image": "https://mms.immowelt.de/b/f/1/1/bf116ddb-0bc0-4301-9546-c793cab17da0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8848,7 +9300,7 @@
    "image": "https://mms.immowelt.de/a/3/b/8/a3b884c8-804b-4bd5-b6e9-52f99a43ff4b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8877,7 +9329,7 @@
    "image": "https://mms.immowelt.de/8/9/a/1/89a1aa98-09d9-41bf-adaf-cdd767216e86.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8903,7 +9355,7 @@
    "image": "https://mms.immowelt.de/b/3/9/f/b39fca80-7e8e-4021-b518-35371959305b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8929,7 +9381,7 @@
    "image": "https://mms.immowelt.de/6/6/0/1/66019103-3bea-4b5a-94c3-c2b7a0e875a0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8955,7 +9407,7 @@
    "image": "https://mms.immowelt.de/c/0/a/c/c0ac8479-f7bc-4f25-8a70-8de8ec4fa284.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -8986,16 +9438,14 @@
    "new_build": false,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-01",
      729000
     ]
    ],
-   "same_as": [
-    "ohnemakler:458866"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:99668df2-1f4c-4c3a-a8b5-a240dffc7b47": {
    "source": "immowelt",
@@ -9013,7 +9463,7 @@
    "image": "https://mms.immowelt.de/d/7/1/7/d717a1b8-b7f5-487a-adda-b1b7c5d8941b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9043,7 +9493,7 @@
    "image": "https://mms.immowelt.de/8/b/d/4/8bd46f35-2cfc-4f1c-a3df-b14ec8cda27d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9096,7 +9546,7 @@
    "image": "https://mms.immowelt.de/f/8/c/2/f8c233c3-f181-4773-9372-995067da87d6.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9179,10 +9629,39 @@
    "image": "https://mms.immowelt.de/8/0/6/9/80695ace-708f-4461-9f0c-323096a96beb.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
+  },
+  "immowelt:9bfe0c2e-fa4c-4764-8895-2370bd1d159e": {
+   "source": "immowelt",
+   "source_id": "9bfe0c2e-fa4c-4764-8895-2370bd1d159e",
+   "url": "https://www.immowelt.de/expose/9bfe0c2e-fa4c-4764-8895-2370bd1d159e",
+   "kind": "house",
+   "title": "Doppelhaushälfte",
+   "price": 370000,
+   "size_m2": 102.6,
+   "rooms": 6.0,
+   "zip": "53179",
+   "district": "Mehlem",
+   "plot_m2": 291.4,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/6/6/3/5/6635c25d-18b1-4771-9115-e8184f05a8f2.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     370000
+    ]
+   ],
+   "same_as": [
+    "immowelt:9c08a846-5623-45fa-82b4-c34bcc9b6277"
+   ]
   },
   "immowelt:9c08a846-5623-45fa-82b4-c34bcc9b6277": {
    "source": "immowelt",
@@ -9201,13 +9680,16 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
      "2026-12-01",
      370000
     ]
+   ],
+   "same_as": [
+    "immowelt:9bfe0c2e-fa4c-4764-8895-2370bd1d159e"
    ]
   },
   "immowelt:9ce1dada-0c37-4ccb-8b4a-db9a7e19f583": {
@@ -9227,7 +9709,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9253,13 +9735,16 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
      "2026-12-01",
      970000
     ]
+   ],
+   "same_as": [
+    "immowelt:1515d4d5-d200-470f-bf71-d61d83c05104"
    ]
   },
   "immowelt:9f4a2a70-1a25-48dc-b17e-f41bab6092c3": {
@@ -9279,7 +9764,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -9287,9 +9772,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3554526091"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:9fff4251-fe2b-4367-acaa-9177f3b836f7": {
    "source": "immowelt",
@@ -9307,7 +9790,7 @@
    "image": "https://mms.immowelt.de/8/b/b/0/8bb07eb2-5318-4b01-9c94-65df59bae9c7.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9360,7 +9843,7 @@
    "image": "https://mms.immowelt.de/3/e/8/1/3e818e3d-0997-4ab1-8b21-00a7f840fc24.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9389,7 +9872,7 @@
    "image": "https://mms.immowelt.de/3/1/a/e/31aeafa5-c583-4e6b-9da3-1abf48cdcc39.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9450,7 +9933,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9478,7 +9961,7 @@
    "image": "https://mms.immowelt.de/5/2/a/0/52a0d13a-5f99-46fd-aba3-e8c3feef2103.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9505,7 +9988,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9530,7 +10013,7 @@
    "image": "https://mms.immowelt.de/d/8/c/3/d8c37ee9-21fa-44fe-ab98-0938d02f6f27.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9556,7 +10039,7 @@
    "image": "https://mms.immowelt.de/c/b/1/0/cb1038c5-bc51-440b-8a6f-d1de78d2e206.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9636,7 +10119,7 @@
    "image": "https://mms.immowelt.de/4/b/5/3/4b5368e4-6034-4a70-9465-32d4bebe06ca.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9666,7 +10149,7 @@
    "image": "https://mms.immowelt.de/2/5/1/0/251049ed-1690-4331-b88a-70558f4b6f43.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9698,7 +10181,7 @@
    "image": "https://mms.immowelt.de/e/a/6/8/ea6889e3-4d7b-43de-85d0-58fc62758672.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9728,7 +10211,7 @@
    "image": "https://mms.immowelt.de/b/5/c/1/b5c1b86a-4959-4b33-b4f8-ce71007e7d50.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9781,7 +10264,7 @@
    "image": "https://mms.immowelt.de/8/7/7/7/877739b2-275d-4699-ba12-8018e784e59c.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9808,7 +10291,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9833,7 +10316,7 @@
    "image": "https://mms.immowelt.de/8/c/3/a/8c3a45ad-b3d3-4c5e-b4f6-b298f96e3ca5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9859,7 +10342,7 @@
    "image": "https://mms.immowelt.de/e/6/b/4/e6b49f49-b639-4e29-a2ef-05ac983543ea.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9886,14 +10369,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      766664
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-04"
   },
   "immowelt:a73669e2-8e7e-43f3-b8fc-56cd3cea7bff": {
    "source": "immowelt",
@@ -9912,7 +10396,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9937,7 +10421,7 @@
    "image": "https://mms.immowelt.de/f/0/8/a/f08aa9f0-b3e4-4c0e-9c32-9513296fdd6f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9965,7 +10449,7 @@
    "image": "https://mms.immowelt.de/9/d/7/9/9d79c42f-b452-4d33-9707-faa6c095aaef.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -9991,7 +10475,7 @@
    "image": "https://mms.immowelt.de/9/7/4/8/9748210c-4072-47f5-afa6-71ecbb2c0cd9.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10048,7 +10532,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10074,7 +10558,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10126,7 +10610,7 @@
    "image": "https://mms.immowelt.de/4/e/d/7/4ed7e2d4-68c0-47ea-b208-f5763ab12cdd.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10179,7 +10663,7 @@
    "image": "https://mms.immowelt.de/3/d/f/2/3df2ea72-215d-48b4-b083-5705a5334e05.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10233,14 +10717,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      210000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-04"
   },
   "immowelt:ad15b5e4-65c9-4f39-95c5-7d6b10a87df5": {
    "source": "immowelt",
@@ -10286,7 +10771,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10311,7 +10796,7 @@
    "image": "https://mms.immowelt.de/8/8/3/e/883ec6de-8c71-4d51-9403-a8a980374efd.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10337,7 +10822,7 @@
    "image": "https://mms.immowelt.de/3/d/e/6/3de6d464-2c86-496a-b0f5-809b07c04945.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10365,7 +10850,7 @@
    "image": "https://mms.immowelt.de/9/4/e/9/94e99585-8742-4703-93a5-dda2acf139ab.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10395,7 +10880,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10423,7 +10908,7 @@
    "image": "https://mms.immowelt.de/b/f/f/2/bff2f51b-8708-4562-9a8c-39292cfaf7eb.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10458,7 +10943,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10484,7 +10969,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10509,7 +10994,7 @@
    "image": "https://mms.immowelt.de/5/b/4/3/5b43195f-f539-4f08-bea3-fe57332d7c58.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10535,7 +11020,7 @@
    "image": "https://mms.immowelt.de/9/c/d/6/9cd62b26-3c16-4ece-a08a-1b180b918d4f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10561,7 +11046,7 @@
    "image": "https://mms.immowelt.de/b/0/b/1/b0b1b441-f92d-4426-bdad-cfa3fa7b0663.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10588,7 +11073,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10644,7 +11129,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -10652,9 +11137,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3520186945"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:b33ccbf4-8961-4fd8-bddf-75fb6e19a552": {
    "source": "immowelt",
@@ -10699,7 +11182,7 @@
    "image": "https://mms.immowelt.de/3/1/8/0/31805dfa-d1ae-411b-b856-e1e30b02e896.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10779,7 +11262,7 @@
    "image": "https://mms.immowelt.de/8/f/3/5/8f35f3e1-e78c-4909-bf4d-5b0d84f7852a.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10806,7 +11289,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": []
   },
@@ -10826,7 +11309,7 @@
    "image": "https://mms.immowelt.de/5/5/c/e/55ce0558-7c3d-465d-a36b-978b6831528b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10852,7 +11335,7 @@
    "image": "https://mms.immowelt.de/d/8/2/f/d82fdb44-e228-4e66-9d4d-37e20b619b2f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10905,7 +11388,7 @@
    "image": "https://mms.immowelt.de/7/a/6/a/7a6a6722-7764-467c-9962-08d2b0646881.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -10988,7 +11471,7 @@
    "image": "https://mms.immowelt.de/8/6/d/1/86d16d34-31a6-44a8-ba71-40a50c7f90c2.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11015,7 +11498,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11043,7 +11526,7 @@
    "image": "https://mms.immowelt.de/1/0/e/7/10e71628-5c5a-46fc-943c-260140dd0263.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11069,7 +11552,7 @@
    "image": "https://mms.immowelt.de/0/5/8/3/058376bd-cdc6-476c-a59e-7d0954f391b9.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11176,7 +11659,7 @@
    "image": "https://mms.immowelt.de/0/e/c/c/0ecc211f-c6ef-4cfe-8285-a207f1d981f0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11244,6 +11727,32 @@
    "new_build": false,
    "gone": "2026-11-17"
   },
+  "immowelt:c10d1b23-78b4-4768-b2a9-cc97cb174937": {
+   "source": "immowelt",
+   "source_id": "c10d1b23-78b4-4768-b2a9-cc97cb174937",
+   "url": "https://www.immowelt.de/expose/c10d1b23-78b4-4768-b2a9-cc97cb174937",
+   "kind": "house",
+   "title": "Einfamilienhaus",
+   "price": 520000,
+   "size_m2": 129.6,
+   "rooms": 6.0,
+   "zip": "53225",
+   "district": null,
+   "plot_m2": 608.1,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/6/1/a/4/61a4f30d-c061-4ec2-8be1-d4fb8ed3d799.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     520000
+    ]
+   ]
+  },
   "immowelt:c1247db1-36f7-4f73-bb29-47a0d79c6f7e": {
    "source": "immowelt",
    "source_id": "c1247db1-36f7-4f73-bb29-47a0d79c6f7e",
@@ -11260,7 +11769,7 @@
    "image": "https://mms.immowelt.de/a/a/c/d/aacd5bb2-080d-4461-8939-cf233542a1e9.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11287,7 +11796,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11313,7 +11822,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11323,6 +11832,36 @@
    ],
    "same_as": [
     "kleinanzeigen:3583579390"
+   ]
+  },
+  "immowelt:c2c6c35c-1a19-43ac-9548-c28f06c595d4": {
+   "source": "immowelt",
+   "source_id": "c2c6c35c-1a19-43ac-9548-c28f06c595d4",
+   "url": "https://www.immowelt.de/expose/c2c6c35c-1a19-43ac-9548-c28f06c595d4",
+   "kind": "flat",
+   "title": "Wohnung · provisionsfrei",
+   "price": 360000,
+   "size_m2": 102.9,
+   "rooms": 4.0,
+   "zip": "53127",
+   "district": "Ippendorf",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/1/0/2/e/102e5953-9818-45e3-a90f-1f930e3e7439.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     360000
+    ]
+   ],
+   "same_as": [
+    "immowelt:116175e9-d2bd-482e-8290-7f988995f2c0",
+    "kleinanzeigen:3582780473"
    ]
   },
   "immowelt:c3288698-065b-494c-85cd-089b09a216d2": {
@@ -11341,7 +11880,7 @@
    "image": "https://mms.immowelt.de/b/c/7/2/bc7292ba-ae9d-4723-8124-8823188cdd45.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -11363,7 +11902,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11388,7 +11927,7 @@
    "image": "https://mms.immowelt.de/3/d/0/f/3d0f2dce-c13f-460a-859a-78f593a4022a.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11425,6 +11964,32 @@
    "new_build": false,
    "gone": "2026-11-27"
   },
+  "immowelt:c61a8a83-37dc-4d37-ac79-07e888972966": {
+   "source": "immowelt",
+   "source_id": "c61a8a83-37dc-4d37-ac79-07e888972966",
+   "url": "https://www.immowelt.de/expose/c61a8a83-37dc-4d37-ac79-07e888972966",
+   "kind": "house",
+   "title": "Wohnanlage · als Kapitalanlage geeignet",
+   "price": 185000,
+   "size_m2": 73.0,
+   "rooms": 3.0,
+   "zip": "53123",
+   "district": "Duisdorf",
+   "plot_m2": 1.0,
+   "energy_class": "C",
+   "image": "https://mms.immowelt.de/3/5/f/0/35f0276f-34c2-4bf8-9d5b-31122d00f13d.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     185000
+    ]
+   ]
+  },
   "immowelt:c63d6e6f-e291-4ff9-879d-d06b6ce63930": {
    "source": "immowelt",
    "source_id": "c63d6e6f-e291-4ff9-879d-d06b6ce63930",
@@ -11441,7 +12006,7 @@
    "image": "https://mms.immowelt.de/e/9/d/c/e9dc89f6-89f6-41eb-8065-6706246897ab.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11468,7 +12033,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -11476,9 +12041,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3318193434"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:c990e8cf-be82-4d42-a977-16850f4db837": {
    "source": "immowelt",
@@ -11496,7 +12059,7 @@
    "image": "https://mms.immowelt.de/b/2/b/1/b2b1e259-1645-4b6e-8608-921f8d3f1328.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11522,7 +12085,7 @@
    "image": "https://mms.immowelt.de/b/0/f/1/b0f11397-fe54-41e5-9154-2059d621187d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11576,7 +12139,7 @@
    "image": "https://mms.immowelt.de/9/a/e/2/9ae22550-3151-4d8d-8d1d-fed35e68d9ad.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11605,7 +12168,7 @@
    "image": "https://mms.immowelt.de/3/5/4/4/35446201-6373-46f3-b017-14f0a81982e1.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11638,7 +12201,7 @@
    "image": "https://mms.immowelt.de/2/b/9/2/2b924df7-f053-4dcd-9020-057028767a57.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -11659,7 +12222,7 @@
    "image": "https://mms.immowelt.de/c/f/b/c/cfbccabc-0997-47e1-98b5-39df64a5f683.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11693,7 +12256,7 @@
    "image": "https://mms.immowelt.de/c/9/a/4/c9a4ad89-504b-49ba-8552-b0dba63f62b0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11719,7 +12282,7 @@
    "image": "https://mms.immowelt.de/9/8/a/3/98a36173-eb28-406a-b8b8-407c28008486.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11748,7 +12311,7 @@
    "image": "https://mms.immowelt.de/7/b/8/1/7b81fc8d-cff7-498c-a859-3c30aa72fbb6.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11777,7 +12340,7 @@
    "image": "https://mms.immowelt.de/f/e/f/8/fef84443-4abd-4676-bf48-da51a5cd9023.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11807,7 +12370,7 @@
    "image": "https://mms.immowelt.de/b/2/d/b/b2dbc7f9-ed86-486d-99f9-2066c97fc472.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11864,7 +12427,7 @@
    "image": "https://mms.immowelt.de/b/0/f/0/b0f0d392-c07a-4cb0-a8aa-eb709f2971a2.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11894,7 +12457,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11922,7 +12485,7 @@
    "image": "https://mms.immowelt.de/1/f/d/f/1fdfd0fd-8c70-4423-8f09-2c2a86537671.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -11958,7 +12521,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12005,7 +12568,7 @@
    "image": "https://mms.immowelt.de/d/6/8/0/d6807aea-e479-493e-9cbb-c2f59fa53753.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12032,7 +12595,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12060,7 +12623,7 @@
    "image": "https://mms.immowelt.de/1/f/4/4/1f447191-0d49-4225-abf7-c88469d34529.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12090,7 +12653,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12115,7 +12678,7 @@
    "image": "https://mms.immowelt.de/6/0/9/2/6092fe66-c05a-43e9-a9c1-4bd6aba6dfea.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12141,7 +12704,7 @@
    "image": "https://mms.immowelt.de/9/e/8/8/9e88872c-6ede-4179-ad3e-4de2634a9b34.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12167,7 +12730,7 @@
    "image": "https://mms.immowelt.de/9/0/2/5/902518a7-bd7c-4265-b11b-926a46c95b02.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12193,7 +12756,7 @@
    "image": "https://mms.immowelt.de/a/8/3/6/a836a7b7-f692-4797-9137-e4d53b4ea490.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12223,7 +12786,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12241,22 +12804,26 @@
    "url": "https://www.immowelt.de/expose/d7614822-5401-42eb-b12e-bec4b8e07e50",
    "kind": "flat",
    "title": "Wohnung",
-   "price": 349000,
+   "price": 339000,
    "size_m2": 90.7,
    "rooms": 2.0,
    "zip": "53179",
    "district": "Mehlem",
    "plot_m2": null,
    "energy_class": "C",
-   "image": "https://mms.immowelt.de/1/0/e/b/10eb3849-feac-46cf-9d62-b042646bf1fe.png?w=480&h=360",
+   "image": "https://mms.immowelt.de/8/d/3/6/8d367052-58e0-4c11-a864-75518e1ebaef.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
      "2026-11-15",
      349000
+    ],
+    [
+     "2026-12-04",
+     339000
     ]
    ],
    "new_build": false
@@ -12277,7 +12844,7 @@
    "image": "https://mms.immowelt.de/f/d/3/a/fd3a7cb5-a633-447a-93c6-0f27584983f4.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -12326,7 +12893,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12351,7 +12918,7 @@
    "image": "https://mms.immowelt.de/4/7/c/b/47cb54a2-f4d4-45b5-8589-44bc4d2b8979.png?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12378,7 +12945,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12388,6 +12955,36 @@
    ],
    "same_as": [
     "kleinanzeigen:3583254811"
+   ]
+  },
+  "immowelt:d966ff75-cf18-4295-a973-d67177b40e0e": {
+   "source": "immowelt",
+   "source_id": "d966ff75-cf18-4295-a973-d67177b40e0e",
+   "url": "https://www.immowelt.de/expose/d966ff75-cf18-4295-a973-d67177b40e0e",
+   "kind": "house",
+   "title": "Doppelhaushälfte · provisionsfrei",
+   "price": 370000,
+   "size_m2": 102.0,
+   "rooms": 3.0,
+   "zip": "53179",
+   "district": "Mehlem",
+   "plot_m2": 291.0,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/3/3/8/d/338d64a2-c965-4b62-ac70-fe1af237bd68.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     370000
+    ]
+   ],
+   "same_as": [
+    "immowelt:77e6ed4c-06b9-4790-b953-e8226bd43f8d",
+    "kleinanzeigen:3584452356"
    ]
   },
   "immowelt:d99059af-5154-41bb-b793-997fad5068ba": {
@@ -12407,7 +13004,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12436,7 +13033,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12461,7 +13058,7 @@
    "image": "https://mms.immowelt.de/e/8/1/f/e81fee3b-9823-42af-abd8-c7fef0706da4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12544,7 +13141,7 @@
    "image": "https://mms.immowelt.de/c/2/f/8/c2f87510-93e3-4d03-9022-09f38a18dbee.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12571,7 +13168,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12599,7 +13196,7 @@
    "image": "https://mms.immowelt.de/e/1/e/9/e1e9db96-a9b1-46d9-9967-6f32f89f741a.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12661,7 +13258,7 @@
    "image": "https://mms.immowelt.de/3/0/3/c/303c7fdc-ca1c-496c-b22b-7a73b27a79b5.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12687,7 +13284,7 @@
    "image": "https://mms.immowelt.de/6/d/b/6/6db6d23d-daa1-4f66-8eac-84ab494919f0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12716,7 +13313,7 @@
    "image": "https://mms.immowelt.de/9/d/0/2/9d020a83-cbc0-4d7c-8aac-bf9afd709a88.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12743,7 +13340,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12768,7 +13365,7 @@
    "image": "https://mms.immowelt.de/0/8/5/e/085eff67-7b72-4c4e-8d6d-e73f98ce0507.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12795,7 +13392,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12821,7 +13418,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12849,7 +13446,7 @@
    "image": "https://mms.immowelt.de/b/8/0/8/b808d806-ae9e-4e17-b60b-3361d42cdb8f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12878,7 +13475,7 @@
    "image": "https://mms.immowelt.de/7/6/a/a/76aa3826-30a1-49dd-a01f-9fffea0ad7b4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12908,7 +13505,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12933,7 +13530,7 @@
    "image": "https://mms.immowelt.de/9/1/2/8/912861e0-32e6-40bd-9a82-f0e964c797c9.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12962,7 +13559,7 @@
    "image": "https://mms.immowelt.de/e/3/0/b/e30b2f38-4570-4b34-9183-d10722d032cc.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -12988,7 +13585,7 @@
    "image": "https://mms.immowelt.de/6/4/0/6/6406c8c9-4b59-4c75-b0c2-2b9c0c54775d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13017,7 +13614,7 @@
    "image": "https://mms.immowelt.de/4/e/6/0/4e600ef2-8275-4df6-b2d6-cc75481e30df.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13073,7 +13670,7 @@
    "image": "https://mms.immowelt.de/b/0/b/7/b0b7b29a-b5b7-4c1f-b57d-25c2f13ccc4d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13130,7 +13727,7 @@
    "image": "https://mms.immowelt.de/f/e/a/9/fea9e240-c8ce-4b36-9f8e-7b39a422a9d3.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13156,7 +13753,7 @@
    "image": "https://mms.immowelt.de/7/0/c/e/70ce6135-8261-4345-9f20-faa1aa8c9c70.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13236,7 +13833,7 @@
    "image": "https://mms.immowelt.de/e/6/2/f/e62f2d39-a99a-4518-82eb-dfbbc9e5eed6.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13265,7 +13862,7 @@
    "image": "https://mms.immowelt.de/f/1/a/b/f1abe404-fc00-4461-919b-f52227bc0c58.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13319,7 +13916,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13344,7 +13941,7 @@
    "image": "https://mms.immowelt.de/e/a/5/f/ea5f2235-e346-4c25-995b-5d765e9012ec.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13401,7 +13998,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13410,7 +14007,7 @@
     ]
    ],
    "same_as": [
-    "immowelt:2b82d132-a9f6-4e90-b04b-15c932227d5a"
+    "immowelt:5e28a7bc-425a-43cf-af18-c4ddf6606cbf"
    ]
   },
   "immowelt:e78ea609-6fb5-43c0-b495-6a0af4a8a51a": {
@@ -13457,7 +14054,7 @@
    "image": "https://mms.immowelt.de/2/4/2/9/2429f3f8-1765-46d0-9abe-6ed0fcf8ca9f.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13483,7 +14080,7 @@
    "image": "https://mms.immowelt.de/3/f/f/e/3ffef4fa-bc1e-4b90-b696-f53ce60825ae.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13510,7 +14107,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13538,7 +14135,7 @@
    "image": "https://mms.immowelt.de/f/0/5/a/f05aeb9a-4f1c-4a38-ae09-424349174fbb.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13564,7 +14161,7 @@
    "image": "https://mms.immowelt.de/c/f/c/6/cfc67312-96a1-4afc-a785-410791b1bf27.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13594,7 +14191,7 @@
    "image": "https://mms.immowelt.de/6/0/9/9/6099b89d-d54a-44dc-bfe0-ac3ac210f045.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13627,7 +14224,7 @@
    "image": "https://mms.immowelt.de/a/d/0/d/ad0d315f-60d4-449e-acbd-344d1f86fb90.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13684,7 +14281,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13710,7 +14307,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13739,7 +14336,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13765,7 +14362,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -13773,7 +14370,7 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-23",
+   "gone": "2026-12-04",
    "reappeared": "2026-11-27"
   },
   "immowelt:ecda9aef-1172-4cbb-b7af-47ccd471ff57": {
@@ -13792,7 +14389,7 @@
    "image": "https://mms.immowelt.de/5/2/c/1/52c11e6f-073b-4769-942a-da4f18fa073b.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13819,7 +14416,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13829,6 +14426,32 @@
    ],
    "same_as": [
     "kleinanzeigen:3583089167"
+   ]
+  },
+  "immowelt:edca1877-28ea-4529-82f0-cbe8b970344d": {
+   "source": "immowelt",
+   "source_id": "edca1877-28ea-4529-82f0-cbe8b970344d",
+   "url": "https://www.immowelt.de/expose/edca1877-28ea-4529-82f0-cbe8b970344d",
+   "kind": "flat",
+   "title": "Maisonette",
+   "price": 549000,
+   "size_m2": 186.0,
+   "rooms": 5.0,
+   "zip": "53229",
+   "district": "Holzlar",
+   "plot_m2": null,
+   "energy_class": "G",
+   "image": "https://mms.immowelt.de/2/2/d/8/22d8d67a-87ff-4563-b8b0-2cdfbca93cd3.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-04",
+     549000
+    ]
    ]
   },
   "immowelt:eef2560a-e400-4b8c-ad40-46fffd1b4cdd": {
@@ -13849,17 +14472,14 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      520000
     ]
    ],
-   "same_as": [
-    "immowelt:24715c72-d0fe-430d-bc57-468ef7b2b719",
-    "kleinanzeigen:3584445890"
-   ]
+   "gone": "2026-12-04"
   },
   "immowelt:f0b9a328-9ba4-4f00-8ac6-2a5f9b284313": {
    "source": "immowelt",
@@ -13877,7 +14497,7 @@
    "image": "https://mms.immowelt.de/9/2/c/e/92cee6d6-114a-4783-af45-0ca52439e4c7.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13930,7 +14550,7 @@
    "image": "https://mms.immowelt.de/1/6/a/5/16a54c1a-8fe8-47f0-af80-c7f8eb7b63ca.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13956,7 +14576,7 @@
    "image": "https://mms.immowelt.de/9/3/5/a/935a9417-3539-40bf-9868-741e18ecb5b0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -13986,7 +14606,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14012,7 +14632,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14037,7 +14657,7 @@
    "image": "https://mms.immowelt.de/b/b/8/3/bb83f847-8ce6-4a49-98bf-656c723d605d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14067,7 +14687,7 @@
    "image": "https://mms.immowelt.de/4/e/7/4/4e74757d-7330-48d3-96fb-4db92f9640c7.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14096,7 +14716,7 @@
    "image": "https://mms.immowelt.de/9/a/a/0/9aa0f88f-552c-4adf-a99e-a1a6577921cc.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14149,7 +14769,7 @@
    "image": "https://mms.immowelt.de/0/9/5/2/09529791-156f-4765-a4f5-215f7dff6163.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14178,7 +14798,7 @@
    "image": "https://mms.immowelt.de/5/c/7/4/5c740dde-3cd8-4d7a-b5e7-8a0d43244612.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14209,7 +14829,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14235,14 +14855,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-01",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      799000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-04"
   },
   "immowelt:f72add35-5ea8-44b8-a74f-e7b004fb57c2": {
    "source": "immowelt",
@@ -14260,7 +14881,7 @@
    "image": "https://mms.immowelt.de/3/a/c/9/3ac9de81-a1bd-408f-a757-f5cfcce54462.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14287,7 +14908,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14314,7 +14935,7 @@
    "image": "https://mms.immowelt.de/2/c/f/d/2cfdf685-a4c9-4c07-9f21-238790109c49.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14370,7 +14991,7 @@
    "image": "https://mms.immowelt.de/5/e/3/6/5e36073d-9323-42ed-94bc-c938015cd370.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14423,7 +15044,7 @@
    "image": "https://mms.immowelt.de/f/9/4/d/f94d2d7e-d142-44be-8be5-3dd50a735521.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14449,7 +15070,7 @@
    "image": "https://mms.immowelt.de/3/8/5/2/3852f718-4c53-4e3c-898d-43c69b46470d.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14475,7 +15096,7 @@
    "image": "https://mms.immowelt.de/e/1/e/4/e1e480aa-9c7d-4a49-b40a-6db6023b53d0.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14556,7 +15177,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14581,7 +15202,7 @@
    "image": "https://mms.immowelt.de/b/7/5/e/b75e2f22-64ce-47d2-ab26-1b512b4f7b03.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -14607,7 +15228,7 @@
    "image": "https://mms.immowelt.de/5/b/1/5/5b15610a-3ae9-4bd4-8f5c-a3ceb4cbc5e6.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -15890,10 +16511,7 @@
      349000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "immowelt:c79fd9ef-19ba-4bd4-9460-5a33166e3dd9"
-   ]
+   "new_build": false
   },
   "kleinanzeigen:3321855085": {
    "source": "kleinanzeigen",
@@ -16176,7 +16794,10 @@
      680000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "immowelt:076530a2-4c1b-43bc-a444-329bb3d4a04e"
+   ]
   },
   "kleinanzeigen:3384343575": {
    "source": "kleinanzeigen",
@@ -17087,9 +17708,6 @@
      "2026-11-29",
      296000
     ]
-   ],
-   "same_as": [
-    "immowelt:5c43f461-44ec-4cb2-812e-524e8b67e18c"
    ]
   },
   "kleinanzeigen:3467152296": {
@@ -18338,10 +18956,7 @@
      399000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "immowelt:b2c462ed-ee4e-4422-b29d-03dc26271407"
-   ]
+   "new_build": false
   },
   "kleinanzeigen:3520374159": {
    "source": "kleinanzeigen",
@@ -18423,9 +19038,6 @@
      "2026-11-29",
      329000
     ]
-   ],
-   "same_as": [
-    "immowelt:3dc1516e-6169-4475-91bb-48520b5608ea"
    ]
   },
   "kleinanzeigen:3521322883": {
@@ -20172,9 +20784,6 @@
      "2026-11-29",
      545900
     ]
-   ],
-   "same_as": [
-    "immowelt:9f4a2a70-1a25-48dc-b17e-f41bab6092c3"
    ]
   },
   "kleinanzeigen:3554927981": {
@@ -20232,10 +20841,7 @@
    ],
    "new_build": false,
    "gone": "2026-11-18",
-   "reappeared": "2026-11-29",
-   "same_as": [
-    "immowelt:812cd088-c589-48ac-b73e-dadc0f9e0fb5"
-   ]
+   "reappeared": "2026-11-29"
   },
   "kleinanzeigen:3555313371": {
    "source": "kleinanzeigen",
@@ -20980,7 +21586,10 @@
      399000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "immowelt:41ed9505-a780-4f41-8686-c9c77c3b960e"
+   ]
   },
   "kleinanzeigen:3566778582": {
    "source": "kleinanzeigen",
@@ -22794,8 +23403,9 @@
    ],
    "same_as": [
     "immowelt:116175e9-d2bd-482e-8290-7f988995f2c0",
+    "immowelt:1354facd-de72-4423-8529-8067b026885f",
     "immowelt:1955f052-d8d9-4166-ba19-2aab7dba4d07",
-    "immowelt:5309427e-32f1-4045-b6d2-79f32a6f58cc"
+    "immowelt:c2c6c35c-1a19-43ac-9548-c28f06c595d4"
    ]
   },
   "kleinanzeigen:3583089064": {
@@ -23072,8 +23682,7 @@
    ],
    "same_as": [
     "immowelt:24715c72-d0fe-430d-bc57-468ef7b2b719",
-    "immowelt:8e4ed498-8e36-4b73-8499-66f7a82693f4",
-    "immowelt:eef2560a-e400-4b8c-ad40-46fffd1b4cdd"
+    "immowelt:8e4ed498-8e36-4b73-8499-66f7a82693f4"
    ]
   },
   "kleinanzeigen:3584452356": {
@@ -23102,8 +23711,8 @@
     ]
    ],
    "same_as": [
-    "immowelt:3553a77a-a944-4247-a3a8-90bb31907e91",
-    "immowelt:77e6ed4c-06b9-4790-b953-e8226bd43f8d"
+    "immowelt:77e6ed4c-06b9-4790-b953-e8226bd43f8d",
+    "immowelt:d966ff75-cf18-4295-a973-d67177b40e0e"
    ]
   },
   "kleinanzeigen:3584577618": {
@@ -23148,10 +23757,10 @@
    "district": "Röttgen",
    "plot_m2": null,
    "energy_class": "G",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzYzMDYyL20waWJyeXdp?sig=ND4H1gAvULBYVEHb__GCBiEZDgQsOu-EXUSD9CxeHq0&exp=1796212629",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzYzMDYyL20waWJyeXdp?sig=84Wjabt7szf7rNqfMBZzi02h-yikOgi1k3C2kOoxHyg&exp=1796407292",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -23167,22 +23776,26 @@
    "url": "https://www.ohne-makler.net/immobilie/393836/",
    "kind": "house",
    "title": "Hier ist Wohlfühlen angesagt!",
-   "price": 799000,
+   "price": 820000,
    "size_m2": 207.0,
    "rooms": 6.0,
    "zip": "53343",
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": "C",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzkzODM2LzB2MTdvNXBv?sig=1wMAUyOnPZrTIRcyHZPB2dIns8cGU0OlyeEx3sBJdt4&exp=1796212629",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzkzODM2LzB2MTdvNXBv?sig=samFS5xWCov2hG1MstMaH9kpQ6q_K-1T1tsNEcFAw8Q&exp=1796407292",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
      "2026-11-15",
      799000
+    ],
+    [
+     "2026-12-04",
+     820000
     ]
    ],
    "new_build": false,
@@ -23204,10 +23817,10 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": "C",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDE0MTc1LzNkcHR4Z2k0?sig=VexEdQFTaayBscB4K0e67RyqaBTeFpyCkKwV0szZJrw&exp=1796212623",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDE0MTc1LzNkcHR4Z2k0?sig=9UNlSUrC8LozkALha_0RuqgtZ_5BdegBaN2w5cxtCV0&exp=1796407285",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -23234,10 +23847,10 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": "G",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDI4MTk4L2Jzb25nYjVx?sig=xxNeNmCaanp02Thdt5WJZ9MZZIcl7qSg8qrKfQWwgpU&exp=1796212629",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDI4MTk4L2Jzb25nYjVx?sig=Sb3CCp9A0-APDki0yQJoPM_mjgOW1MiTQrhlTvcXzck&exp=1796407292",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -23264,10 +23877,10 @@
    "district": null,
    "plot_m2": null,
    "energy_class": "D",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDU4ODY2L2tkYW9td2dt?sig=5zrw883-zJ0KopgAqT-jrRFQIjptLtyMDyQgVO358-A&exp=1796212629",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDU4ODY2L2tkYW9td2dt?sig=8-zj_Z1VjNPqvCyxdpVPd3lsqw0kqCxNVy3a0L7lrv0&exp=1796407292",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -23275,10 +23888,7 @@
      729000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "immowelt:9935d600-e3a1-4f8b-9a0c-a6e7d01068fc"
-   ]
+   "new_build": false
   },
   "ohnemakler:464198": {
    "source": "ohnemakler",
@@ -23293,10 +23903,10 @@
    "district": "Brüser Berg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDY0MTk4L3V2czcyZ3R4?sig=0xWu0VvIeeQgK1Kt1VfTO3li1FtWm1w_eNOqYmrXHVM&exp=1796212629",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDY0MTk4L3V2czcyZ3R4?sig=D6X7F_uDRyXfh5LunloO3A-Of7uQPWZ_7NARr_9jzUo&exp=1796407292",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -23322,10 +23932,10 @@
    "district": "Muffendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTEyNS9naHZxNjF2Ng?sig=zhN9GJMnBH1QYVGxlNdL2081Dz_Zg2aCAAYn1_OmeTs&exp=1796212623",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTEyNS9naHZxNjF2Ng?sig=wxNRwEQHkYi_VHNsFwSm4Kzhg9a8Yq6c9vQZZmvNO4o&exp=1796407285",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -23348,10 +23958,10 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTcwMC9xdWphZnkwZQ?sig=WGCI1mzK9ErbBw_mUcMweT86M_BN3Awvamr8cpAXVVE&exp=1796212623",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTcwMC9xdWphZnkwZQ?sig=KZ8BxRp3SKn2cFciGm2tDSqArduJ8MnCdLixzX1svdc&exp=1796407285",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -23434,10 +24044,10 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": "E",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDkzNzM0L2ZrNXY2dGhk?sig=2lL94X2H1SKMnVA06NyA1h0poaSp8VZrXsJT2PQIFII&exp=1796212629",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDkzNzM0L2ZrNXY2dGhk?sig=q_Y9UFfEwSfdJ7hXbkxd_lAKWo-cELTyn4Dx1Es7jwo&exp=1796407292",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -23464,10 +24074,10 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": "F",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDk3ODg4L2I0cXYwaTZj?sig=OJC-VrJrGbtM5bIpQgKCO5BDNWUSIiUYXpAjUr5Nbmw&exp=1796212629",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDk3ODg4L2I0cXYwaTZj?sig=io8hJQbgG-HQy3b76FN5t9Uf4IKd5Sc410vlLzgrMdQ&exp=1796407292",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
@@ -23520,10 +24130,10 @@
    "district": "Lengsdorf",
    "plot_m2": null,
    "energy_class": "E",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvbGlzdGluZ19mbG93LzUyODEzL2Y4YzdjNjZhODRlNjRjMjRiY2QxYzJkZmUyMmI3ZjBhLmpwZw?sig=wafKQGW8Q7d4kU7sWYi93zYVs0F4ktPJsPTEKx-DZKs&exp=1796212623",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvbGlzdGluZ19mbG93LzUyODEzL2Y4YzdjNjZhODRlNjRjMjRiY2QxYzJkZmUyMmI3ZjBhLmpwZw?sig=10CPL7JgD_Ygkx0_TsTiT5IswMbF0mWA5NZl9SXMgkQ&exp=1796407285",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "active": true,
    "price_history": [
     [
