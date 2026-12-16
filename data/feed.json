@@ -3,14 +3,6 @@
  "runs": [
   {
    "date": "2026-11-15",
-   "source": "kleinanzeigen",
-   "ok": true,
-   "requests": 15,
-   "offers": 246,
-   "errors": []
-  },
-  {
-   "date": "2026-11-15",
    "source": "ohnemakler",
    "ok": true,
    "requests": 16,
@@ -487,6 +479,14 @@
    "requests": 14,
    "offers": 8,
    "errors": []
+  },
+  {
+   "date": "2026-12-16",
+   "source": "kleinanzeigen",
+   "ok": true,
+   "requests": 15,
+   "offers": 176,
+   "errors": []
   }
  ],
  "offers": {
@@ -802,7 +802,10 @@
      525000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3413170565"
+   ]
   },
   "immowelt:04cc2102-9ad4-4b71-9278-4a333764b754": {
    "source": "immowelt",
@@ -886,7 +889,7 @@
    ],
    "new_build": false,
    "same_as": [
-    "kleinanzeigen:3594469157"
+    "kleinanzeigen:3599017053"
    ]
   },
   "immowelt:06334f16-a4d8-4d5f-b7c7-5cc83a48337e": {
@@ -998,7 +1001,7 @@
    ],
    "same_as": [
     "immowelt:872ee498-c2ef-4e07-b15c-dc4d21bc1bb0",
-    "kleinanzeigen:3594464332"
+    "kleinanzeigen:3599009479"
    ]
   },
   "immowelt:076530a2-4c1b-43bc-a444-329bb3d4a04e": {
@@ -1160,9 +1163,6 @@
      "2026-12-07",
      475000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3568048601"
    ]
   },
   "immowelt:09424586-7496-4659-aa57-d22389875342": {
@@ -1375,6 +1375,9 @@
      "2026-11-25",
      274000
     ]
+   ],
+   "same_as": [
+    "kleinanzeigen:3483386243"
    ]
   },
   "immowelt:0b7b2487-6f31-446e-9d34-13e1b8ee8307": {
@@ -2192,9 +2195,6 @@
      "2026-11-21",
      699000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3577061948"
    ]
   },
   "immowelt:17385c14-4a4c-484e-a9b8-767ddfb5a34a": {
@@ -2301,10 +2301,7 @@
      275720
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3407630400"
-   ]
+   "new_build": false
   },
   "immowelt:1955f052-d8d9-4166-ba19-2aab7dba4d07": {
    "source": "immowelt",
@@ -2517,10 +2514,7 @@
      446000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3112316515"
-   ]
+   "new_build": false
   },
   "immowelt:1db9878d-950b-4959-a8bd-2e621a01bcc7": {
    "source": "immowelt",
@@ -2760,7 +2754,7 @@
     ]
    ],
    "same_as": [
-    "kleinanzeigen:3594464332"
+    "kleinanzeigen:3599009479"
    ]
   },
   "immowelt:224461cb-5920-4cfe-a102-976619b1307b": {
@@ -2977,7 +2971,8 @@
    ],
    "new_build": false,
    "same_as": [
-    "immowelt:852feb3d-64f3-4d19-b4a4-c21817c3917b"
+    "immowelt:852feb3d-64f3-4d19-b4a4-c21817c3917b",
+    "kleinanzeigen:3539759172"
    ]
   },
   "immowelt:2494571d-b751-4a44-84f9-3bcdc1ff6231": {
@@ -3305,10 +3300,7 @@
      349000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3561644237"
-   ]
+   "new_build": false
   },
   "immowelt:2775b78d-af99-483f-b790-69135a00f2f2": {
    "source": "immowelt",
@@ -3441,6 +3433,9 @@
      "2026-11-25",
      295000
     ]
+   ],
+   "same_as": [
+    "kleinanzeigen:3539759172"
    ]
   },
   "immowelt:294bbe6b-1691-41e1-9454-977e3b00a0f8": {
@@ -4071,7 +4066,7 @@
    ],
    "same_as": [
     "immowelt:8e63ea7a-534b-40cf-9d34-5084418b32b0",
-    "kleinanzeigen:3594472587"
+    "kleinanzeigen:3599020297"
    ]
   },
   "immowelt:33319430-ce87-4c69-824f-e518ca8df2a6": {
@@ -4259,10 +4254,7 @@
      290000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3562345072"
-   ]
+   "new_build": false
   },
   "immowelt:3719f8b3-bf60-4a29-a34c-d71236456b65": {
    "source": "immowelt",
@@ -4388,9 +4380,6 @@
      "2026-12-09",
      995000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3594408647"
    ]
   },
   "immowelt:3811094d-5a77-41aa-80ec-9f72535f7802": {
@@ -4803,7 +4792,8 @@
    "new_build": false,
    "same_as": [
     "immowelt:6ca1108d-b64a-4ea4-9ca1-df1830292023",
-    "immowelt:a533b55b-42db-4166-ae73-0d1b9f5bb068"
+    "immowelt:a533b55b-42db-4166-ae73-0d1b9f5bb068",
+    "kleinanzeigen:3282873847"
    ]
   },
   "immowelt:408ee458-b2ae-44a5-8843-68e1d179b776": {
@@ -4830,9 +4820,6 @@
      "2026-12-05",
      388000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3590252661"
    ]
   },
   "immowelt:41d7a89a-04e2-4fad-addb-f1dffb1a9880": {
@@ -4889,10 +4876,7 @@
    ],
    "new_build": false,
    "gone": "2026-11-18",
-   "reappeared": "2026-12-04",
-   "same_as": [
-    "kleinanzeigen:3566321893"
-   ]
+   "reappeared": "2026-12-04"
   },
   "immowelt:428722bb-5be5-4513-9c67-c7a2e5775d16": {
    "source": "immowelt",
@@ -5240,8 +5224,7 @@
    ],
    "new_build": false,
    "same_as": [
-    "immowelt:6db60fee-bfa6-4a8d-b0f7-20ef365c0889",
-    "kleinanzeigen:3118230623"
+    "immowelt:6db60fee-bfa6-4a8d-b0f7-20ef365c0889"
    ]
   },
   "immowelt:472a6895-9373-4801-8bff-e5a37a4a460b": {
@@ -5719,7 +5702,7 @@
    ],
    "same_as": [
     "immowelt:897e910f-26bb-457a-baf6-7933f5a2c798",
-    "kleinanzeigen:3594469157"
+    "kleinanzeigen:3599017053"
    ]
   },
   "immowelt:4da7b9c6-add2-418a-90c4-e7bd60ecfb18": {
@@ -6098,6 +6081,9 @@
      "2026-12-16",
      629000
     ]
+   ],
+   "same_as": [
+    "kleinanzeigen:3598957712"
    ]
   },
   "immowelt:52fee7d0-767c-4064-8862-b57d57da376f": {
@@ -6502,7 +6488,10 @@
      529000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3437396634"
+   ]
   },
   "immowelt:59fe1ed3-8a4a-4c59-bbbd-63f6645de784": {
    "source": "immowelt",
@@ -7119,9 +7108,6 @@
      "2026-12-04",
      185000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3588368664"
    ]
   },
   "immowelt:637c3ead-5af3-4ff4-a859-54be6c2eea5f": {
@@ -7148,9 +7134,6 @@
      "2026-11-25",
      625000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3581539470"
    ]
   },
   "immowelt:64703ace-10ab-4cc3-8e33-645426d7d2bd": {
@@ -7234,7 +7217,10 @@
    ],
    "new_build": false,
    "gone": "2026-12-05",
-   "reappeared": "2026-12-11"
+   "reappeared": "2026-12-11",
+   "same_as": [
+    "kleinanzeigen:3484455156"
+   ]
   },
   "immowelt:64f3f79a-1501-4b1f-ac9c-1054c777266a": {
    "source": "immowelt",
@@ -7723,7 +7709,10 @@
      399000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3569821746"
+   ]
   },
   "immowelt:6ca1108d-b64a-4ea4-9ca1-df1830292023": {
    "source": "immowelt",
@@ -7752,7 +7741,10 @@
    "new_build": false,
    "same_as": [
     "immowelt:40781f86-249f-4a30-97cc-c6130c7c5f1a",
-    "immowelt:a533b55b-42db-4166-ae73-0d1b9f5bb068"
+    "immowelt:a533b55b-42db-4166-ae73-0d1b9f5bb068",
+    "kleinanzeigen:3282873844",
+    "kleinanzeigen:3282873847",
+    "kleinanzeigen:3282873849"
    ]
   },
   "immowelt:6cfc9257-5c4f-427f-bba5-3f62893ad3be": {
@@ -7808,9 +7800,6 @@
      "2026-11-19",
      955000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3374943109"
    ]
   },
   "immowelt:6db60fee-bfa6-4a8d-b0f7-20ef365c0889": {
@@ -7843,8 +7832,7 @@
    ],
    "new_build": false,
    "same_as": [
-    "immowelt:46c6c365-b4cc-4f71-83cb-299b2fe772dc",
-    "kleinanzeigen:3118230623"
+    "immowelt:46c6c365-b4cc-4f71-83cb-299b2fe772dc"
    ]
   },
   "immowelt:6dcaab9c-b97b-4ad1-b66f-848bb6e9b49f": {
@@ -8056,10 +8044,7 @@
      995000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3481194847"
-   ]
+   "new_build": false
   },
   "immowelt:713a4c49-e7ed-4429-bb99-40c3ede472f9": {
    "source": "immowelt",
@@ -8387,7 +8372,7 @@
     ]
    ],
    "same_as": [
-    "kleinanzeigen:3594472384"
+    "kleinanzeigen:3599020096"
    ]
   },
   "immowelt:75543cfb-f43f-4409-a5e2-c9230a471e17": {
@@ -9118,8 +9103,7 @@
    ],
    "new_build": false,
    "same_as": [
-    "immowelt:af18d5c4-2a89-4a50-aa4d-b27dd53ef4c3",
-    "kleinanzeigen:3554447515"
+    "immowelt:af18d5c4-2a89-4a50-aa4d-b27dd53ef4c3"
    ]
   },
   "immowelt:80125655-15aa-46c2-8489-64f028462b7e": {
@@ -9309,7 +9293,10 @@
    ],
    "new_build": false,
    "gone": "2026-12-05",
-   "reappeared": "2026-12-09"
+   "reappeared": "2026-12-09",
+   "same_as": [
+    "kleinanzeigen:3436910187"
+   ]
   },
   "immowelt:830da780-b4e0-46b3-8210-6020ab38f39b": {
    "source": "immowelt",
@@ -9366,10 +9353,7 @@
      289000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3554447514"
-   ]
+   "new_build": false
   },
   "immowelt:836cb46d-55e3-4f0e-ac91-3eff745eebb6": {
    "source": "immowelt",
@@ -9450,10 +9434,7 @@
    ],
    "new_build": false,
    "gone": "2026-12-01",
-   "reappeared": "2026-12-09",
-   "same_as": [
-    "kleinanzeigen:3507753086"
-   ]
+   "reappeared": "2026-12-09"
   },
   "immowelt:846af7ce-de10-45d3-aec5-395c0362f14e": {
    "source": "immowelt",
@@ -9589,7 +9570,8 @@
     ]
    ],
    "same_as": [
-    "immowelt:2482115e-6863-4a65-a9e8-f28e7f8aa23f"
+    "immowelt:2482115e-6863-4a65-a9e8-f28e7f8aa23f",
+    "kleinanzeigen:3539759172"
    ]
   },
   "immowelt:85403596-8de8-4785-b740-c99b7a8bb46e": {
@@ -9781,7 +9763,7 @@
    ],
    "same_as": [
     "immowelt:0739b34a-8e2d-4355-aabe-acbdeb636b4b",
-    "kleinanzeigen:3594464332"
+    "kleinanzeigen:3599009479"
    ]
   },
   "immowelt:872fd892-a63a-49e0-b161-3c3fe7044304": {
@@ -9976,7 +9958,7 @@
    ],
    "same_as": [
     "immowelt:4d3a1601-8469-48c1-b8d6-aec235e6aa34",
-    "kleinanzeigen:3594469157"
+    "kleinanzeigen:3599017053"
    ]
   },
   "immowelt:8997d098-1dce-47f6-a4cb-b26750e124df": {
@@ -10331,7 +10313,7 @@
    ],
    "same_as": [
     "immowelt:3325895c-ea4b-42d4-ab3a-56cbff15d627",
-    "kleinanzeigen:3594472587"
+    "kleinanzeigen:3599020297"
    ]
   },
   "immowelt:8f10e4a2-7144-48ea-a679-7702ac01e73e": {
@@ -10521,10 +10503,7 @@
      788600
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3433667996"
-   ]
+   "new_build": false
   },
   "immowelt:91c5e281-4c43-4fd0-8c79-0a0ba8bd87a8": {
    "source": "immowelt",
@@ -10578,6 +10557,9 @@
      "2026-12-16",
      549000
     ]
+   ],
+   "same_as": [
+    "kleinanzeigen:3600161644"
    ]
   },
   "immowelt:923a1721-5ed0-4883-a683-bbee4ce2eadb": {
@@ -10711,7 +10693,10 @@
      460000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3512860765"
+   ]
   },
   "immowelt:944cbd7f-b398-497c-b41e-64cb8bdbffcb": {
    "source": "immowelt",
@@ -10818,7 +10803,10 @@
      430000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3569692994"
+   ]
   },
   "immowelt:96e8bf41-66cf-44cf-b417-1113c99022fd": {
    "source": "immowelt",
@@ -10923,6 +10911,9 @@
      "2026-12-07",
      239000
     ]
+   ],
+   "same_as": [
+    "kleinanzeigen:3282873847"
    ]
   },
   "immowelt:986c89dc-5fd6-4176-a85e-fe483a5988a4": {
@@ -11351,7 +11342,10 @@
      1290000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3542545199"
+   ]
   },
   "immowelt:a04bdc9a-61f6-4aac-9fec-8a99bc781157": {
    "source": "immowelt",
@@ -11434,10 +11428,7 @@
      277000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:2406109928"
-   ]
+   "new_build": false
   },
   "immowelt:a157aba6-152a-4768-a8f7-270e2568cbb1": {
    "source": "immowelt",
@@ -11624,9 +11615,6 @@
      "2026-12-05",
      549000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3590974187"
    ]
   },
   "immowelt:a3f9da46-f192-49c7-8ec2-99afbfbe73c3": {
@@ -11740,7 +11728,10 @@
    "new_build": false,
    "same_as": [
     "immowelt:40781f86-249f-4a30-97cc-c6130c7c5f1a",
-    "immowelt:6ca1108d-b64a-4ea4-9ca1-df1830292023"
+    "immowelt:6ca1108d-b64a-4ea4-9ca1-df1830292023",
+    "kleinanzeigen:3282873844",
+    "kleinanzeigen:3282873847",
+    "kleinanzeigen:3282873849"
    ]
   },
   "immowelt:a57853c3-4884-48c4-93cc-c626d6b68cdf": {
@@ -12063,7 +12054,10 @@
      695000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3358040820"
+   ]
   },
   "immowelt:a8d2ac30-d398-4c0f-8dff-8fa15fab6320": {
    "source": "immowelt",
@@ -12410,9 +12404,6 @@
      "2026-12-11",
      1500000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3583089064"
    ]
   },
   "immowelt:ae0d685c-7702-41cc-a9c8-835f9a639175": {
@@ -12495,6 +12486,7 @@
    ],
    "new_build": false,
    "same_as": [
+    "kleinanzeigen:3520434843",
     "ohnemakler:497888"
    ]
   },
@@ -12555,8 +12547,7 @@
    ],
    "new_build": false,
    "same_as": [
-    "immowelt:7ffb8cf7-74a0-4fad-a61c-2d3b884c84ad",
-    "kleinanzeigen:3554447515"
+    "immowelt:7ffb8cf7-74a0-4fad-a61c-2d3b884c84ad"
    ]
   },
   "immowelt:af218938-88a3-46e7-b16e-a93114af8335": {
@@ -12960,10 +12951,7 @@
      990000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3481019341"
-   ]
+   "new_build": false
   },
   "immowelt:b4de6e3c-828b-4b83-bd77-acba6e8aaabe": {
    "source": "immowelt",
@@ -13012,7 +13000,10 @@
    ],
    "new_build": false,
    "gone": "2026-12-11",
-   "reappeared": "2026-12-13"
+   "reappeared": "2026-12-13",
+   "same_as": [
+    "kleinanzeigen:3484379247"
+   ]
   },
   "immowelt:b70ad03e-9a16-42d6-a9b9-01236f22aae5": {
    "source": "immowelt",
@@ -13252,8 +13243,7 @@
    ],
    "new_build": false,
    "same_as": [
-    "kleinanzeigen:3137875649",
-    "kleinanzeigen:3594462386"
+    "kleinanzeigen:3599014617"
    ]
   },
   "immowelt:bb2478b3-fe95-4eea-975a-5d973b4a838d": {
@@ -13336,8 +13326,7 @@
    ],
    "same_as": [
     "immowelt:e914b0c7-af6e-4149-92a8-f85d9f85b453",
-    "kleinanzeigen:3137875649",
-    "kleinanzeigen:3594462386"
+    "kleinanzeigen:3599014617"
    ]
   },
   "immowelt:bcfa696e-7fed-4aeb-a42e-b69e479444b9": {
@@ -14373,7 +14362,8 @@
    ],
    "new_build": false,
    "same_as": [
-    "immowelt:dcece25f-e8f4-46a5-b407-1d959b8010a8"
+    "immowelt:dcece25f-e8f4-46a5-b407-1d959b8010a8",
+    "kleinanzeigen:2843885062"
    ]
   },
   "immowelt:d096f201-4645-4210-b1ec-2f6867c94cd0": {
@@ -14958,7 +14948,10 @@
      995000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3570313398"
+   ]
   },
   "immowelt:db787e78-67a0-4cd7-83d6-d402e1e1023b": {
    "source": "immowelt",
@@ -15099,7 +15092,8 @@
    ],
    "new_build": false,
    "same_as": [
-    "immowelt:d03d0ec4-de8f-4790-adac-09ec6f35a6ae"
+    "immowelt:d03d0ec4-de8f-4790-adac-09ec6f35a6ae",
+    "kleinanzeigen:2843885062"
    ]
   },
   "immowelt:dd188954-8816-4958-9eb5-ca809b86ee54": {
@@ -15792,6 +15786,9 @@
      "2026-12-16",
      229000
     ]
+   ],
+   "same_as": [
+    "kleinanzeigen:3599004048"
    ]
   },
   "immowelt:e4734cd9-d416-476f-bacb-ead07ee2be56": {
@@ -15871,6 +15868,9 @@
      "2026-12-01",
      249000
     ]
+   ],
+   "same_as": [
+    "kleinanzeigen:3437710906"
    ]
   },
   "immowelt:e4f9d3fb-35c5-4639-8d08-d39bdf247ed5": {
@@ -15897,7 +15897,10 @@
      495000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3556257295"
+   ]
   },
   "immowelt:e5167713-5f7e-4b00-bfba-f0962d5f6da6": {
    "source": "immowelt",
@@ -16027,7 +16030,7 @@
     ]
    ],
    "same_as": [
-    "kleinanzeigen:3594472587"
+    "kleinanzeigen:3599020297"
    ]
   },
   "immowelt:e78ea609-6fb5-43c0-b495-6a0af4a8a51a": {
@@ -16082,10 +16085,7 @@
      900000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3514429429"
-   ]
+   "new_build": false
   },
   "immowelt:e8538c29-58d5-41f9-ad54-a279c6326ffb": {
    "source": "immowelt",
@@ -16189,7 +16189,10 @@
      478000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3569266146"
+   ]
   },
   "immowelt:e914b0c7-af6e-4149-92a8-f85d9f85b453": {
    "source": "immowelt",
@@ -16218,8 +16221,7 @@
    ],
    "same_as": [
     "immowelt:bcf792e2-3473-4ef1-9658-bdd264221d65",
-    "kleinanzeigen:3137875649",
-    "kleinanzeigen:3594462386"
+    "kleinanzeigen:3599014617"
    ]
   },
   "immowelt:e9478f7a-c8e4-4211-b143-29a7f77fdb11": {
@@ -16391,6 +16393,9 @@
      "2026-12-16",
      248000
     ]
+   ],
+   "same_as": [
+    "kleinanzeigen:3599604048"
    ]
   },
   "immowelt:ea46853e-616c-49e2-aaf7-dd4691c7a6dc": {
@@ -16502,7 +16507,10 @@
    ],
    "new_build": false,
    "gone": "2026-12-07",
-   "reappeared": "2026-12-09"
+   "reappeared": "2026-12-09",
+   "same_as": [
+    "kleinanzeigen:3506277956"
+   ]
   },
   "immowelt:ece666fe-8fa2-49ff-8fd3-94d1c3eac739": {
    "source": "immowelt",
@@ -16689,10 +16697,7 @@
      895000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3351948668"
-   ]
+   "new_build": false
   },
   "immowelt:f23c21f5-8f12-4d4c-a716-85545cfa8274": {
    "source": "immowelt",
@@ -16747,9 +16752,6 @@
      "2026-12-11",
      700000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3583089167"
    ]
   },
   "immowelt:f2bcb3c2-7bc6-415b-a2e7-5d3780cd9b6d": {
@@ -17017,7 +17019,10 @@
      196000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3542310953"
+   ]
   },
   "immowelt:f6da33a4-d415-438c-a446-dca6c25d5d99": {
    "source": "immowelt",
@@ -17182,10 +17187,7 @@
    ],
    "new_build": false,
    "gone": "2026-12-01",
-   "reappeared": "2026-12-16",
-   "same_as": [
-    "kleinanzeigen:3593650215"
-   ]
+   "reappeared": "2026-12-16"
   },
   "immowelt:f9eef90b-abad-4fb1-9885-9d693d0ee98a": {
    "source": "immowelt",
@@ -17342,10 +17344,7 @@
      214000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3496562695"
-   ]
+   "new_build": false
   },
   "immowelt:fd19a4d9-1f05-40a8-860a-2446f9cbfafe": {
    "source": "immowelt",
@@ -17477,7 +17476,10 @@
      300000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "same_as": [
+    "kleinanzeigen:3541980993"
+   ]
   },
   "immowelt:ff907ec9-1198-4b36-9259-fb24dfa32af8": {
    "source": "immowelt",
@@ -17669,18 +17671,15 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      277000
     ]
    ],
-   "gone": "2026-12-09",
-   "reappeared": "2026-12-11",
-   "same_as": [
-    "immowelt:a146e341-eeab-4deb-a069-eb1c366c0af9"
-   ]
+   "gone": "2026-12-16",
+   "reappeared": "2026-12-11"
   },
   "kleinanzeigen:2644290289": {
    "source": "kleinanzeigen",
@@ -17695,10 +17694,10 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d2/d21592e1-b6df-48ae-b3fc-65e15d1bce7f?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6b10112-c86f-4a6c-9878-3901cc4aa6a6?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -17724,11 +17723,11 @@
    "district": "Schweinheim",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2cd392f1-189f-41b9-bc68-aa8c3cd7ea2e?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/6615c39f-6893-45bd-9b6a-221e550a5ef1?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-18",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -17736,7 +17735,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-19"
+   "gone": "2026-11-19",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:2756059870": {
    "source": "kleinanzeigen",
@@ -17892,11 +17892,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ff607c1e-f3c1-4af0-b985-0200551b4772?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8e860bf7-57c9-4128-ade0-eb66aefff13f?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-29",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -17909,7 +17909,11 @@
    ],
    "new_build": false,
    "gone": "2026-12-09",
-   "reappeared": "2026-11-29"
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:d03d0ec4-de8f-4790-adac-09ec6f35a6ae",
+    "immowelt:dcece25f-e8f4-46a5-b407-1d959b8010a8"
+   ]
   },
   "kleinanzeigen:2844528683": {
    "source": "kleinanzeigen",
@@ -17927,7 +17931,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ea/eab0a97c-5d08-4b60-b68f-4b6d7a93d99a?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -18032,11 +18036,11 @@
    "district": "Lengsdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/7831c1d9-f9f2-4fd5-8cf8-537d5888a610?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ad/ade6ade5-0625-4a8d-97f1-5c20916f35c0?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -18044,7 +18048,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3013854369": {
    "source": "kleinanzeigen",
@@ -18096,16 +18101,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      446000
     ]
    ],
-   "same_as": [
-    "immowelt:1da1dfd4-003a-425a-b5ec-08d0783a7dba"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3117836312": {
    "source": "kleinanzeigen",
@@ -18152,17 +18155,14 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      299000
     ]
    ],
-   "same_as": [
-    "immowelt:46c6c365-b4cc-4f71-83cb-299b2fe772dc",
-    "immowelt:6db60fee-bfa6-4a8d-b0f7-20ef365c0889"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3137875649": {
    "source": "kleinanzeigen",
@@ -18182,18 +18182,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      1040000
     ]
    ],
-   "same_as": [
-    "immowelt:bb0a101b-7404-424d-8285-3eaf70be3d6c",
-    "immowelt:bcf792e2-3473-4ef1-9658-bdd264221d65",
-    "immowelt:e914b0c7-af6e-4149-92a8-f85d9f85b453"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3153408562": {
    "source": "kleinanzeigen",
@@ -18266,7 +18262,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -18318,10 +18314,10 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/08298003-4d8c-41d5-b168-7cdd4928d7f2?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/50/504918cd-a845-4483-a242-5b6f22a75612?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -18350,8 +18346,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e3a6c1d-dc92-4a4c-94b7-58a49fb3dbef?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -18359,7 +18355,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3198123097": {
    "source": "kleinanzeigen",
@@ -18434,13 +18431,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      249000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3224939148": {
    "source": "kleinanzeigen",
@@ -18485,7 +18483,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/42/42d335ef-15b2-4315-b74a-0b94f6314204?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -18555,26 +18553,35 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/bonn-endenich-kapitalanlage-eg-mit-3-zkb-mit-balkon-provisionsfrei-/3282873844-196-23694",
    "kind": "flat",
    "title": "Bonn-Endenich. Kapitalanlage EG. mit 3 ZKB mit Balkon - Provisionsfrei!",
-   "price": 234900,
+   "price": 229000,
    "size_m2": 78.7,
    "rooms": 3.0,
    "zip": "53121",
    "district": "Endenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdf309cd-ac4b-4a99-9987-9a79226c0716?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/db59a791-bea7-43ec-8a57-fee16aacbe7f?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-29",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
      234900
+    ],
+    [
+     "2026-12-16",
+     229000
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-09"
+   "gone": "2026-12-09",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:6ca1108d-b64a-4ea4-9ca1-df1830292023",
+    "immowelt:a533b55b-42db-4166-ae73-0d1b9f5bb068"
+   ]
   },
   "kleinanzeigen:3282873847": {
    "source": "kleinanzeigen",
@@ -18589,11 +18596,11 @@
    "district": "Endenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/63/63b361d8-f304-4967-842e-89841de35ba1?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/daa94fd8-1a9a-4a00-8b63-da2b74388f82?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-29",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -18601,7 +18608,14 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-09"
+   "gone": "2026-12-09",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:40781f86-249f-4a30-97cc-c6130c7c5f1a",
+    "immowelt:6ca1108d-b64a-4ea4-9ca1-df1830292023",
+    "immowelt:9850ae4c-73cd-4bb9-b37a-66aa59a0e046",
+    "immowelt:a533b55b-42db-4166-ae73-0d1b9f5bb068"
+   ]
   },
   "kleinanzeigen:3282873849": {
    "source": "kleinanzeigen",
@@ -18609,26 +18623,35 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/bn-endenich-vermietete-kapitalanlage-eg-mit-3-zkb-mit-balkon-provisionsfrei-/3282873849-196-23694",
    "kind": "flat",
    "title": "BN-Endenich. Vermietete Kapitalanlage EG mit 3 ZKB mit Balkon - Provisionsfrei!",
-   "price": 234900,
+   "price": 229000,
    "size_m2": 78.7,
    "rooms": 3.0,
    "zip": "53121",
    "district": "Endenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7a0451cf-5ebf-4c9a-8c59-b49100ceb237?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/852b1bc0-fdbf-4ce8-a7b2-a50e62747072?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
      234900
+    ],
+    [
+     "2026-12-16",
+     229000
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:6ca1108d-b64a-4ea4-9ca1-df1830292023",
+    "immowelt:a533b55b-42db-4166-ae73-0d1b9f5bb068"
+   ]
   },
   "kleinanzeigen:3282873903": {
    "source": "kleinanzeigen",
@@ -18636,26 +18659,31 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/bn-lessenich-vermietete-4-zimmer-wohnung-mit-balkon-u-garten/3282873903-196-23720",
    "kind": "flat",
    "title": "BN-Lessenich. vermietete 4 Zimmer Wohnung mit Balkon u. Garten",
-   "price": 309000,
+   "price": 279000,
    "size_m2": 99.0,
    "rooms": 4.0,
    "zip": "53123",
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fa/fa9e117f-6de6-4a39-9310-24eb915759fa?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ed/ed895a4f-bb0f-45b7-a670-d6c9a19689b5?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
      309000
+    ],
+    [
+     "2026-12-16",
+     279000
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3304613495": {
    "source": "kleinanzeigen",
@@ -18700,7 +18728,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/51/5177681d-c628-4f8a-8f10-0503cee36536?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -18757,7 +18785,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -18785,7 +18813,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3ea6f66a-e7ea-47ae-bf21-d38148af50e5?rule=$_1.AUTO",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -18806,7 +18834,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/858982ee-d523-403b-9e47-a1de860bbbb7?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -18859,7 +18887,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/6881610d-0fb0-43f8-a906-a36e0841cdca?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -18894,13 +18922,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      690000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3329842789": {
    "source": "kleinanzeigen",
@@ -18918,7 +18947,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f7b9501a-90e7-4962-9673-fbdc3649ae00?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -18975,7 +19004,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19029,16 +19058,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      895000
     ]
    ],
-   "same_as": [
-    "immowelt:f21631c3-2294-4c88-b241-95107ac03538"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3355391984": {
    "source": "kleinanzeigen",
@@ -19057,7 +19084,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19082,11 +19109,11 @@
    "district": "Endenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/fff75368-48ec-4517-8205-deaf82da25ae?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fa/fae479f4-2928-4827-bbc9-43b42e68065e?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -19094,7 +19121,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:a8771c48-4c00-4120-a0c1-6f5795a465f8"
+   ]
   },
   "kleinanzeigen:3374943109": {
    "source": "kleinanzeigen",
@@ -19114,16 +19145,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      955000
     ]
    ],
-   "same_as": [
-    "immowelt:6d4fb48f-c9b8-47e0-8913-f3a7a38e68ad"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3375725043": {
    "source": "kleinanzeigen",
@@ -19141,7 +19170,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8411038-c81d-4430-abc5-3233593dbebd?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19167,7 +19196,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/0436e5a4-b65b-453b-ab76-0430da7772b1?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19198,13 +19227,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      699000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3383396471": {
    "source": "kleinanzeigen",
@@ -19219,10 +19249,10 @@
    "district": "Schweinheim",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5c/5cfe9add-04ec-4f23-a82a-ea9606aaf712?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5c/5cfe9add-04ec-4f23-a82a-ea9606aaf712?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19245,10 +19275,10 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87a4bd7a-10a5-491f-8329-b3a49b3b3840?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87a4bd7a-10a5-491f-8329-b3a49b3b3840?rule=$_59.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19333,13 +19363,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      698000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3407630400": {
    "source": "kleinanzeigen",
@@ -19359,16 +19390,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      275720
     ]
    ],
-   "same_as": [
-    "immowelt:18b03ae6-1ab3-487c-9140-613d80ee18d0"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3409028016": {
    "source": "kleinanzeigen",
@@ -19386,7 +19415,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/40/40ede01e-8e14-41f7-b28d-d79b72cd505c?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19412,10 +19441,10 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/73/73e7a312-02a2-4c67-8d20-3ab8f7da57c8?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/73/73e7a312-02a2-4c67-8d20-3ab8f7da57c8?rule=$_59.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19444,7 +19473,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d76c1e4-2d01-4d28-86b5-34363efdc981?rule=$_59.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19470,11 +19499,11 @@
    "district": "Beuel-Mitte",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f3581d5-d4fd-4845-90ce-e5b888391244?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/de/de21ed9c-1137-489f-9c45-6e163b88e96a?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -19482,7 +19511,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:049759bc-2d91-45b0-8da9-b41ec29f72b8"
+   ]
   },
   "kleinanzeigen:3414478386": {
    "source": "kleinanzeigen",
@@ -19500,7 +19533,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/cad7a795-81e7-4a96-abe9-207e5010bec2?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19556,7 +19589,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b8/b835121a-ce7e-4c4a-8895-95c04c271586?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19586,14 +19619,15 @@
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      650000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3424107731": {
    "source": "kleinanzeigen",
@@ -19639,7 +19673,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19696,13 +19730,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      850000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3433368436": {
    "source": "kleinanzeigen",
@@ -19722,13 +19757,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      1040000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3433667996": {
    "source": "kleinanzeigen",
@@ -19748,16 +19784,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      788600
     ]
    ],
-   "same_as": [
-    "immowelt:91bdd325-a061-4c48-8a46-0c549d830abf"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3433849470": {
    "source": "kleinanzeigen",
@@ -19777,13 +19811,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      529000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3436177755": {
    "source": "kleinanzeigen",
@@ -19798,10 +19833,10 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/56defa37-b38a-4cf9-a930-1555499e7c34?rule=$_59.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/56defa37-b38a-4cf9-a930-1555499e7c34?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -19827,11 +19862,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c77cdefe-686c-4c7e-860b-09241cddc7ad?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/21ace903-884f-496a-a021-077aa9426916?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-18",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -19839,7 +19874,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-19"
+   "gone": "2026-11-19",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:82d6dffb-8796-4483-968d-92ab6c0b7f6d"
+   ]
   },
   "kleinanzeigen:3437396634": {
    "source": "kleinanzeigen",
@@ -19857,8 +19896,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/7185bb5f-5ddb-4e72-85bf-47f889fb7eb6?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-18",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -19866,7 +19905,40 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-19"
+   "gone": "2026-11-19",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:59fb1a6f-1ed5-4b0c-8c33-50d40a8433d1"
+   ]
+  },
+  "kleinanzeigen:3437710906": {
+   "source": "kleinanzeigen",
+   "source_id": "3437710906",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hier-steckt-potenzial-drin-/3437710906-196-23715",
+   "kind": "flat",
+   "title": "Hier steckt Potenzial drin!",
+   "price": 249000,
+   "size_m2": 77.41,
+   "rooms": 2.0,
+   "zip": "53127",
+   "district": "Ippendorf",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/21ab37a9-9f13-4517-acd3-c1c57405209e?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     249000
+    ]
+   ],
+   "same_as": [
+    "immowelt:e4f86f3b-328b-496a-9323-d7b12cc65354"
+   ]
   },
   "kleinanzeigen:3440989267": {
    "source": "kleinanzeigen",
@@ -19965,7 +20037,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/35/35d5ea71-c8ec-4ab7-b42a-516d5118fcec?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -20075,7 +20147,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecb54ccd-702e-4897-88d8-3c1d110d00b3?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -20104,7 +20176,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b0e186bb-41d0-4c8b-a688-dfe4c5a5c7b5?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -20130,10 +20202,10 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17a45cff-186c-467e-ada8-3d75cd24b7e9?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/19/1922cb72-077e-427a-bb43-eeeaa517767c?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -20159,7 +20231,7 @@
    "image": null,
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -20241,13 +20313,14 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      364000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3464576530": {
    "source": "kleinanzeigen",
@@ -20292,7 +20365,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/06/06e50ee8-ca87-4774-817b-583d9bb5d39e?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -20372,7 +20445,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07cfa934-9ada-4433-87d9-d53bdc47c815?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -20555,16 +20628,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      990000
     ]
    ],
-   "same_as": [
-    "immowelt:b4ac71ac-950f-4177-87eb-c0fcfc622dcf"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3481194847": {
    "source": "kleinanzeigen",
@@ -20584,16 +20655,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      995000
     ]
    ],
-   "same_as": [
-    "immowelt:71062186-3e5a-40e8-8fe0-6b8bb4f9a1dc"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3482211529": {
    "source": "kleinanzeigen",
@@ -20613,13 +20682,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      1329000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3483386243": {
    "source": "kleinanzeigen",
@@ -20637,8 +20707,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f70c4d8-f2d3-41a6-b83a-b878699bc74b?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -20646,7 +20716,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:0b4d0917-83e1-472d-8255-5570b9d9e0ae"
+   ]
   },
   "kleinanzeigen:3483443913": {
    "source": "kleinanzeigen",
@@ -20665,7 +20739,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": []
   },
@@ -20682,11 +20756,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/5205c810-0509-47f8-b2a2-88f49aa07027?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/42/42bf0719-a451-4c8f-8803-f1011ef70e1e?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -20694,7 +20768,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:b5821aca-4e41-400e-aa27-2d28930be34a"
+   ]
   },
   "kleinanzeigen:3484381864": {
    "source": "kleinanzeigen",
@@ -20712,8 +20790,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e2/e2f8c430-8f58-453f-888a-71908ad5bfc8?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -20721,7 +20799,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3484455156": {
    "source": "kleinanzeigen",
@@ -20739,8 +20818,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1b/1b24e3ec-ab7f-43f7-a6c2-f2540ef25fdf?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -20748,7 +20827,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:64a1839d-5008-4062-a52f-3c18113187fb"
+   ]
   },
   "kleinanzeigen:3485265655": {
    "source": "kleinanzeigen",
@@ -20767,14 +20850,15 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      145000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3487917248": {
    "source": "kleinanzeigen",
@@ -20792,7 +20876,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/6714176d-c229-4bd3-96d9-d30b2485a3fc?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -20878,16 +20962,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      214000
     ]
    ],
-   "same_as": [
-    "immowelt:fbe1b8aa-c17c-430e-9c4c-80c5b1692e71"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3496940089": {
    "source": "kleinanzeigen",
@@ -21036,14 +21118,15 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      433500
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3500698172": {
    "source": "kleinanzeigen",
@@ -21062,14 +21145,15 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      473500
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3506074951": {
    "source": "kleinanzeigen",
@@ -21133,19 +21217,23 @@
    "district": "Kessenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0dd1bd23-347f-457f-8150-63909f113652?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e7928326-e330-4292-b341-581f32131e54?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-18",
      487000
     ]
    ],
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:ecda9aef-1172-4cbb-b7af-47ccd471ff57"
+   ]
   },
   "kleinanzeigen:3506414289": {
    "source": "kleinanzeigen",
@@ -21218,15 +21306,16 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-18",
      349000
     ]
    ],
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3507134132": {
    "source": "kleinanzeigen",
@@ -21244,7 +21333,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/84/84566e33-257a-4328-96e6-aeb8f990f906?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -21272,16 +21361,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      625000
     ]
    ],
-   "same_as": [
-    "immowelt:8425fa3f-5273-42ab-9bba-192decdeeb0a"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3507787398": {
    "source": "kleinanzeigen",
@@ -21301,8 +21388,9 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
-   "price_history": []
+   "active": false,
+   "price_history": [],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3507901321": {
    "source": "kleinanzeigen",
@@ -21405,13 +21493,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      925000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3509836961": {
    "source": "kleinanzeigen",
@@ -21430,14 +21519,15 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      449000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3512533114": {
    "source": "kleinanzeigen",
@@ -21457,13 +21547,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      559000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3512605898": {
    "source": "kleinanzeigen",
@@ -21481,7 +21572,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/12/12b7017c-829a-4c08-b862-e8385ab00aed?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -21529,11 +21620,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00b74280-4b38-4081-a9ea-5fdeb63569f0?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/85979c38-6006-495a-be36-376a52117bc9?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-18",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -21541,7 +21632,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-19"
+   "gone": "2026-11-19",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:93cb175c-0719-430d-94e9-6e08c30a9d30"
+   ]
   },
   "kleinanzeigen:3513181326": {
    "source": "kleinanzeigen",
@@ -21613,8 +21708,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d4119f9-1c34-4397-9888-8f5e49ac1caa?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -21622,7 +21717,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3513456970": {
    "source": "kleinanzeigen",
@@ -21637,11 +21733,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/86/869f2272-7c0f-4291-aa86-0ee270aef28b?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1d9ea7a1-4520-4561-8f9f-782462928621?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -21649,7 +21745,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3513878875": {
    "source": "kleinanzeigen",
@@ -21667,7 +21764,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/89/89c85ffa-c923-4688-a359-352da94a03b4?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -21698,13 +21795,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      719000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3514368461": {
    "source": "kleinanzeigen",
@@ -21723,7 +21821,7 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -21731,7 +21829,7 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-09",
+   "gone": "2026-12-16",
    "reappeared": "2026-12-11"
   },
   "kleinanzeigen:3514429429": {
@@ -21752,16 +21850,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      900000
     ]
    ],
-   "same_as": [
-    "immowelt:e84a0f29-1686-4dc3-bc35-021d8b917b25"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3515261620": {
    "source": "kleinanzeigen",
@@ -21916,14 +22012,15 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      234990
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3519010294": {
    "source": "kleinanzeigen",
@@ -21938,19 +22035,20 @@
    "district": "Plittersdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0a/0a9ebd39-3004-48da-940d-b15c77ea59c0?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b2/b2b79b05-09cc-4e18-adc4-3921c0497529?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-18",
      660000
     ]
    ],
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3519356412": {
    "source": "kleinanzeigen",
@@ -21968,7 +22066,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98845e4e-e5ed-4a3f-b23e-30ffc625418b?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22024,7 +22122,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c8b30ad-2cf9-4bce-bfda-d2430ba5f8cb?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22050,19 +22148,24 @@
    "district": "Zentrum",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93b1fe41-b0c5-45e4-a9af-d2b783056ade?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8693d3d-38e8-4ff5-9f99-3975d1afa148?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-18",
      950000
     ]
    ],
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:aed9da51-1aeb-4b6d-998e-b5623f603ac8",
+    "ohnemakler:497888"
+   ]
   },
   "kleinanzeigen:3520899073": {
    "source": "kleinanzeigen",
@@ -22134,7 +22237,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd99c1ca-7de5-466c-8c32-6948069a991e?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22194,7 +22297,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/777045f2-9c2a-483b-87b5-90fc6b04444c?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22301,7 +22404,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/66f092ff-eec2-4536-83cd-08ec073d24cd?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22409,7 +22512,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5ea47635-51b3-421f-b20f-e0d37cc924cd?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22443,7 +22546,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0bbd2c09-b6dc-4072-b866-593937ab28e8?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22499,7 +22602,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8e077447-273c-497a-bbeb-70ae2b2e479c?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22528,7 +22631,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/137d4af8-6461-43bd-a5c1-d43ca5387878?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22613,14 +22716,15 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      485000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3533752615": {
    "source": "kleinanzeigen",
@@ -22662,10 +22766,10 @@
    "district": "Plittersdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/8044155e-eb90-4c68-8f0d-e600839d843f?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/8044155e-eb90-4c68-8f0d-e600839d843f?rule=$_59.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22696,13 +22800,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      360000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3538702375": {
    "source": "kleinanzeigen",
@@ -22721,7 +22826,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22749,7 +22854,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/09/09bc1f15-14df-4d62-9371-62ddc8ff81c6?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22802,7 +22907,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/68cf24eb-cd76-4f3a-b180-348af2e6208f?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22832,11 +22937,11 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6e/6e92195f-337b-4f64-9024-34dad945eae9?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/25/2541b8c1-90e2-4144-9262-0a702d0d7eea?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -22844,7 +22949,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3539454131": {
    "source": "kleinanzeigen",
@@ -22862,8 +22968,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5c/5ce89996-01fc-4ed1-95cf-e651c013f456?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -22871,7 +22977,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3539759172": {
    "source": "kleinanzeigen",
@@ -22889,8 +22996,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/79/799decc0-5b5f-4703-9746-be8f3586d941?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -22898,7 +23005,13 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:2482115e-6863-4a65-a9e8-f28e7f8aa23f",
+    "immowelt:29423d74-9aef-4fc2-b081-3f870037d391",
+    "immowelt:852feb3d-64f3-4d19-b4a4-c21817c3917b"
+   ]
   },
   "kleinanzeigen:3539969311": {
    "source": "kleinanzeigen",
@@ -22916,7 +23029,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ce/cef7d4ce-2739-4a7f-a49b-8ef3d289cfa1?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -22947,8 +23060,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f284b79f-9597-4d6f-a293-ca3cd5fc64c8?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -22956,7 +23069,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3540555854": {
    "source": "kleinanzeigen",
@@ -22974,8 +23088,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/21de126d-8d94-4fb3-b802-f115b78d8e77?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -22983,7 +23097,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3540771021": {
    "source": "kleinanzeigen",
@@ -22998,11 +23113,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/30/30937d20-4dec-4aaf-a2a1-307652650557?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/52c2393c-7597-48be-b95c-df2980bb5085?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-18",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -23010,7 +23125,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-19"
+   "gone": "2026-11-19",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3540771104": {
    "source": "kleinanzeigen",
@@ -23025,11 +23141,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/fe4ec367-e590-4f6d-9a7e-c47066630b1b?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4d7d5df4-bcb7-405b-849e-2df4c3cb6a96?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -23037,7 +23153,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3540774646": {
    "source": "kleinanzeigen",
@@ -23082,7 +23199,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a7f035c-f10c-491a-afc7-d9bbe039896e?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -23111,8 +23228,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f73bfc75-2ee9-4004-a97b-00b1966518b1?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-18",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -23120,34 +23237,46 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-19"
+   "gone": "2026-11-19",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:ff6703be-7cb5-4cad-91f4-51f7f85a71f2"
+   ]
   },
   "kleinanzeigen:3542310953": {
    "source": "kleinanzeigen",
    "source_id": "3542310953",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/solide-kapitalanlage-in-ruhigem-mehrfamilienhaus/3542310953-196-1041",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/solide-kapitalanlage-in-ruhigem-mehrfamilienhaus/3542310953-196-23755",
    "kind": "flat",
    "title": "Solide Kapitalanlage in ruhigem Mehrfamilienhaus",
-   "price": 236000,
+   "price": 196000,
    "size_m2": 79.07,
    "rooms": 3.0,
    "zip": "53177",
-   "district": null,
+   "district": "Schweinheim",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4fa9d3dd-44f2-4499-aba8-7abc06e6bf1a?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fb96fb3-cf40-4ac9-8f18-c4f9d7877599?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
      236000
+    ],
+    [
+     "2026-12-16",
+     196000
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:f663ba35-0a56-45ab-9028-f27ce96d9278"
+   ]
   },
   "kleinanzeigen:3542478830": {
    "source": "kleinanzeigen",
@@ -23192,8 +23321,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f238a44a-fb43-4d09-9fd9-d03068b3b47f?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -23201,7 +23330,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:9fff4251-fe2b-4367-acaa-9177f3b836f7"
+   ]
   },
   "kleinanzeigen:3542587831": {
    "source": "kleinanzeigen",
@@ -23216,11 +23349,11 @@
    "district": "Beuel-Mitte",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/5744a40d-254a-412b-9df7-2b1d4d3ccaea?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/44/44d05dc7-fd0b-4f95-b816-f86bf409f803?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -23228,7 +23361,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3542782810": {
    "source": "kleinanzeigen",
@@ -23246,8 +23380,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/33854c67-1308-423e-8045-fb23abdb00a4?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -23255,7 +23389,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3542873029": {
    "source": "kleinanzeigen",
@@ -23273,8 +23408,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bb/bb80cbdf-3276-4f80-b5bd-7a661f393f2f?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-19",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -23282,7 +23417,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29"
+   "gone": "2026-11-29",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3543423244": {
    "source": "kleinanzeigen",
@@ -23327,7 +23463,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9b/9bb2ee55-d9ba-4055-95ba-3857e3edeed6?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -23356,7 +23492,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/4523f8b1-b7f9-4ccb-81dd-319ab33d3976?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -23412,7 +23548,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4c/4c7ab65b-851e-442e-a248-6811e3e2afb7?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -23546,7 +23682,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/982c488d-7490-437e-99e6-320b1a0e29db?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -23575,7 +23711,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98fe32e9-49e1-4dd3-8987-baebae690592?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -23602,10 +23738,10 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [],
    "new_build": false,
-   "gone": "2026-11-18",
+   "gone": "2026-12-16",
    "reappeared": "2026-12-09"
   },
   "kleinanzeigen:3550150349": {
@@ -23624,7 +23760,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4b/4b84f506-bee7-4bd3-a0aa-7817d338e512?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -23705,7 +23841,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3b/3b1d35d4-df97-4d40-8c9a-9af016971e74?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -23896,7 +24032,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1b/1b70065b-d373-440f-afa8-e303b89dcda7?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -23923,7 +24059,7 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -23935,11 +24071,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-09",
-   "reappeared": "2026-12-11",
-   "same_as": [
-    "immowelt:831709d8-eeb7-40c8-8bc8-ebe6357fc074"
-   ]
+   "gone": "2026-12-16",
+   "reappeared": "2026-12-11"
   },
   "kleinanzeigen:3554447515": {
    "source": "kleinanzeigen",
@@ -23958,7 +24091,7 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -23970,12 +24103,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-09",
-   "reappeared": "2026-12-11",
-   "same_as": [
-    "immowelt:7ffb8cf7-74a0-4fad-a61c-2d3b884c84ad",
-    "immowelt:af18d5c4-2a89-4a50-aa4d-b27dd53ef4c3"
-   ]
+   "gone": "2026-12-16",
+   "reappeared": "2026-12-11"
   },
   "kleinanzeigen:3554526091": {
    "source": "kleinanzeigen",
@@ -24103,7 +24232,7 @@
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -24111,7 +24240,7 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-09",
+   "gone": "2026-12-16",
    "reappeared": "2026-12-11"
   },
   "kleinanzeigen:3555631062": {
@@ -24130,7 +24259,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41805700-de37-4f80-9e87-d6ce0a083814?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -24157,7 +24286,7 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -24165,7 +24294,7 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-09",
+   "gone": "2026-12-16",
    "reappeared": "2026-12-11"
   },
   "kleinanzeigen:3555984752": {
@@ -24211,8 +24340,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/cc8faed3-4192-4624-b8ed-9f6a2caa0ac0?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-29",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -24221,7 +24350,10 @@
    ],
    "new_build": false,
    "gone": "2026-12-09",
-   "reappeared": "2026-11-29"
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:e4f9d3fb-35c5-4639-8d08-d39bdf247ed5"
+   ]
   },
   "kleinanzeigen:3556302598": {
    "source": "kleinanzeigen",
@@ -24266,7 +24398,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f32ddb0a-6afc-4242-afb1-cc8e64b248f5?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -24459,7 +24591,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e750ee44-e4d6-4e06-8699-829978d85c1a?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -24482,11 +24614,11 @@
    "district": "Ückesdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e8da5cf-bffa-4b5c-a3dc-d63cd96cfd82?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e8da5cf-bffa-4b5c-a3dc-d63cd96cfd82?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-29",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -24494,7 +24626,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-09"
+   "gone": "2026-12-09",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3560651271": {
    "source": "kleinanzeigen",
@@ -24514,13 +24647,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      360000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3561495113": {
    "source": "kleinanzeigen",
@@ -24565,7 +24699,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f426ffab-b6f9-4479-baa1-0cc1d8940723?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -24622,7 +24756,7 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -24630,11 +24764,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29",
-   "reappeared": "2026-12-09",
-   "same_as": [
-    "immowelt:274fb788-c5c9-4386-99c8-edd46c85c89a"
-   ]
+   "gone": "2026-12-16",
+   "reappeared": "2026-12-09"
   },
   "kleinanzeigen:3561737483": {
    "source": "kleinanzeigen",
@@ -24706,7 +24837,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/9247a8f5-a6fd-40f9-8349-acf238769085?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -24738,16 +24869,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      290000
     ]
    ],
-   "same_as": [
-    "immowelt:3655c2f7-8db6-4c13-9b8f-2047c4e27a6d"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3562869207": {
    "source": "kleinanzeigen",
@@ -24792,7 +24921,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f659751c-ba7d-45f1-b081-fd7538f93c39?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -24849,7 +24978,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -24904,7 +25033,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/59c8b9ad-be01-411c-b42b-8ae77e16293d?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -24933,7 +25062,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/559d4c78-41a4-4d18-9ebe-a6d46724c223?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -24960,7 +25089,7 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -24968,9 +25097,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "immowelt:41ed9505-a780-4f41-8686-c9c77c3b960e"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3566778582": {
    "source": "kleinanzeigen",
@@ -24988,7 +25115,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4e/4ebb225c-647d-4f80-b563-b7a13d790edc?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -25019,13 +25146,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      980000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3567970928": {
    "source": "kleinanzeigen",
@@ -25045,8 +25173,9 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
-   "price_history": []
+   "active": false,
+   "price_history": [],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3568048601": {
    "source": "kleinanzeigen",
@@ -25065,7 +25194,7 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -25073,11 +25202,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-19",
-   "reappeared": "2026-12-11",
-   "same_as": [
-    "immowelt:08fba197-3666-460b-beff-00ce599407f7"
-   ]
+   "gone": "2026-12-16",
+   "reappeared": "2026-12-11"
   },
   "kleinanzeigen:3568145780": {
    "source": "kleinanzeigen",
@@ -25095,7 +25221,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9e/9ee1f76e-318c-4e62-a0ea-95f0700d36af?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -25150,8 +25276,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4c/4c1b4912-0bdc-4af1-9bc5-5d5287fe431e?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -25159,7 +25285,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3568945574": {
    "source": "kleinanzeigen",
@@ -25174,10 +25301,10 @@
    "district": "Mehlem",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/36/36207d4b-bbb5-49a2-bc4a-5ddcaaa0da11?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/36/36207d4b-bbb5-49a2-bc4a-5ddcaaa0da11?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -25230,11 +25357,11 @@
    "district": "Brüser Berg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/94/941fb38e-577f-4c4b-b507-d34e85a181a0?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c42a8dc3-c39f-472a-98e3-a419b57b5f46?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -25242,7 +25369,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3569055890": {
    "source": "kleinanzeigen",
@@ -25341,7 +25469,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5fd8ab6d-d3a1-4122-98c1-7e02d1949531?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -25367,7 +25495,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c804f06c-3991-4933-b896-8bd2d5f6dbc5?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -25393,7 +25521,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f577df6d-8fcf-4aac-8936-5ec259b82c5c?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -25419,8 +25547,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8284522-9e9c-4020-9f34-a4825429fa21?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -25428,7 +25556,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:e8f2220b-4565-4cd3-bd6b-a190258b08bf"
+   ]
   },
   "kleinanzeigen:3569692994": {
    "source": "kleinanzeigen",
@@ -25446,8 +25578,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a50c6c23-ec12-4e96-ae74-55568bb7be4f?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -25455,7 +25587,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:9523fafd-e579-45c8-9351-96e30b525f06"
+   ]
   },
   "kleinanzeigen:3569787517": {
    "source": "kleinanzeigen",
@@ -25514,9 +25650,9 @@
   "kleinanzeigen:3569821746": {
    "source": "kleinanzeigen",
    "source_id": "3569821746",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/bonn-wohnen-wohlfuehlen-/3569821746-196-26447",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/attraktive-3-zimmer-wohnung-in-bonn-auerberg-mit-strassenbahnanbindung/3569821746-196-26447",
    "kind": "flat",
-   "title": "Bonn. Wohnen. Wohlfühlen.",
+   "title": "Attraktive 3-Zimmer-Wohnung in Bonn-Auerberg mit Straßenbahnanbindung",
    "price": 399000,
    "size_m2": 93.0,
    "rooms": 3.0,
@@ -25524,11 +25660,11 @@
    "district": "Zentrum",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5bc3a46a-1479-45c7-8699-6fa598ca1991?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f094b26-59d5-4931-bf49-cc883babae04?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -25536,7 +25672,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:6c7932e3-6f76-4d78-a42b-03daf3a2d147"
+   ]
   },
   "kleinanzeigen:3569921577": {
    "source": "kleinanzeigen",
@@ -25554,8 +25694,8 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/da692b5c-04fd-43a5-9a65-b4a12f96cb05?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-16",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -25563,7 +25703,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-18"
+   "gone": "2026-11-18",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3570313398": {
    "source": "kleinanzeigen",
@@ -25578,11 +25719,11 @@
    "district": "Gronau",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0c/0cf40e33-e31a-40a5-952a-724820eda27b?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/661f941e-f3db-4c74-9be4-f2dc03da0e36?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-29",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -25590,7 +25731,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-09"
+   "gone": "2026-12-09",
+   "reappeared": "2026-12-16",
+   "same_as": [
+    "immowelt:dabb100a-6375-4e57-b84f-ce5d3501e8ab"
+   ]
   },
   "kleinanzeigen:3570561999": {
    "source": "kleinanzeigen",
@@ -25608,7 +25753,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc4748e3-22cf-4333-8ce2-7a89c9a51018?rule=$_1.AUTO",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [],
    "new_build": false
@@ -25877,7 +26022,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -26203,7 +26348,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -26311,23 +26456,21 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      699000
     ]
    ],
-   "same_as": [
-    "immowelt:1712f2b2-531b-4c8e-9447-a1ef92258573"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3577299985": {
    "source": "kleinanzeigen",
    "source_id": "3577299985",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/bn-roettgen-modern-aufzug-fernblick-2-balkone-garage/3577299985-196-23726",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/bonn-naehe-uni-kliniken-modern-aufzug-fernblick-2-balkone-garage/3577299985-196-23726",
    "kind": "flat",
-   "title": "BN-Röttgen: Modern - Aufzug - Fernblick - 2 Balkone - Garage",
+   "title": "Bonn, nähe Uni-Kliniken: Modern - Aufzug - Fernblick - 2 Balkone - Garage",
    "price": 520000,
    "size_m2": 110.15,
    "rooms": 3.0,
@@ -26335,11 +26478,11 @@
    "district": "Röttgen",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/94/94726235-c46b-4fad-9523-966c2dea0deb?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/000a6e7f-aaba-456b-8bba-750a75e1ebe0?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -26390,19 +26533,20 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0a/0abd49b5-a251-4ba1-bb6c-7942e016750f?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b8/b8d4a412-e735-4076-b477-a0579c0a2b51?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-29",
      328000
     ]
    ],
-   "gone": "2026-12-09"
+   "gone": "2026-12-09",
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3579195338": {
    "source": "kleinanzeigen",
@@ -26422,13 +26566,14 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      849370
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3579240488": {
    "source": "kleinanzeigen",
@@ -26529,20 +26674,21 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      295000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3581281475": {
    "source": "kleinanzeigen",
    "source_id": "3581281475",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/reduziert-mehrfamilienhaus-mit-mehrzwerkgestaltung-wohnen-vermieten-oder-arbeiten-unter-einem-dach/3581281475-208-1662",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reduziert-grosszuegiges-mehrgenerationenhaus-in-wachtberg-3-wohneinheiten-garten-5-stellplaetze/3581281475-208-1662",
    "kind": "house",
-   "title": "Reduziert! Mehrfamilienhaus mit Mehrzwerkgestaltung –Wohnen,Vermieten oder Arbeiten unter einem Dach",
+   "title": "Reduziert! Großzügiges Mehrgenerationenhaus in Wachtberg – 3 Wohneinheiten, Garten & 5 Stellplätze",
    "price": 599000,
    "size_m2": 200.0,
    "rooms": 9.0,
@@ -26550,11 +26696,11 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ad/ad6f3a1a-c98a-4f74-9f70-601cef587233?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7d42abf-6952-4c11-b1b9-7d470ff07794?rule=$_2.AUTO",
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -26583,7 +26729,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -26610,16 +26756,14 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      625000
     ]
    ],
-   "same_as": [
-    "immowelt:637c3ead-5af3-4ff4-a859-54be6c2eea5f"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3581726419": {
    "source": "kleinanzeigen",
@@ -26661,11 +26805,11 @@
    "district": "Beuel-Mitte",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c507f260-814b-45c5-a166-54e3916bee33?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b43392bd-2c65-4d82-942b-a2becef7314e?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -26696,7 +26840,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -26725,7 +26869,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -26751,7 +26895,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -26780,7 +26924,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": []
   },
@@ -26824,11 +26968,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/83d439fb-396b-42c6-ae7e-4e500218d4ac?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/83d439fb-396b-42c6-ae7e-4e500218d4ac?rule=$_59.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -26963,18 +27107,15 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      1500000
     ]
    ],
-   "gone": "2026-12-09",
-   "reappeared": "2026-12-11",
-   "same_as": [
-    "immowelt:ad505e72-a530-4409-ae16-60c3a994845a"
-   ]
+   "gone": "2026-12-16",
+   "reappeared": "2026-12-11"
   },
   "kleinanzeigen:3583089167": {
    "source": "kleinanzeigen",
@@ -26994,18 +27135,15 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      700000
     ]
    ],
-   "gone": "2026-12-09",
-   "reappeared": "2026-12-11",
-   "same_as": [
-    "immowelt:f272ef8c-d33f-42d4-bc4c-4284dbc0cf64"
-   ]
+   "gone": "2026-12-16",
+   "reappeared": "2026-12-11"
   },
   "kleinanzeigen:3583244801": {
    "source": "kleinanzeigen",
@@ -27078,7 +27216,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27238,11 +27376,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/046da77c-cbca-4249-9194-348f10688db7?rule=$_59.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/046da77c-cbca-4249-9194-348f10688db7?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27271,7 +27409,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27297,7 +27435,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27319,11 +27457,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/10/1099c914-6762-4603-ac53-ab6c6480d981?rule=$_59.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/10/1099c914-6762-4603-ac53-ab6c6480d981?rule=$_1.AUTO",
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27349,7 +27487,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27374,11 +27512,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1b/1be67917-a76a-4e16-9a01-d3521e8242ba?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/74904cff-ef08-475c-aeb8-ac19d5d4fa27?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27407,7 +27545,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27429,11 +27567,11 @@
    "district": "Kessenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/eeff734e-3659-4cab-9560-75e7c6e095a8?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6b929715-083d-4c1f-baee-315f3ee0f6ba?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27459,11 +27597,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1eff8f29-24b0-4fa0-a14b-ebbe02d425ce?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49a3919c-d4c2-43e4-96ce-7f78a6907b17?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27492,7 +27630,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27522,13 +27660,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      400000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3588368664": {
    "source": "kleinanzeigen",
@@ -27548,16 +27687,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      185000
     ]
    ],
-   "same_as": [
-    "immowelt:634b9d69-3520-4eb8-9ca3-6102a20aa9e9"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3589336363": {
    "source": "kleinanzeigen",
@@ -27576,7 +27713,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27603,13 +27740,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      495000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3590252661": {
    "source": "kleinanzeigen",
@@ -27629,16 +27767,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      388000
     ]
    ],
-   "same_as": [
-    "immowelt:408ee458-b2ae-44a5-8843-68e1d179b776"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3590308923": {
    "source": "kleinanzeigen",
@@ -27657,7 +27793,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27711,16 +27847,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      549000
     ]
    ],
-   "same_as": [
-    "immowelt:a31d72b5-6689-4a96-892e-053977f14a21"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3592801590": {
    "source": "kleinanzeigen",
@@ -27928,7 +28062,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27954,7 +28088,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -27991,7 +28125,7 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-anwesen-am-waldrand-mit-440-m-wohn-nutzflaeche/3593113051-208-1662",
    "kind": "house",
    "title": "Provisionsfrei – Anwesen am Waldrand mit 440 m² Wohn / Nutzfläche",
-   "price": 1250000,
+   "price": 1200000,
    "size_m2": 440.0,
    "rooms": 11.0,
    "zip": "53343",
@@ -28002,12 +28136,16 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
      "2026-12-09",
      1250000
+    ],
+    [
+     "2026-12-16",
+     1200000
     ]
    ]
   },
@@ -28028,7 +28166,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -28058,16 +28196,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      620000
     ]
    ],
-   "same_as": [
-    "immowelt:f8dbd91c-ad79-4f73-83dd-634a464ed4b7"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3593719617": {
    "source": "kleinanzeigen",
@@ -28087,13 +28223,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      309000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3593881186": {
    "source": "kleinanzeigen",
@@ -28113,8 +28250,9 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
-   "price_history": []
+   "active": false,
+   "price_history": [],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3593929318": {
    "source": "kleinanzeigen",
@@ -28134,8 +28272,9 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
-   "price_history": []
+   "active": false,
+   "price_history": [],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3594230890": {
    "source": "kleinanzeigen",
@@ -28155,13 +28294,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      1295000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3594408647": {
    "source": "kleinanzeigen",
@@ -28181,16 +28321,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      995000
     ]
    ],
-   "same_as": [
-    "immowelt:37bfe6f0-c0ff-4a37-b224-0b75912385ca"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3594462386": {
    "source": "kleinanzeigen",
@@ -28210,18 +28348,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      1040000
     ]
    ],
-   "same_as": [
-    "immowelt:bb0a101b-7404-424d-8285-3eaf70be3d6c",
-    "immowelt:bcf792e2-3473-4ef1-9658-bdd264221d65",
-    "immowelt:e914b0c7-af6e-4149-92a8-f85d9f85b453"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3594464332": {
    "source": "kleinanzeigen",
@@ -28241,18 +28375,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      650000
     ]
    ],
-   "same_as": [
-    "immowelt:0739b34a-8e2d-4355-aabe-acbdeb636b4b",
-    "immowelt:21e87ca4-e670-487b-a8f2-07b359a0a9dc",
-    "immowelt:872ee498-c2ef-4e07-b15c-dc4d21bc1bb0"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3594469157": {
    "source": "kleinanzeigen",
@@ -28272,18 +28402,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      850000
     ]
    ],
-   "same_as": [
-    "immowelt:05d5ea21-5514-41f2-990c-c50d21893598",
-    "immowelt:4d3a1601-8469-48c1-b8d6-aec235e6aa34",
-    "immowelt:897e910f-26bb-457a-baf6-7933f5a2c798"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3594472384": {
    "source": "kleinanzeigen",
@@ -28303,16 +28429,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      370000
     ]
    ],
-   "same_as": [
-    "immowelt:750a11d3-969b-4210-b0e7-03ab30494b0e"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3594472587": {
    "source": "kleinanzeigen",
@@ -28332,18 +28456,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      360000
     ]
    ],
-   "same_as": [
-    "immowelt:3325895c-ea4b-42d4-ab3a-56cbff15d627",
-    "immowelt:8e63ea7a-534b-40cf-9d34-5084418b32b0",
-    "immowelt:e724eef6-aa3e-452b-af64-35f673df0538"
-   ]
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3595043529": {
    "source": "kleinanzeigen",
@@ -28363,13 +28483,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      360000
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3595221240": {
    "source": "kleinanzeigen",
@@ -28388,7 +28509,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -28414,7 +28535,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -28440,7 +28561,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -28467,13 +28588,14 @@
    "new_build": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-11",
      698920
     ]
-   ]
+   ],
+   "gone": "2026-12-16"
   },
   "kleinanzeigen:3595725011": {
    "source": "kleinanzeigen",
@@ -28492,7 +28614,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "active": true,
    "price_history": [
     [
@@ -28503,6 +28625,608 @@
    "same_as": [
     "immowelt:11c221b9-6b85-4391-82c2-eccf1b9244e1",
     "immowelt:589a3aa2-238d-48d2-923f-eb984ccdb2b0"
+   ]
+  },
+  "kleinanzeigen:3596206932": {
+   "source": "kleinanzeigen",
+   "source_id": "3596206932",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gestalten-sie-ihr-mehrfamilienhaus-in-wachtberg-nach-ihren-vorstellungen/3596206932-208-1662",
+   "kind": "house",
+   "title": "Gestalten Sie Ihr Mehrfamilienhaus in Wachtberg nach Ihren Vorstellungen",
+   "price": 849370,
+   "size_m2": 239.49,
+   "rooms": 6.0,
+   "zip": "53343",
+   "district": "Wachtberg",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/72/726c66ba-58bc-4297-913f-471167d5e26d?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     849370
+    ]
+   ]
+  },
+  "kleinanzeigen:3597272808": {
+   "source": "kleinanzeigen",
+   "source_id": "3597272808",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/2-zi-eigenrtumswohnung-bonn-geislar-privatverkauf/3597272808-196-1055",
+   "kind": "flat",
+   "title": "2. Zi. Eigenrtumswohnung Bonn-Geislar - Privatverkauf",
+   "price": 299000,
+   "size_m2": 77.0,
+   "rooms": 2.0,
+   "zip": "53225",
+   "district": "Beuel-Mitte",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/540f8584-c96f-4a18-a98b-9cb455b251da?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     299000
+    ]
+   ]
+  },
+  "kleinanzeigen:3598143448": {
+   "source": "kleinanzeigen",
+   "source_id": "3598143448",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reihenhaus-bonner-norden-bezugsfrei-/3598143448-208-23690",
+   "kind": "house",
+   "title": "REIHENHAUS BONNER NORDEN - BEZUGSFREI -",
+   "price": 419000,
+   "size_m2": 110.0,
+   "rooms": 3.0,
+   "zip": "53119",
+   "district": null,
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9b/9b4da4aa-6f78-4a95-a05b-f2125dbdfc2c?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     419000
+    ]
+   ]
+  },
+  "kleinanzeigen:3598367411": {
+   "source": "kleinanzeigen",
+   "source_id": "3598367411",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hochparterre-wohnung-92-m-in-bonn-castell-zu-verkaufen/3598367411-196-26446",
+   "kind": "flat",
+   "title": "Hochparterre Wohnung 92 m² in Bonn/Castell zu verkaufen",
+   "price": 398000,
+   "size_m2": 92.0,
+   "rooms": 2.0,
+   "zip": "53117",
+   "district": null,
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6b20b487-e14c-44ff-bff2-6a373c30c246?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     398000
+    ]
+   ]
+  },
+  "kleinanzeigen:3598625579": {
+   "source": "kleinanzeigen",
+   "source_id": "3598625579",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/modernisiertes-haus-in-wachtberg/3598625579-208-1662",
+   "kind": "house",
+   "title": "Modernisiertes Haus in Wachtberg",
+   "price": 470000,
+   "size_m2": 125.0,
+   "rooms": 5.0,
+   "zip": "53343",
+   "district": "Wachtberg",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/37/37b4fa3b-6dad-4db0-a488-7446d108e41c?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     470000
+    ]
+   ]
+  },
+  "kleinanzeigen:3598957712": {
+   "source": "kleinanzeigen",
+   "source_id": "3598957712",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/architektur-mit-geschichte-ein-besonderes-projekt-in-bonn-roettgen/3598957712-208-23726",
+   "kind": "house",
+   "title": "Architektur mit Geschichte – ein besonderes Projekt in Bonn-Röttgen",
+   "price": 629000,
+   "size_m2": 164.0,
+   "rooms": 7.0,
+   "zip": "53125",
+   "district": "Röttgen",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d9/d90cd740-f6ce-4e69-b74c-883109b1a23d?rule=$_1.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     629000
+    ]
+   ],
+   "same_as": [
+    "immowelt:52faa38e-4eef-445a-9b45-d7def11365da"
+   ]
+  },
+  "kleinanzeigen:3599004048": {
+   "source": "kleinanzeigen",
+   "source_id": "3599004048",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ankommen-und-wohlfuehlen-frisch-renoviert-und-sofort-bezugsfertig/3599004048-196-23691",
+   "kind": "flat",
+   "title": "Ankommen und wohlfühlen: Frisch renoviert und sofort bezugsfertig",
+   "price": 229000,
+   "size_m2": 74.13,
+   "rooms": 2.0,
+   "zip": "53117",
+   "district": null,
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/63/63a19302-1a60-401d-9ea2-87f367b93924?rule=$_1.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     229000
+    ]
+   ],
+   "same_as": [
+    "immowelt:e46e7b5c-5ec8-4095-8c36-7b045404367e"
+   ]
+  },
+  "kleinanzeigen:3599009479": {
+   "source": "kleinanzeigen",
+   "source_id": "3599009479",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-in-bonn-5-zimmer-ihre-moeglichkeit-zum-immobilienkauf-provisionsfrei/3599009479-208-23690",
+   "kind": "house",
+   "title": "Doppelhaushälfte in Bonn, 5 Zimmer - Ihre Möglichkeit zum Immobilienkauf – provisionsfrei",
+   "price": 650000,
+   "size_m2": 187.91,
+   "rooms": 5.0,
+   "zip": "53119",
+   "district": null,
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1dfc45cb-1e40-4261-a4ad-1e21d2c8ca5c?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     650000
+    ]
+   ],
+   "same_as": [
+    "immowelt:0739b34a-8e2d-4355-aabe-acbdeb636b4b",
+    "immowelt:21e87ca4-e670-487b-a8f2-07b359a0a9dc",
+    "immowelt:872ee498-c2ef-4e07-b15c-dc4d21bc1bb0"
+   ]
+  },
+  "kleinanzeigen:3599014617": {
+   "source": "kleinanzeigen",
+   "source_id": "3599014617",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-mit-8-zimmern-besondere-immobilienchance-ohne-provision/3599014617-208-1052",
+   "kind": "house",
+   "title": "Einfamilienhaus mit 8 Zimmern - Besondere Immobilienchance ohne Provision",
+   "price": 1040000,
+   "size_m2": 245.0,
+   "rooms": 8.0,
+   "zip": "53173",
+   "district": null,
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/38/38caa82b-7a52-486d-9d93-f946e2eec9cc?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     1040000
+    ]
+   ],
+   "same_as": [
+    "immowelt:bb0a101b-7404-424d-8285-3eaf70be3d6c",
+    "immowelt:bcf792e2-3473-4ef1-9658-bdd264221d65",
+    "immowelt:e914b0c7-af6e-4149-92a8-f85d9f85b453"
+   ]
+  },
+  "kleinanzeigen:3599017053": {
+   "source": "kleinanzeigen",
+   "source_id": "3599017053",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-7-zimmer-ihre-kaufchance-ohne-maklerprovision/3599017053-208-23745",
+   "kind": "house",
+   "title": "Einfamilienhaus, 7 Zimmer - Ihre Kaufchance ohne Maklerprovision",
+   "price": 850000,
+   "size_m2": 224.0,
+   "rooms": 7.0,
+   "zip": "53173",
+   "district": "Plittersdorf",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/50/50779434-0d1e-447c-ac78-60cd2563ed35?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     850000
+    ]
+   ],
+   "same_as": [
+    "immowelt:05d5ea21-5514-41f2-990c-c50d21893598",
+    "immowelt:4d3a1601-8469-48c1-b8d6-aec235e6aa34",
+    "immowelt:897e910f-26bb-457a-baf6-7933f5a2c798"
+   ]
+  },
+  "kleinanzeigen:3599020096": {
+   "source": "kleinanzeigen",
+   "source_id": "3599020096",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-3-zimmer-ihre-kaufchance-ohne-maklerprovision/3599020096-208-23757",
+   "kind": "house",
+   "title": "Doppelhaushälfte, 3 Zimmer - Ihre Kaufchance ohne Maklerprovision",
+   "price": 370000,
+   "size_m2": 102.0,
+   "rooms": 3.0,
+   "zip": "53179",
+   "district": "Mehlem",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f60abd5c-3332-4e24-92fb-6f916c3b2719?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     370000
+    ]
+   ],
+   "same_as": [
+    "immowelt:750a11d3-969b-4210-b0e7-03ab30494b0e"
+   ]
+  },
+  "kleinanzeigen:3599020297": {
+   "source": "kleinanzeigen",
+   "source_id": "3599020297",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/eigentumswohnung-mit-balkon-ihre-chance-auf-den-immobilienkauf-provisionsfrei-/3599020297-196-23715",
+   "kind": "flat",
+   "title": "Eigentumswohnung mit Balkon - Ihre Chance auf den Immobilienkauf – provisionsfrei!",
+   "price": 360000,
+   "size_m2": 102.94,
+   "rooms": 4.0,
+   "zip": "53127",
+   "district": "Ippendorf",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3e3f5504-bc23-435b-87cb-eb87bce3cab7?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     360000
+    ]
+   ],
+   "same_as": [
+    "immowelt:3325895c-ea4b-42d4-ab3a-56cbff15d627",
+    "immowelt:8e63ea7a-534b-40cf-9d34-5084418b32b0",
+    "immowelt:e724eef6-aa3e-452b-af64-35f673df0538"
+   ]
+  },
+  "kleinanzeigen:3599158440": {
+   "source": "kleinanzeigen",
+   "source_id": "3599158440",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/eigentumswohnung-zum-verkauf/3599158440-196-1054",
+   "kind": "flat",
+   "title": "Eigentumswohnung zum Verkauf",
+   "price": 250000,
+   "size_m2": 74.0,
+   "rooms": 3.0,
+   "zip": "53229",
+   "district": "Beuel-Mitte",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d690f31c-a483-4c4c-b53b-93a4f5f79412?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     250000
+    ]
+   ]
+  },
+  "kleinanzeigen:3599344540": {
+   "source": "kleinanzeigen",
+   "source_id": "3599344540",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kleines-reihenmittelhaus-in-zentraler-ruhiger-lage-mit-ins-gruene/3599344540-208-1041",
+   "kind": "house",
+   "title": "Kleines Reihenmittelhaus in zentraler, ruhiger Lage mit ins Grüne",
+   "price": 368000,
+   "size_m2": 75.0,
+   "rooms": 3.0,
+   "zip": "53177",
+   "district": null,
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b1/b188b4eb-6850-4105-80ff-62e1db14f2cc?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     368000
+    ]
+   ]
+  },
+  "kleinanzeigen:3599419261": {
+   "source": "kleinanzeigen",
+   "source_id": "3599419261",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wohnung-haustausch/3599419261-208-23757",
+   "kind": "house",
+   "title": "Wohnung/Haustausch",
+   "price": null,
+   "size_m2": 70.0,
+   "rooms": 3.0,
+   "zip": "53179",
+   "district": "Mehlem",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a5d2e0c6-6094-4813-b241-6b75c0614d52?rule=$_2.AUTO",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": []
+  },
+  "kleinanzeigen:3599532189": {
+   "source": "kleinanzeigen",
+   "source_id": "3599532189",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/eigentumswohnung-mit-gewerbemietvertrag-zu-verkaufen/3599532189-196-23689",
+   "kind": "flat",
+   "title": "Eigentumswohnung mit Gewerbemietvertrag zu verkaufen",
+   "price": 377777,
+   "size_m2": 115.0,
+   "rooms": 3.0,
+   "zip": "53121",
+   "district": null,
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/63/638d020b-75f0-48c4-b522-e0508ad7e5c1?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     377777
+    ]
+   ]
+  },
+  "kleinanzeigen:3599604048": {
+   "source": "kleinanzeigen",
+   "source_id": "3599604048",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ein-zuhause-mit-raum-fuer-neue-lebensgeschichten-grosszuegige-vierzimmerwohnung-mit-loggi/3599604048-196-21650",
+   "kind": "flat",
+   "title": "Ein Zuhause mit Raum für neue Lebensgeschichten – großzügige Vierzimmerwohnung mit Loggi",
+   "price": 248000,
+   "size_m2": 89.0,
+   "rooms": 4.0,
+   "zip": "53123",
+   "district": "Duisdorf",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/5781fbef-10e1-428e-96cd-e7cd2f0c1edf?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     248000
+    ]
+   ],
+   "same_as": [
+    "immowelt:e9d41887-3493-4df1-b10c-c76f2f7c3696"
+   ]
+  },
+  "kleinanzeigen:3599890238": {
+   "source": "kleinanzeigen",
+   "source_id": "3599890238",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ohne-makler-zweifamilienhaus-mit-stellplatz-in-53119-bonn-/3599890238-208-29390",
+   "kind": "house",
+   "title": "Ohne Makler Zweifamilienhaus mit Stellplatz in 53119 Bonn -",
+   "price": 650000,
+   "size_m2": null,
+   "rooms": null,
+   "zip": "53119",
+   "district": "Zentrum",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/69/69de0cae-58f6-4779-8abe-69f2d374b8a5?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     650000
+    ]
+   ]
+  },
+  "kleinanzeigen:3600161644": {
+   "source": "kleinanzeigen",
+   "source_id": "3600161644",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/weststadt-besonders-und-grosszuegig-maisonetteapartment-mit-einbaukueche-2-baedern-und-tg-stellplatz/3600161644-196-23685",
+   "kind": "flat",
+   "title": "Weststadt: Besonders und großzügig! Maisonetteapartment mit Einbauküche, 2 Bädern und TG-Stellplatz",
+   "price": 549000,
+   "size_m2": 172.0,
+   "rooms": 1.0,
+   "zip": "53115",
+   "district": "Zentrum",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/23/23710557-763c-406b-af98-6b9d905f093a?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     549000
+    ]
+   ],
+   "same_as": [
+    "immowelt:9209d576-8801-4638-aebe-149a1de152c4"
+   ]
+  },
+  "kleinanzeigen:3600171681": {
+   "source": "kleinanzeigen",
+   "source_id": "3600171681",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ihr-zuhause-mit-weitblick-grosszuegiges-wohnen-in-besonderer-hanglage/3600171681-208-1662",
+   "kind": "house",
+   "title": "Ihr Zuhause mit Weitblick – Großzügiges Wohnen in besonderer Hanglage",
+   "price": 449000,
+   "size_m2": 263.0,
+   "rooms": 7.0,
+   "zip": "53343",
+   "district": "Wachtberg",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d5382aa-f45a-4b8e-99a5-47712fd26298?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     449000
+    ]
+   ]
+  },
+  "kleinanzeigen:3600508523": {
+   "source": "kleinanzeigen",
+   "source_id": "3600508523",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/bonn-lannesdorf-helle-3-zimmer-wohnung-mit-balkon-sofort-bezugsfrei/3600508523-196-23736",
+   "kind": "flat",
+   "title": "Bonn-Lannesdorf: Helle 3-Zimmer-Wohnung mit Balkon – sofort bezugsfrei",
+   "price": 199000,
+   "size_m2": 71.17,
+   "rooms": 3.0,
+   "zip": "53177",
+   "district": "Lannesdorf",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2b/2b962203-2061-4d62-a866-98ad396b789c?rule=$_1.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     199000
+    ]
+   ]
+  },
+  "kleinanzeigen:3600528886": {
+   "source": "kleinanzeigen",
+   "source_id": "3600528886",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/attraktive-3-zimmer-wohnung-mit-balkon-eigenem-gartenanteil-und-garage-in-bonn-holzlar/3600528886-196-23780",
+   "kind": "flat",
+   "title": "Attraktive 3-Zimmer-Wohnung mit Balkon, eigenem Gartenanteil und Garage in Bonn-Holzlar",
+   "price": 340000,
+   "size_m2": 82.34,
+   "rooms": 3.0,
+   "zip": "53229",
+   "district": "Holzlar",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6a/6adaff35-dee6-4106-8aa7-53eea572c3b2?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     340000
+    ]
    ]
   },
   "ohnemakler:363062": {
@@ -28839,7 +29563,8 @@
    ],
    "new_build": false,
    "same_as": [
-    "immowelt:aed9da51-1aeb-4b6d-998e-b5623f603ac8"
+    "immowelt:aed9da51-1aeb-4b6d-998e-b5623f603ac8",
+    "kleinanzeigen:3520434843"
    ]
   },
   "ohnemakler:501727": {
