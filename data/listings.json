@@ -2161,5 +2161,173 @@
   "lat": 50.73,
   "lon": 7.17,
   "image": "https://logisimmo.de/wp-content/uploads/2026/07/88609.jpg"
+ },
+ {
+  "id": "ippendorf-186-house",
+  "category": "screened",
+  "type": "house",
+  "title": "Detached house, 186 m² on 577 m² plot",
+  "district": "Ippendorf",
+  "portal": "Immowelt",
+  "url": "https://www.immowelt.de/expose/7f78d136-b552-4fad-81a9-5619e36aa307",
+  "asking": 679000,
+  "size_m2": 186,
+  "plot_m2": 577,
+  "rooms": 5.5,
+  "energy_class": "H",
+  "reason": "New find – energy class H, not yet evaluated in detail.",
+  "first_seen": "2026-12-01",
+  "lat": 50.7155,
+  "lon": 7.0645,
+  "price_history": [
+   {
+    "date": "2026-12-01",
+    "price": 679000,
+    "note": ""
+   }
+  ],
+  "image": "https://mms.immowelt.de/d/4/e/6/d4e6a35a-605d-41dd-a4a0-a0f42b35f98e.jpg?w=480&h=360",
+  "baths": "not stated",
+  "built": "not stated",
+  "service_charge": null,
+  "broker_pct": 3.57,
+  "highlights": [],
+  "risks": [],
+  "checks": []
+ },
+ {
+  "id": "roettgen-164-house",
+  "category": "screened",
+  "type": "house",
+  "title": "Detached house, 164 m² on 800 m² plot",
+  "district": "Röttgen",
+  "portal": "Immowelt",
+  "url": "https://www.immowelt.de/expose/52faa38e-4eef-445a-9b45-d7def11365da",
+  "asking": 629000,
+  "size_m2": 164,
+  "plot_m2": 800,
+  "rooms": 7,
+  "energy_class": "H",
+  "reason": "New find – energy class H, large plot, not yet evaluated in detail.",
+  "first_seen": "2026-12-16",
+  "lat": 50.6905,
+  "lon": 7.0505,
+  "price_history": [
+   {
+    "date": "2026-12-16",
+    "price": 629000,
+    "note": ""
+   }
+  ],
+  "image": "https://mms.immowelt.de/d/5/f/5/d5f52c4f-95a2-4e4c-af9a-ecbed7c21f56.jpg?w=480&h=360",
+  "baths": "not stated",
+  "built": "not stated",
+  "service_charge": null,
+  "broker_pct": 3.57,
+  "highlights": [],
+  "risks": [],
+  "checks": []
+ },
+ {
+  "id": "ippendorf-dh-107",
+  "category": "screened",
+  "type": "house",
+  "title": "Semi-detached house, 107 m² on 656 m² plot",
+  "district": "Ippendorf",
+  "portal": "Immowelt",
+  "url": "https://www.immowelt.de/expose/8a1a9051-d559-496f-a653-19ce0447fce6",
+  "asking": 430000,
+  "size_m2": 107,
+  "plot_m2": 656,
+  "rooms": 5,
+  "energy_class": "H",
+  "reason": "New find – cheapest Ippendorf house; energy class H, likely needs renovation.",
+  "first_seen": "2026-12-07",
+  "lat": 50.7155,
+  "lon": 7.0645,
+  "price_history": [
+   {
+    "date": "2026-12-07",
+    "price": 430000,
+    "note": ""
+   }
+  ],
+  "image": "https://mms.immowelt.de/e/1/c/6/e1c658c9-b680-435c-80a1-bff938e2fb8b.jpg?w=480&h=360",
+  "baths": "not stated",
+  "built": "not stated",
+  "service_charge": null,
+  "broker_pct": 3.57,
+  "highlights": [],
+  "risks": [],
+  "checks": []
+ },
+ {
+  "id": "schweinheim-maisonette-121",
+  "category": "screened",
+  "type": "flat",
+  "title": "Maisonette, 121 m²",
+  "district": "Schweinheim",
+  "portal": "Immowelt",
+  "url": "https://www.immowelt.de/expose/e46dc131-ce2d-4def-8fba-ef368f487687",
+  "asking": 349000,
+  "size_m2": 121,
+  "rooms": 5,
+  "energy_class": "D",
+  "reason": "New find – price cut from €364k; very low €/m², check service charge and condition.",
+  "first_seen": "2026-11-15",
+  "lat": 50.6775,
+  "lon": 7.135,
+  "price_history": [
+   {
+    "date": "2026-11-15",
+    "price": 364000,
+    "note": ""
+   },
+   {
+    "date": "2026-12-16",
+    "price": 349000,
+    "note": ""
+   }
+  ],
+  "image": "https://mms.immowelt.de/e/6/2/f/e62f2d39-a99a-4518-82eb-dfbbc9e5eed6.jpg?w=480&h=360",
+  "baths": "not stated",
+  "built": "not stated",
+  "service_charge": null,
+  "broker_pct": 3.57,
+  "highlights": [],
+  "risks": [],
+  "checks": []
+ },
+ {
+  "id": "friesdorf-200-house",
+  "category": "screened",
+  "type": "house",
+  "title": "Detached house, 200 m² on 708 m² plot",
+  "district": "Friesdorf",
+  "portal": "Immowelt",
+  "url": "https://www.immowelt.de/expose/837d1457-9f7a-4519-8f76-287b32c50229",
+  "asking": 648000,
+  "size_m2": 200,
+  "plot_m2": 708,
+  "rooms": 8,
+  "reason": "New find – large house, good €/m²; energy data missing, not yet evaluated.",
+  "first_seen": "2026-11-15",
+  "lat": 50.6945,
+  "lon": 7.137,
+  "price_history": [
+   {
+    "date": "2026-11-15",
+    "price": 648000,
+    "note": ""
+   }
+  ],
+  "image": "https://mms.immowelt.de/9/3/3/5/93351609-666b-42df-a88a-863b56721771.png?w=480&h=360",
+  "baths": "not stated",
+  "built": "not stated",
+  "service_charge": null,
+  "broker_pct": 3.57,
+  "highlights": [],
+  "risks": [],
+  "checks": []
  }
 ]
