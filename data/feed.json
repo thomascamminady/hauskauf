@@ -3,22 +3,6 @@
  "runs": [
   {
    "date": "2026-11-16",
-   "source": "immowelt",
-   "ok": true,
-   "requests": 87,
-   "offers": 388,
-   "errors": []
-  },
-  {
-   "date": "2026-11-16",
-   "source": "kleinanzeigen",
-   "ok": true,
-   "requests": 15,
-   "offers": 179,
-   "errors": []
-  },
-  {
-   "date": "2026-11-16",
    "source": "ohnemakler",
    "ok": true,
    "requests": 16,
@@ -491,6 +475,22 @@
    "requests": 15,
    "offers": 193,
    "errors": []
+  },
+  {
+   "date": "2026-12-21",
+   "source": "immowelt",
+   "ok": true,
+   "requests": 87,
+   "offers": 371,
+   "errors": []
+  },
+  {
+   "date": "2026-12-21",
+   "source": "ohnemakler",
+   "ok": true,
+   "requests": 16,
+   "offers": 9,
+   "errors": []
   }
  ],
  "offers": {
@@ -858,7 +858,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -866,9 +866,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3413170565"
-   ]
+   "gone": "2026-12-21"
   },
   "immowelt:04cc2102-9ad4-4b71-9278-4a333764b754": {
    "source": "immowelt",
@@ -2281,16 +2279,14 @@
    "new_build": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-21",
      699000
     ]
    ],
-   "same_as": [
-    "kleinanzeigen:3577061948"
-   ]
+   "gone": "2026-12-21"
   },
   "immowelt:171fb3e0-85a6-4103-8df6-38b9df178f9a": {
    "source": "immowelt",
@@ -3152,7 +3148,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -3160,9 +3156,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "immowelt:852feb3d-64f3-4d19-b4a4-c21817c3917b"
-   ]
+   "gone": "2026-12-21"
   },
   "immowelt:2494571d-b751-4a44-84f9-3bcdc1ff6231": {
    "source": "immowelt",
@@ -3886,8 +3880,8 @@
    "image": "https://mms.immowelt.de/f/f/9/f/ff9f6124-0481-45f8-88a7-236a9d9c0834.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-16",
-   "active": false,
+   "last_seen": "2026-12-21",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -3895,7 +3889,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-17"
+   "gone": "2026-12-17",
+   "reappeared": "2026-12-21",
+   "same_as": [
+    "immowelt:e01f9409-e55b-4532-94af-a416a29cbd76"
+   ]
   },
   "immowelt:2eb1f70f-5240-4a38-b6c1-c36193299847": {
    "source": "immowelt",
@@ -4114,6 +4112,32 @@
    ],
    "new_build": false
   },
+  "immowelt:318af280-e316-4b7f-b40f-16d4cfc6b2b3": {
+   "source": "immowelt",
+   "source_id": "318af280-e316-4b7f-b40f-16d4cfc6b2b3",
+   "url": "https://www.immowelt.de/expose/318af280-e316-4b7f-b40f-16d4cfc6b2b3",
+   "kind": "house",
+   "title": "Einfamilienhaus",
+   "price": 230000,
+   "size_m2": 120.0,
+   "rooms": 4.0,
+   "zip": "53343",
+   "district": "Wachtberg",
+   "plot_m2": 760.0,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/9/5/3/1/95315a01-c2b4-43fe-a803-e3518d8a4b83.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-21",
+     230000
+    ]
+   ]
+  },
   "immowelt:31fc35f1-b26c-47cb-b8fa-2b4a1216388a": {
    "source": "immowelt",
    "source_id": "31fc35f1-b26c-47cb-b8fa-2b4a1216388a",
@@ -4266,14 +4290,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      399000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-21"
   },
   "immowelt:333d2132-3b2a-478b-bb49-ce454c0ebac8": {
    "source": "immowelt",
@@ -5174,14 +5199,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      580000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-21"
   },
   "immowelt:42f15abe-89bb-421d-88c6-3205cd10d686": {
    "source": "immowelt",
@@ -7446,13 +7472,14 @@
    "new_build": false,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
      185000
     ]
-   ]
+   ],
+   "gone": "2026-12-21"
   },
   "immowelt:637c3ead-5af3-4ff4-a859-54be6c2eea5f": {
    "source": "immowelt",
@@ -8530,14 +8557,15 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      980000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-21"
   },
   "immowelt:720d9917-ec49-4c8d-a0de-01cb292ba7a2": {
    "source": "immowelt",
@@ -10118,9 +10146,6 @@
      "2026-11-21",
      295000
     ]
-   ],
-   "same_as": [
-    "immowelt:2482115e-6863-4a65-a9e8-f28e7f8aa23f"
    ]
   },
   "immowelt:85403596-8de8-4785-b740-c99b7a8bb46e": {
@@ -12029,7 +12054,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -12037,9 +12062,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3542545199"
-   ]
+   "gone": "2026-12-21"
   },
   "immowelt:a04bdc9a-61f6-4aac-9fec-8a99bc781157": {
    "source": "immowelt",
@@ -12616,16 +12639,14 @@
    "new_build": false,
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-17",
      310000
     ]
    ],
-   "same_as": [
-    "kleinanzeigen:3573744179"
-   ]
+   "gone": "2026-12-21"
   },
   "immowelt:a63d2e5a-70fd-4353-ad39-2dc9e9647b5a": {
    "source": "immowelt",
@@ -13214,7 +13235,7 @@
    "seller": null,
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -13226,9 +13247,7 @@
     ]
    ],
    "new_build": false,
-   "same_as": [
-    "ohnemakler:497888"
-   ]
+   "gone": "2026-12-21"
   },
   "immowelt:aee22359-2fb6-4e73-8e7a-84ce87faaa4c": {
    "source": "immowelt",
@@ -14791,13 +14810,14 @@
    "new_build": false,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
      185000
     ]
-   ]
+   ],
+   "gone": "2026-12-21"
   },
   "immowelt:c63d6e6f-e291-4ff9-879d-d06b6ce63930": {
    "source": "immowelt",
@@ -16509,8 +16529,8 @@
    "image": "https://mms.immowelt.de/7/6/a/a/76aa3826-30a1-49dd-a01f-9fffea0ad7b4.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-16",
-   "active": false,
+   "last_seen": "2026-12-21",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -16518,7 +16538,11 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-17"
+   "gone": "2026-12-17",
+   "reappeared": "2026-12-21",
+   "same_as": [
+    "immowelt:2d5c963b-7e8b-4210-97ff-3671510e745b"
+   ]
   },
   "immowelt:e020e272-5bf1-4e81-994a-fc9b6ee806fe": {
    "source": "immowelt",
@@ -16589,8 +16613,8 @@
    "image": "https://mms.immowelt.de/e/3/0/b/e30b2f38-4570-4b34-9183-d10722d032cc.jpg?w=480&h=360",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-16",
-   "active": false,
+   "last_seen": "2026-12-21",
+   "active": true,
    "price_history": [
     [
      "2026-11-15",
@@ -16598,7 +16622,8 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-12-17"
+   "gone": "2026-12-17",
+   "reappeared": "2026-12-21"
   },
   "immowelt:e0bfc897-e77f-40bc-9734-9cd2b85b3dbe": {
    "source": "immowelt",
@@ -18363,6 +18388,32 @@
    ],
    "gone": "2026-12-07",
    "reappeared": "2026-12-01"
+  },
+  "immowelt:f7d6521e-a2bf-4a72-a328-21188bdf96c3": {
+   "source": "immowelt",
+   "source_id": "f7d6521e-a2bf-4a72-a328-21188bdf96c3",
+   "url": "https://www.immowelt.de/expose/f7d6521e-a2bf-4a72-a328-21188bdf96c3",
+   "kind": "house",
+   "title": "Einfamilienhaus",
+   "price": 798000,
+   "size_m2": 143.0,
+   "rooms": 4.0,
+   "zip": "53125",
+   "district": "Röttgen",
+   "plot_m2": 785.0,
+   "energy_class": null,
+   "image": "https://mms.immowelt.de/6/3/8/b/638b366a-20ac-43ba-b831-07273dc70c6f.jpg?w=480&h=360",
+   "seller": null,
+   "new_build": false,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-21",
+     798000
+    ]
+   ]
   },
   "immowelt:f7d7595f-8a09-47ea-8bd1-1d2ded928c96": {
    "source": "immowelt",
@@ -20852,10 +20903,7 @@
    ],
    "new_build": false,
    "gone": "2026-11-29",
-   "reappeared": "2026-12-16",
-   "same_as": [
-    "immowelt:049759bc-2d91-45b0-8da9-b41ec29f72b8"
-   ]
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3414478386": {
    "source": "kleinanzeigen",
@@ -24808,10 +24856,7 @@
    ],
    "new_build": false,
    "gone": "2026-11-29",
-   "reappeared": "2026-12-16",
-   "same_as": [
-    "immowelt:9fff4251-fe2b-4367-acaa-9177f3b836f7"
-   ]
+   "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3542587831": {
    "source": "kleinanzeigen",
@@ -27602,10 +27647,7 @@
     ]
    ],
    "gone": "2026-11-29",
-   "reappeared": "2026-12-21",
-   "same_as": [
-    "immowelt:a60a98bf-b007-4fc5-8593-23f9d754666d"
-   ]
+   "reappeared": "2026-12-21"
   },
   "kleinanzeigen:3574212414": {
    "source": "kleinanzeigen",
@@ -28043,10 +28085,7 @@
     ]
    ],
    "gone": "2026-12-16",
-   "reappeared": "2026-12-21",
-   "same_as": [
-    "immowelt:1712f2b2-531b-4c8e-9447-a1ef92258573"
-   ]
+   "reappeared": "2026-12-21"
   },
   "kleinanzeigen:3577299985": {
    "source": "kleinanzeigen",
@@ -31638,7 +31677,7 @@
    "district": "Röttgen",
    "plot_m2": null,
    "energy_class": "G",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzYzMDYyL20waWJyeXdp?sig=nlJP0j7A2soXz_TjKt5qx5LkP8lrE0xnHx15-I6rEzw&exp=1797878278",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzYzMDYyL20waWJyeXdp?sig=ZdbE05x88NBPW42qSbWVrXAwYZGpnAapfRsVFyFJ03k&exp=1797901382",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -31664,7 +31703,7 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": "C",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzkzODM2LzB2MTdvNXBv?sig=nBmSWHfvicl7Filgm4HkAynN13h1fs2i6t83hdW3upk&exp=1797878278",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzkzODM2LzB2MTdvNXBv?sig=zK_AEOVdFiL_ra8JGpZXspQzb1wGWamS-Bmohjuy19M&exp=1797901382",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -31725,7 +31764,7 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": "G",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDI4MTk4L2Jzb25nYjVx?sig=JSM_nYabA8oBK5dIT245u3rNhE62M5a94JKc1m6HGgU&exp=1797878278",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDI4MTk4L2Jzb25nYjVx?sig=1NfNFZLvCBKv0fBfxTApIdpGGQ7cPy7OhTAi8cRUj5Q&exp=1797901382",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -31755,7 +31794,7 @@
    "district": "Lengsdorf",
    "plot_m2": null,
    "energy_class": "E",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDQxOTczL2xibWd4djR6?sig=PNjUh6_JB3zTDgX_u2tXI03Z9EvZn4QqPvXAnXwk5e8&exp=1797878272",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDQxOTczL2xibWd4djR6?sig=3Sd75FvfpvKB98JDXFbZF5b_waFieD81fN2PgvTZBM0&exp=1797901375",
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
@@ -31785,7 +31824,7 @@
    "district": null,
    "plot_m2": null,
    "energy_class": "D",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDU4ODY2L2tkYW9td2dt?sig=LTFup8T9Bv2dAGdAgFCcGk5MikPGd6DbSAnp-GF3vh0&exp=1797878278",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDU4ODY2L2tkYW9td2dt?sig=IcsSV2yAXH8MICs8dH5Yix-6knlpnEEzhEZ89kmzxmw&exp=1797901382",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -31814,7 +31853,7 @@
    "district": "Brüser Berg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDY0MTk4L3V2czcyZ3R4?sig=HV-LOa-2Nq5R_tU_l_cix1S7f5TH9MG6hmRDlxDhFvg&exp=1797878278",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDY0MTk4L3V2czcyZ3R4?sig=HGncPz8-KLu6QoCu7McAoB-nGWoQxg92hJs5rubIKTE&exp=1797901382",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -31840,7 +31879,7 @@
    "district": "Muffendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTEyNS9jMzBhMHU0ZA?sig=k23a1bRPZJaAB9WW9W5Qc5vIkZYq9jZxlF_aDBeSsic&exp=1797878273",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTEyNS9jMzBhMHU0ZA?sig=VxFLhvuKe3uUm9YWmTfdjqGqSh6vVr3-d1QevkYo9uQ&exp=1797901375",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -31866,7 +31905,7 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTcwMC9xdWphZnkwZQ?sig=ZE8TsRIrL7LT_aeRl3yy1bvUahhT9ub18Ss_zibXdB0&exp=1797878273",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTcwMC9xdWphZnkwZQ?sig=jMW00EK4NjHV7PKB0opeuJwGeCWUSK6_u2lAdhA-UVU&exp=1797901375",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -31979,7 +32018,7 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": "F",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDk3ODg4L2I0cXYwaTZj?sig=furyZgx51HxlKO8gaBzAj2w4RB0owRn-VYtJdwulW7o&exp=1797878278",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDk3ODg4L2I0cXYwaTZj?sig=TK3URu8lQAGwGDnDJpG7TB35raxTiASoAsTmtaonIU0&exp=1797901382",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -31994,10 +32033,7 @@
      890000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "immowelt:aed9da51-1aeb-4b6d-998e-b5623f603ac8"
-   ]
+   "new_build": false
   },
   "ohnemakler:501727": {
    "source": "ohnemakler",
