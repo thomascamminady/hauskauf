@@ -3,14 +3,6 @@
  "runs": [
   {
    "date": "2026-11-16",
-   "source": "ohnemakler",
-   "ok": true,
-   "requests": 16,
-   "offers": 14,
-   "errors": []
-  },
-  {
-   "date": "2026-11-16",
    "source": "immowelt",
    "ok": true,
    "requests": 87,
@@ -490,6 +482,14 @@
    "ok": true,
    "requests": 16,
    "offers": 9,
+   "errors": []
+  },
+  {
+   "date": "2026-12-21",
+   "source": "kleinanzeigen",
+   "ok": true,
+   "requests": 15,
+   "offers": 188,
    "errors": []
   }
  ],
@@ -12810,10 +12810,7 @@
      695000
     ]
    ],
-   "new_build": false,
-   "same_as": [
-    "kleinanzeigen:3358040820"
-   ]
+   "new_build": false
   },
   "immowelt:a8d2ac30-d398-4c0f-8dff-8fa15fab6320": {
    "source": "immowelt",
@@ -17669,9 +17666,6 @@
      "2026-12-21",
      1500000
     ]
-   ],
-   "same_as": [
-    "kleinanzeigen:3600617901"
    ]
   },
   "immowelt:ecc82acc-23d3-49cf-9b16-024f27838c2a": {
@@ -20472,7 +20466,7 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -20480,10 +20474,33 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29",
-   "reappeared": "2026-12-16",
-   "same_as": [
-    "immowelt:a8771c48-4c00-4120-a0c1-6f5795a465f8"
+   "gone": "2026-12-21",
+   "reappeared": "2026-12-16"
+  },
+  "kleinanzeigen:3363352436": {
+   "source": "kleinanzeigen",
+   "source_id": "3363352436",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/sonniges-familienglueck-doppelhaushaelfte-7-zimmer-grosser-garten-3-garagen/3363352436-208-23765",
+   "kind": "house",
+   "title": "Sonniges Familienglück: Doppelhaushälfte, 7 Zimmer, großer Garten, 3 Garagen",
+   "price": 549000,
+   "size_m2": 137.0,
+   "rooms": 7.0,
+   "zip": "53225",
+   "district": null,
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5c0ef73-5f8b-4f0f-8b03-78e85f8c8b41?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-21",
+     549000
+    ]
    ]
   },
   "kleinanzeigen:3374943109": {
@@ -20639,7 +20656,7 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87a4bd7a-10a5-491f-8329-b3a49b3b3840?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87a4bd7a-10a5-491f-8329-b3a49b3b3840?rule=$_59.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -20894,7 +20911,7 @@
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -20902,7 +20919,7 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29",
+   "gone": "2026-12-21",
    "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3414478386": {
@@ -21596,7 +21613,7 @@
    "district": "Mehlem",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecb54ccd-702e-4897-88d8-3c1d110d00b3?rule=$_59.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecb54ccd-702e-4897-88d8-3c1d110d00b3?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -21889,6 +21906,32 @@
     ]
    ],
    "gone": "2026-12-09"
+  },
+  "kleinanzeigen:3467220749": {
+   "source": "kleinanzeigen",
+   "source_id": "3467220749",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/doppelte-moeglichkeit-/3467220749-208-23766",
+   "kind": "house",
+   "title": "Doppelte Möglichkeit!",
+   "price": 450000,
+   "size_m2": 188.07,
+   "rooms": 5.0,
+   "zip": "53229",
+   "district": null,
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b2/b227c163-34a7-4902-9a3b-c5f61836cb39?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-21",
+     450000
+    ]
+   ]
   },
   "kleinanzeigen:3469800197": {
    "source": "kleinanzeigen",
@@ -23128,15 +23171,16 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "active": false,
+   "last_seen": "2026-12-21",
+   "active": true,
    "price_history": [
     [
      "2026-12-09",
      650000
     ]
    ],
-   "gone": "2026-12-11"
+   "gone": "2026-12-11",
+   "reappeared": "2026-12-21"
   },
   "kleinanzeigen:3513451406": {
    "source": "kleinanzeigen",
@@ -23436,14 +23480,14 @@
    "new_build": false,
    "first_seen": "2026-11-18",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-18",
      1390000
     ]
    ],
-   "gone": "2026-11-29",
+   "gone": "2026-12-21",
    "reappeared": "2026-12-21"
   },
   "kleinanzeigen:3516393575": {
@@ -23576,6 +23620,32 @@
    "new_build": false,
    "same_as": [
     "immowelt:2ec4b5b6-a06c-4664-8a77-8b376bfad311"
+   ]
+  },
+  "kleinanzeigen:3520063472": {
+   "source": "kleinanzeigen",
+   "source_id": "3520063472",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-juwel-am-kottenforst-in-schweinheim-absolut-ruhig-und-uneinsehbar-ein-traum-fuer-die-familie-/3520063472-208-23755",
+   "kind": "house",
+   "title": ":::JUWEL AM KOTTENFORST IN SCHWEINHEIM:::ABSOLUT RUHIG UND UNEINSEHBAR:::EIN TRAUM FÜR DIE FAMILIE:::",
+   "price": 1280000,
+   "size_m2": 216.0,
+   "rooms": 6.0,
+   "zip": "53177",
+   "district": "Schweinheim",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93c6c96f-60a5-4722-8a63-87d5ffe8a4bc?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-21",
+     1280000
+    ]
    ]
   },
   "kleinanzeigen:3520186945": {
@@ -24847,7 +24917,7 @@
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
@@ -24855,7 +24925,7 @@
     ]
    ],
    "new_build": false,
-   "gone": "2026-11-29",
+   "gone": "2026-12-21",
    "reappeared": "2026-12-16"
   },
   "kleinanzeigen:3542587831": {
@@ -24982,7 +25052,7 @@
    "district": "Zentrum",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9b/9bb2ee55-d9ba-4055-95ba-3857e3edeed6?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9b/9bb2ee55-d9ba-4055-95ba-3857e3edeed6?rule=$_59.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
@@ -26152,14 +26222,15 @@
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-15",
      659000
     ]
    ],
-   "new_build": false
+   "new_build": false,
+   "gone": "2026-12-21"
   },
   "kleinanzeigen:3560521988": {
    "source": "kleinanzeigen",
@@ -27639,14 +27710,14 @@
    "new_build": false,
    "first_seen": "2026-11-18",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-18",
      310000
     ]
    ],
-   "gone": "2026-11-29",
+   "gone": "2026-12-21",
    "reappeared": "2026-12-21"
   },
   "kleinanzeigen:3574212414": {
@@ -28077,14 +28148,14 @@
    "new_build": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-29",
      699000
     ]
    ],
-   "gone": "2026-12-16",
+   "gone": "2026-12-21",
    "reappeared": "2026-12-21"
   },
   "kleinanzeigen:3577299985": {
@@ -29416,13 +29487,14 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      630000
     ]
-   ]
+   ],
+   "gone": "2026-12-21"
   },
   "kleinanzeigen:3590526229": {
    "source": "kleinanzeigen",
@@ -30401,7 +30473,7 @@
    "district": "Röttgen",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d9/d90cd740-f6ce-4e69-b74c-883109b1a23d?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/21828d99-be68-49bd-a73d-dd5e0c674fbb?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
@@ -30921,16 +30993,14 @@
    "new_build": false,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-21",
      1500000
     ]
    ],
-   "same_as": [
-    "immowelt:ec92e132-9259-42a1-a9e0-5894785022c7"
-   ]
+   "gone": "2026-12-21"
   },
   "kleinanzeigen:3600617992": {
    "source": "kleinanzeigen",
@@ -30979,13 +31049,14 @@
    "new_build": false,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-21",
      239000
     ]
-   ]
+   ],
+   "gone": "2026-12-21"
   },
   "kleinanzeigen:3600706913": {
    "source": "kleinanzeigen",
@@ -31246,6 +31317,32 @@
     "immowelt:cb0b8f0b-74d7-409c-8ef6-4f34df2bc50c"
    ]
   },
+  "kleinanzeigen:3601611813": {
+   "source": "kleinanzeigen",
+   "source_id": "3601611813",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reihen-mittelhaus-in-schwarzrheindorf-maklerfrei/3601611813-208-1055",
+   "kind": "house",
+   "title": "Reihen-Mittelhaus in Schwarzrheindorf, maklerfrei",
+   "price": 530000,
+   "size_m2": 120.0,
+   "rooms": 4.0,
+   "zip": "53225",
+   "district": "Beuel-Mitte",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/64da0e11-db7b-4397-b290-c9e3eff2ae28?rule=$_2.AUTO",
+   "seller": "agent",
+   "new_build": false,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-21",
+     530000
+    ]
+   ]
+  },
   "kleinanzeigen:3601756410": {
    "source": "kleinanzeigen",
    "source_id": "3601756410",
@@ -31486,9 +31583,9 @@
   "kleinanzeigen:3602374797": {
    "source": "kleinanzeigen",
    "source_id": "3602374797",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/das-privileg-der-lage-3-5-zimmer-maisonette-mit-balkon-und-tiefgarage-in-bonn-plittersdorf/3602374797-196-23746",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/das-privileg-der-lage-3-5-zimmer-wohnung-mit-balkon-und-tiefgarage-in-bonn-plittersdorf/3602374797-196-23746",
    "kind": "flat",
-   "title": "Das Privileg der Lage - 3,5-Zimmer-Maisonette mit Balkon und Tiefgarage in Bonn-Plittersdorf",
+   "title": "Das Privileg der Lage - 3,5-Zimmer-Wohnung mit Balkon und Tiefgarage in Bonn-Plittersdorf",
    "price": 389000,
    "size_m2": 81.0,
    "rooms": 3.0,
