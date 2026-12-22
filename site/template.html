@@ -32,6 +32,7 @@
       <div class="moneyw" id="money-w"></div>
       <details class="finetune"><summary>Fine-tune the 14 criteria</summary><div class="wgroups" id="weights"></div></details>
     </div>
+    <p class="note" id="track-note"></p>
     <div class="tablewrap"><table id="rank-table"></table></div>
     <div class="legend"><span><i style="background:var(--text-3)"></i>Money</span><span><i style="background:var(--flat)"></i>The home</span><span><i style="background:var(--renovation)"></i>Neighbourhood</span><span><i style="background:var(--warn)"></i>Risk</span><span class="note">Score bar = where the points come from (hover for the breakdown). ▲▼ = places moved versus the default weights.</span></div>
     <p class="note">Click a column header to sort. <b>Monthly</b> = everything you'd pay per month – mortgage (70 % of the all-in cost at 4.15 %, 3 % repayment) plus running costs (service charge, heating, tax, insurance, repairs reserve). For your own down payment use “Calculate”. Range under “20 yrs” = worst/best of 9 market scenarios.</p>
@@ -258,7 +259,22 @@ const thumb = l => l.image ? `<img class="thumb-s" src="${esc(l.image)}" alt="" 
 const hero = l => l.image
   ? `<a class="hero" href="${esc((l.also_on || [])[0]?.url || l.url)}" target="_blank" rel="noopener" style="background-image:url('${esc(l.image)}')" title="Photo from the portal – opens the listing"></a>`
   : `<div class="hero">${QC.districtMap(l.lat, l.lon, `${l.district} – approximate area, no photo available`)}</div>`;
-const alsoOn = l => (l.also_on || []).map(a => `<a class="btn" href="${esc(a.url)}" target="_blank" rel="noopener">Also on ${esc({immowelt: "Immowelt", kleinanzeigen: "Kleinanzeigen", ohnemakler: "ohne-makler"}[a.source] || a.source)} ↗</a>`).join("");
+// ---------- is it still for sale? (data/tracking.json, matched from the offer feed at build time) ----------
+const PORTALS = {immowelt: "Immowelt", kleinanzeigen: "Kleinanzeigen", ohnemakler: "ohne-makler"};
+const newPrice = l => l.now?.status === "listed" && l.now.price && Math.abs(l.now.price / l.asking - 1) >= 0.003 ? l.now.price : null;
+const askNow = l => newPrice(l) ?? l.asking;
+const day = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "short"});
+function statusBadge(l) {
+  const n = l.now;
+  if (!n || n.status === "unknown") return "";
+  const where = (n.sources || []).map(x => PORTALS[x] || x).join(" and ");
+  if (n.status === "gone") return `<span class="badge off" title="No longer on ${esc(where)}, last seen ${day(n.last_seen)}. Matched by district, size and price, so check the original listing.">Probably gone · seen ${day(n.last_seen)}</span>`;
+  const p = newPrice(l);
+  if (p) return `<a class="badge ${p < l.asking ? "down" : "up"}" href="${esc(n.url)}" target="_blank" rel="noopener" title="Now ${fmtE(p)} on ${esc(PORTALS[n.source] || n.source)}, was ${fmtE(l.asking)}. The 20-year comparison and score still use the old price.">${p < l.asking ? "▼" : "▲"} now ${fmtK(p)}</a>`;
+  return `<span class="badge on" title="Same price on ${esc(where)}, last seen ${day(n.last_seen)}">Still listed</span>`;
+}
+const askCell = l => newPrice(l) ? `<b>${fmtK(newPrice(l))}</b><br><s class="note">${fmtK(l.asking)}</s>` : fmtK(l.asking);
+const alsoOn = l => (l.also_on || []).map(a => `<a class="btn" href="${esc(a.url)}" target="_blank" rel="noopener">Also on ${esc(PORTALS[a.source] || a.source)} ↗</a>`).join("");
 
 // ---------- ranking table ----------
 let sortKey = "combined", sortDir = -1;
@@ -274,7 +290,7 @@ function stack(l) {
 function renderRanking() {
   const COLS = [
     ["rank", "#", r => "", true], ["title", "Home", null, false], ["district", "District", r => r.l.district, false],
-    ["asking", "Asking", r => r.l.asking, true], ["std", "Monthly", r => r.m.std_monthly, true], ["money", "20 yrs vs ref.", r => r.m.vs_ref_20y, true],
+    ["asking", "Asking", r => askNow(r.l), true], ["std", "Monthly", r => r.m.std_monthly, true], ["money", "20 yrs vs ref.", r => r.m.vs_ref_20y, true],
     ["q", "Quality", r => r.q, true], ["combined", "Score", r => r.c, true], ["links", "", null, false]];
   if (DATA.private) COLS.splice(5, 0, ["mine", "My monthly", r => DATA.private.homes[r.l.id]?.monthly, true]);
   let rs = rows();
@@ -286,8 +302,8 @@ function renderRanking() {
   t.innerHTML = `<thead><tr>${COLS.map(c => `<th class="${c[3] ? "num " : ""}${c[2] || c[0] === "rank" ? "sortable" : ""}" data-k="${c[0]}">${c[1]}${sortKey === c[0] ? (sortDir < 0 ? " ↓" : " ↑") : ""}</th>`).join("")}</tr></thead><tbody>${rs.map(r => {
     const m = r.m, v = m.vs_ref_20y, mine = DATA.private ? `<td class="num">${fmtE(DATA.private.homes[r.l.id]?.monthly)}</td>` : "";
     const mv = DEFAULT_RANK[r.l.id] - r.rank;
-    return `<tr><td class="num">${r.rank}${mv ? `<br><span class="mv ${mv > 0 ? "pos" : "neg"}" title="vs default weights (#${DEFAULT_RANK[r.l.id]})">${mv > 0 ? "▲" : "▼"}${Math.abs(mv)}</span>` : ""}</td><td><div class="homecell">${thumb(r.l)}<div><a href="#d-${r.l.id}">${esc(r.l.title)}</a> <span class="pill ${r.l.type}">${TYPE_LABEL[r.l.type]}</span>${r.l.private_sale ? ' <span class="note">private</span>' : ""}</div></div></td>
-      <td>${esc(r.l.district)}</td><td class="num">${fmtK(r.l.asking)}</td>
+    return `<tr><td class="num">${r.rank}${mv ? `<br><span class="mv ${mv > 0 ? "pos" : "neg"}" title="vs default weights (#${DEFAULT_RANK[r.l.id]})">${mv > 0 ? "▲" : "▼"}${Math.abs(mv)}</span>` : ""}</td><td><div class="homecell">${thumb(r.l)}<div><a href="#d-${r.l.id}">${esc(r.l.title)}</a> <span class="pill ${r.l.type}">${TYPE_LABEL[r.l.type]}</span>${r.l.private_sale ? ' <span class="note">private</span>' : ""} ${statusBadge(r.l)}</div></div></td>
+      <td>${esc(r.l.district)}</td><td class="num">${askCell(r.l)}</td>
       <td class="num">${fmtE(m.std_monthly)}</td>${mine}<td class="num"><span class="${v > 0 ? "pos" : v < 0 ? "neg" : ""}">${r.l.id === "roettgener-maisonette" ? "ref." : fmtS(v)}</span><br><span class="note">${r.l.id === "roettgener-maisonette" ? "" : fmtS(m.vs_ref_min) + " … " + fmtS(m.vs_ref_max)}</span></td>
       <td class="num"><button class="qbtn" data-id="${r.l.id}" aria-expanded="${OPEN.has(r.l.id)}">${r.q.toFixed(1)} ${OPEN.has(r.l.id) ? "▴" : "▾"}</button></td><td class="num" style="min-width:130px">${r.c.toFixed(2)}${stack(r.l)}</td>
       <td style="white-space:nowrap"><a href="${esc(r.l.url)}" target="_blank" rel="noopener">${esc(r.l.portal)} ↗</a><br><a href="${calcLink(r.l)}" class="note">Calculate</a></td></tr>
@@ -295,6 +311,8 @@ function renderRanking() {
   }).join("")}</tbody>`;
   t.querySelectorAll(".qbtn").forEach(b => b.onclick = () => { const id = b.dataset.id; OPEN.has(id) ? OPEN.delete(id) : OPEN.add(id); renderRanking(); });
   t.querySelectorAll("th.sortable").forEach(th => th.onclick = () => { const k = th.dataset.k; if (sortKey === k) sortDir *= -1; else { sortKey = k; sortDir = -1; } renderRanking(); });
+  const by = st => shortlist.filter(l => (l.now?.status || "unknown") === st).length, drops = shortlist.filter(newPrice).length;
+  $("#track-note").innerHTML = `Checked against the offer feed: <b>${by("listed")}</b> still listed${drops ? ` (${drops} with a new price)` : ""}, <b>${by("gone")}</b> probably gone. The other <b>${by("unknown")}</b> aren't in the feed, mostly because they're only on ImmoScout24, so check those by hand.`;
   const top = [...rs].sort((a, b) => b.c - a.c);
   const best$ = [...rs].sort((a, b) => b.m.vs_ref_20y - a.m.vs_ref_20y)[0], bestQ = [...rs].sort((a, b) => b.q - a.q)[0];
   $("#kpis").innerHTML = [[top[0].l.title, "Top with your weights"], [best$.l.title, "Best on money"], [bestQ.l.title, "Best on quality"], [String(shortlist.length), "Homes modelled"]]
@@ -393,7 +411,7 @@ function renderMap() {
     const m = L.circleMarker([lat, lon], {radius: short ? 8 : 5, color: css("--surface"), weight: 2, fillColor: typeColor(l.category === "shortlist" || l.category === "screened" ? l.type : l.category), fillOpacity: short ? .95 : .6}).addTo(map);
     const mm = DATA.model[l.id];
     MARKERS.push([m, l]);
-    m.bindPopup(() => `${l.image ? `<img src="${esc(l.image)}" referrerpolicy="no-referrer" class="map-photo">` : ""}<b>${esc(l.title)}</b><br>${esc(l.district)} · ${fmtK(l.asking)} · ${l.size_m2 ?? "?"} m²<br>${mm ? "20 yrs vs ref.: " + fmtS(mm.vs_ref_20y) + ` · quality ${quality(l).toFixed(1)} · score ${combined(l).toFixed(2)}<br>` : ""}${esc(l.category === "shortlist" ? "" : l.reason || "")}<br>${short ? `<a href="#d-${l.id}">Details</a> · ` : ""}<a href="${esc(l.url)}" target="_blank" rel="noopener">Listing</a>`);
+    m.bindPopup(() => `${l.image ? `<img src="${esc(l.image)}" referrerpolicy="no-referrer" class="map-photo">` : ""}<b>${esc(l.title)}</b><br>${esc(l.district)} · ${fmtK(l.asking)} · ${l.size_m2 ?? "?"} m² ${statusBadge(l)}<br>${mm ? "20 yrs vs ref.: " + fmtS(mm.vs_ref_20y) + ` · quality ${quality(l).toFixed(1)} · score ${combined(l).toFixed(2)}<br>` : ""}${esc(l.category === "shortlist" ? "" : l.reason || "")}<br>${short ? `<a href="#d-${l.id}">Details</a> · ` : ""}<a href="${esc(l.url)}" target="_blank" rel="noopener">Listing</a>`);
   });
   drawPrices(); colorMarkers();
 }
@@ -461,7 +479,7 @@ function renderCards() {
       <span class="note">= mortgage ${fmtE(mortgage)} + running costs ${fmtE(m.running_month)}${runFixed != null ? ` (service charge, heating, tax, insurance ≈ ${fmtE(runFixed)} + repairs reserve ${fmtE(runUpkeep)})` : ""}.</span>
       <a href="${calcLink(l)}">With your own down payment →</a></div>`;
     return `<div class="card listing" id="d-${l.id}">${hero(l)}
-      <div class="head"><h3>#${i + 1} ${esc(l.title)}</h3><div class="linkrow"><span class="pill ${l.type}">${TYPE_LABEL[l.type]}</span><a class="btn" href="${calcLink(l)}">Calculate</a><a class="btn primary" href="${esc(l.url)}" target="_blank" rel="noopener">Open on ${esc(l.portal)} ↗</a>${alsoOn(l)}</div></div>
+      <div class="head"><h3>#${i + 1} ${esc(l.title)}</h3><div class="linkrow"><span class="pill ${l.type}">${TYPE_LABEL[l.type]}</span>${statusBadge(l)}<a class="btn" href="${calcLink(l)}">Calculate</a><a class="btn primary" href="${esc(l.url)}" target="_blank" rel="noopener">Open on ${esc(l.portal)} ↗</a>${alsoOn(l)}</div></div>
       <div class="note">${esc(l.district)}${l.area_note ? " · " + esc(l.area_note) : ""}</div>
       <p class="keyfacts">${key}</p>
       ${cost}
@@ -479,7 +497,7 @@ function renderCards() {
 // ---------- other tables ----------
 function renderOther() {
   const sc = DATA.listings.filter(l => l.category === "screened");
-  $("#screened-table").innerHTML = `<thead><tr><th>Home</th><th>District</th><th class="num">Asking</th><th class="num">m²</th><th class="num">€/m²</th><th>Bathrooms</th><th>Built</th><th>Why not</th></tr></thead><tbody>${sc.map(l => `<tr><td><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a> <span class="pill ${l.type}">${TYPE_LABEL[l.type]}</span></td><td>${esc(l.district)}</td><td class="num">${fmtK(l.asking)}</td><td class="num">${l.size_m2}</td><td class="num">${fmtE(l.asking / l.size_m2)}</td><td>${esc(l.baths)}</td><td>${esc(l.built)}</td><td>${esc(l.reason)}</td></tr>`).join("")}</tbody>`;
+  $("#screened-table").innerHTML = `<thead><tr><th>Home</th><th>District</th><th class="num">Asking</th><th class="num">m²</th><th class="num">€/m²</th><th>Bathrooms</th><th>Built</th><th>Why not</th></tr></thead><tbody>${sc.map(l => `<tr><td><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a> <span class="pill ${l.type}">${TYPE_LABEL[l.type]}</span> ${statusBadge(l)}</td><td>${esc(l.district)}</td><td class="num">${askCell(l)}</td><td class="num">${l.size_m2}</td><td class="num">${fmtE(l.asking / l.size_m2)}</td><td>${esc(l.baths)}</td><td>${esc(l.built)}</td><td>${esc(l.reason)}</td></tr>`).join("")}</tbody>`;
   const iv = DATA.listings.filter(l => l.category === "investment" || l.category === "sold");
   $("#invest-table").innerHTML = `<thead><tr><th>Home</th><th>District</th><th class="num">Asking</th><th class="num">m²</th><th>Verdict</th></tr></thead><tbody>${iv.map(l => `<tr><td><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a> <span class="pill ${l.category}">${TYPE_LABEL[l.category]}</span></td><td>${esc(l.district)}</td><td class="num">${fmtK(l.asking)}</td><td class="num">${l.size_m2}</td><td>${esc(l.reason)}</td></tr>`).join("")}</tbody>`;
   const titles = Object.fromEntries(DATA.listings.map(l => [l.id, l.title]));
@@ -678,7 +696,7 @@ function lineChart(box, series, o) {
 function calcLink(l) {
   const m = DATA.model[l.id] || {};
   const kwh = parseFloat(String(l.energy || "").replace(",", "."));
-  const q = {price: l.asking, size: l.size_m2, kind: l.type === "flat" ? "flat" : "house", district: l.district, broker: l.broker_pct || 0,
+  const q = {price: askNow(l), size: l.size_m2, kind: l.type === "flat" ? "flat" : "house", district: l.district, broker: l.broker_pct || 0,
     works: m.works || 0, rent: m.rent_equivalent, running: m.running_month, sc: l.service_charge, kwh: isNaN(kwh) ? "" : kwh, heating: l.heating,
     upk: m.upkeep_pct, title: l.title, url: l.url, back: "#d-" + l.id};
   return "#calc?" + new URLSearchParams(Object.entries(q).filter(([, v]) => v != null && v !== "")).toString();

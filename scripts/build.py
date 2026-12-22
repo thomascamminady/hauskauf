@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.12"
-# dependencies = ["fire"]
+# dependencies = ["fire", "httpx"]
 # ///
 """Build the standalone overview page (and a CSV export) from the JSON files in data/.
 
@@ -21,6 +21,7 @@ from typing import Any
 import fire
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from hausfeed import store, track
 from hausfeed.core import zip_area
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -177,38 +178,31 @@ def shared() -> dict[str, Any]:
     }
 
 
-def attach_feed_photos(listings: list[dict[str, Any]]) -> None:
-    """Give hand-added listings a photo and 'also on' links from the same home in the offer feed.
+def attach_tracking(listings: list[dict[str, Any]], path: Path) -> None:
+    """Follow each hand-picked home in the offer feed: current price or gone, a photo and 'also on' links.
 
-    Same home = same district, living area within 1 m², asking price within 3 %. ImmoScout24 pages can't be
-    fetched, but many of those homes are cross-listed on Immowelt or Kleinanzeigen.
+    The result is stored in data/tracking.json, so a home stays "gone" after the feed has dropped its old offers.
     """
     feed = optional_json(ROOT / "data" / "feed.json")
-    if feed is None:
-        return
-    offers = [o for o in feed["offers"].values() if o.get("active")]
+    previous: dict[str, dict[str, Any]] = optional_json(path) or {}
+    tracking = track.track(listings, feed["offers"], previous) if feed is not None else previous
+    if feed is not None:
+        store.write_atomic(path, json.dumps(tracking, ensure_ascii=False, indent=1) + "\n")
+    offers = feed["offers"] if feed is not None else {}
     for row in listings:
-        size, price = row.get("size_m2"), row.get("asking")
-        if not size or not price:
+        found = tracking.get(row["id"])
+        if found is None:
             continue
-        same = [
-            o
-            for o in offers
-            if o.get("district") == row.get("district")
-            and o.get("size_m2")
-            and o.get("price")
-            and abs(o["size_m2"] - size) <= 1
-            and abs(o["price"] - price) <= 0.03 * price
-        ]
-        if not same:
-            continue
-        row.setdefault("image", next((o["image"] for o in same if o.get("image")), None))
-        row["also_on"] = [{"source": o["source"], "url": o["url"]} for o in same if o["url"] != row.get("url")]
+        row["now"] = {k: v for k, v in found.items() if k != "keys"}
+        same = [offers[k] for k in found.get("keys", []) if offers.get(k, {}).get("active")]
+        if same:
+            row.setdefault("image", next((o["image"] for o in same if o.get("image")), None))
+            row["also_on"] = [{"source": o["source"], "url": o["url"]} for o in same if o["url"] != row.get("url")]
 
 
 def payload(private_model: Path | None, updated: str) -> dict[str, Any]:
     listings = load("listings.json")
-    attach_feed_photos(listings)
+    attach_tracking(listings, ROOT / "data" / "tracking.json")
     data: dict[str, Any] = {
         **shared(),
         "updated": updated,

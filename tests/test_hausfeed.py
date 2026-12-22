@@ -9,7 +9,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-from hausfeed import store
+from hausfeed import store, track
 from hausfeed.core import (
     Offer,
     Page,
@@ -384,3 +384,69 @@ def test_build_skips_broken_data_file(tmp_path: Path) -> None:
     bad = tmp_path / "feed.json"
     bad.write_text("{not json", encoding="utf-8")
     assert build.optional_json(bad) is None and build.optional_json(tmp_path / "missing.json") is None
+
+
+def _home(**kw: object) -> dict:
+    return {
+        "id": "h",
+        "category": "shortlist",
+        "type": "flat",
+        "district": "Ippendorf",
+        "asking": 500000,
+        "size_m2": 120,
+        "rooms": 4,
+        "url": "https://immoscout/h",
+    } | kw
+
+
+def _feed_offer(**kw: object) -> dict:
+    price = kw.pop("price", 500000)
+    return {
+        "source": "immowelt",
+        "url": "https://immowelt/x",
+        "kind": "flat",
+        "district": "Ippendorf",
+        "zip": "53127",
+        "price": price,
+        "size_m2": 120.4,
+        "rooms": 4.0,
+        "last_seen": "2026-12-01",
+        "active": True,
+        "price_history": [["2026-11-15", price]],
+    } | kw
+
+
+def test_track_follows_price_drop_and_repost() -> None:
+    offers = {
+        "a": _feed_offer(price=470000, price_history=[["2026-11-15", 500000], ["2026-12-01", 470000]], active=False),
+        "b": _feed_offer(price=465000, url="https://immowelt/y", last_seen="2026-12-20"),  # re-post, near the new price
+    }
+    s = track.status(_home(), offers)
+    assert (s["status"], s["price"], s["keys"]) == ("listed", 465000, ["a", "b"])
+
+
+@pytest.mark.parametrize(
+    "other",
+    [
+        {"kind": "house"},
+        {"rooms": 6.0},
+        {"size_m2": 122.0},
+        {"price": 440000},
+        {"district": "Venusberg", "price": 505000},  # other district name: only an exact price counts
+        {"district": "Venusberg", "zip": "53115"},
+    ],
+)
+def test_track_rejects_other_homes(other: dict) -> None:
+    offers = {"x": _feed_offer(**other), "zip": _feed_offer(size_m2=80.0)}
+    assert track.status(_home(), offers) == {"status": "unknown"}
+
+
+def test_track_accepts_other_district_name_with_exact_price() -> None:
+    offers = {"x": _feed_offer(district="Venusberg"), "zip": _feed_offer(size_m2=80.0)}
+    assert track.status(_home(), offers)["keys"] == ["x"]
+
+
+def test_track_gone_survives_feed_cleanup() -> None:
+    gone = track.track([_home()], {"a": _feed_offer(active=False, gone="2026-12-03")}, {})
+    assert (gone["h"]["status"], gone["h"]["gone"]) == ("gone", "2026-12-03")
+    assert track.track([_home()], {}, gone) == gone

@@ -68,7 +68,7 @@ and commits whatever finished. Look for `::warning::` lines / annotations to see
 ## 4. Publish (local route only)
 
 ```bash
-git add data/feed.json data/amenities.json offers.html overview.html index.html data/listings.csv
+git add data/feed.json data/tracking.json data/amenities.json offers.html overview.html index.html data/listings.csv
 git -c user.name=thomascamminady -c user.email=24543638+thomascamminady@users.noreply.github.com \
   commit -m "Refresh data $(date +%F)"
 git push

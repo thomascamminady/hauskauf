@@ -1,0 +1,402 @@
+{
+ "ipp-eg-2010": {
+  "status": "unknown"
+ },
+ "kottenforst-maisonette": {
+  "status": "unknown"
+ },
+ "roettgen-two-family": {
+  "status": "listed",
+  "price": 620000,
+  "last_seen": "2026-12-21",
+  "source": "kleinanzeigen",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/freistehendes-ein-zweifamilienhaus-mit-schoenem-garten-in-ruhiglage-bonn-roettgen/3593650215-208-23726",
+  "keys": [
+   "immowelt:f8dbd91c-ad79-4f73-83dd-634a464ed4b7",
+   "kleinanzeigen:3593650215"
+  ]
+ },
+ "roettgener-maisonette": {
+  "status": "gone",
+  "price": 649000,
+  "last_seen": "2026-12-16",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/ippendorf-zum-sofortbezug-wohngefuehl-mit-weitblick-stilvolle-maisonette-2-balkone-carport/3539162519-196-23715",
+  "keys": [
+   "kleinanzeigen:3539162519"
+  ],
+  "gone": "2026-12-21"
+ },
+ "roettgen-1950-fixer": {
+  "status": "listed",
+  "price": 399000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/94c79fc0-70af-438e-83ac-7ded9bc8c903",
+  "keys": [
+   "immowelt:94c79fc0-70af-438e-83ac-7ded9bc8c903",
+   "kleinanzeigen:3341436789"
+  ]
+ },
+ "ippendorf-1900-fixer": {
+  "status": "unknown"
+ },
+ "schweinheim-garden-house": {
+  "status": "gone",
+  "price": 680000,
+  "last_seen": "2026-12-16",
+  "source": "kleinanzeigen",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/gemuetliches-familiendomizil-mit-top-energieeffizienz-/3383396471-208-23755",
+  "keys": [
+   "immowelt:076530a2-4c1b-43bc-a444-329bb3d4a04e",
+   "kleinanzeigen:3383396471"
+  ],
+  "gone": "2026-12-21"
+ },
+ "mehlem-terraced": {
+  "status": "listed",
+  "price": 489000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/b9f75599-98aa-455a-bcac-4f113f848744",
+  "keys": [
+   "immowelt:b9f75599-98aa-455a-bcac-4f113f848744"
+  ]
+ },
+ "heiderhof-terraced": {
+  "status": "gone",
+  "price": 670000,
+  "last_seen": "2026-12-01",
+  "source": "immowelt",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen"
+  ],
+  "url": "https://www.immowelt.de/expose/ecc82acc-23d3-49cf-9b16-024f27838c2a",
+  "keys": [
+   "immowelt:ecc82acc-23d3-49cf-9b16-024f27838c2a",
+   "kleinanzeigen:3460256683"
+  ],
+  "gone": "2026-12-04"
+ },
+ "niederbachem-detached": {
+  "status": "unknown"
+ },
+ "brueser-berg-detached": {
+  "status": "unknown"
+ },
+ "lengsdorf-house": {
+  "status": "listed",
+  "price": 478000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/e8f2220b-4565-4cd3-bd6b-a190258b08bf",
+  "keys": [
+   "immowelt:e8f2220b-4565-4cd3-bd6b-a190258b08bf",
+   "kleinanzeigen:3569266146"
+  ]
+ },
+ "heiderhof-whole-floor": {
+  "status": "gone",
+  "price": 399000,
+  "last_seen": "2026-11-25",
+  "source": "immowelt",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen",
+   "ohnemakler"
+  ],
+  "url": "https://www.immowelt.de/expose/aa55b7f1-201c-4ea0-9203-195259af8b0d",
+  "keys": [
+   "immowelt:aa55b7f1-201c-4ea0-9203-195259af8b0d",
+   "kleinanzeigen:3507901321",
+   "ohnemakler:493277"
+  ],
+  "gone": "2026-11-29"
+ },
+ "heiderhof-lake": {
+  "status": "unknown"
+ },
+ "friesdorf-kottenforst": {
+  "status": "unknown"
+ },
+ "alt-godesberg-5room": {
+  "status": "unknown"
+ },
+ "friesdorf-maisonette": {
+  "status": "unknown"
+ },
+ "schweinheim-studio": {
+  "status": "listed",
+  "price": 575000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/a8d2ac30-d398-4c0f-8dff-8fa15fab6320",
+  "keys": [
+   "immowelt:a8d2ac30-d398-4c0f-8dff-8fa15fab6320",
+   "kleinanzeigen:3522245212"
+  ]
+ },
+ "lengsdorf-flat": {
+  "status": "unknown"
+ },
+ "ippendorf-garden-flat": {
+  "status": "unknown"
+ },
+ "godesberg-villa-flat": {
+  "status": "unknown"
+ },
+ "poppelsdorf-maisonette": {
+  "status": "gone",
+  "price": 515000,
+  "last_seen": "2026-11-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen"
+  ],
+  "url": "https://www.immowelt.de/expose/52953c29-66e8-47f0-bfc2-9ff3404a6384",
+  "keys": [
+   "immowelt:52953c29-66e8-47f0-bfc2-9ff3404a6384",
+   "kleinanzeigen:3563928122"
+  ],
+  "gone": "2026-11-29"
+ },
+ "venusberg-penthouse": {
+  "status": "unknown"
+ },
+ "zentrum-maisonette": {
+  "status": "listed",
+  "price": 580000,
+  "last_seen": "2026-12-21",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/architektenwohnung-mit-sonnenterasse-ueber-den-daechern-bonns-inkl-pkw-stellplatz/3555631062-196-23683",
+  "keys": [
+   "immowelt:b365a9bf-f1e8-4123-acf4-f982ed659e69",
+   "kleinanzeigen:3555631062"
+  ]
+ },
+ "poppelsdorf-terrace": {
+  "status": "unknown"
+ },
+ "poppelsdorf-two-level": {
+  "status": "unknown"
+ },
+ "pennenfeld-sunbalcony": {
+  "status": "gone",
+  "price": 349000,
+  "last_seen": "2026-12-01",
+  "source": "immowelt",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen"
+  ],
+  "url": "https://www.immowelt.de/expose/c79fd9ef-19ba-4bd4-9460-5a33166e3dd9",
+  "keys": [
+   "immowelt:c79fd9ef-19ba-4bd4-9460-5a33166e3dd9",
+   "kleinanzeigen:3318193434"
+  ],
+  "gone": "2026-12-09"
+ },
+ "mehlem-200": {
+  "status": "listed",
+  "price": 475000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/08fba197-3666-460b-beff-00ce599407f7",
+  "keys": [
+   "immowelt:08fba197-3666-460b-beff-00ce599407f7",
+   "immowelt:15f762e6-f11d-4124-8d96-6a7e5da9baa1",
+   "kleinanzeigen:3568048601"
+  ]
+ },
+ "venusberg-house": {
+  "status": "unknown"
+ },
+ "ippendorf-fixer-598": {
+  "status": "listed",
+  "price": 598000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/3492a64a-7fef-4020-a5bb-e3ce8c85832d",
+  "keys": [
+   "immowelt:3492a64a-7fef-4020-a5bb-e3ce8c85832d"
+  ]
+ },
+ "ippendorf-midterrace": {
+  "status": "listed",
+  "price": 699000,
+  "last_seen": "2026-12-21",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/vielseitiges-reihenmittelhaus-in-ruhiger-und-begehrter-lage-von-ippendorf/3508733652-208-23715",
+  "keys": [
+   "kleinanzeigen:3508733652"
+  ]
+ },
+ "ueckesdorf-1995": {
+  "status": "listed",
+  "price": 655000,
+  "last_seen": "2026-12-21",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/exklusives-familienhaus-in-bonn-ueckesdorf/3550180374-208-23728",
+  "keys": [
+   "kleinanzeigen:3550180374"
+  ]
+ },
+ "ueckesdorf-1965": {
+  "status": "unknown"
+ },
+ "ueckesdorf-wintergarden": {
+  "status": "listed",
+  "price": 659000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/4c45510d-4cc3-40ad-8b24-f6c35cd37443",
+  "keys": [
+   "immowelt:4c45510d-4cc3-40ad-8b24-f6c35cd37443"
+  ]
+ },
+ "roettgen-leasehold": {
+  "status": "unknown"
+ },
+ "schweinheim-1959": {
+  "status": "gone",
+  "price": 465000,
+  "last_seen": "2026-11-25",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/2aefe52d-d322-4bb9-8623-2e2062120c1c",
+  "keys": [
+   "immowelt:2aefe52d-d322-4bb9-8623-2e2062120c1c"
+  ],
+  "gone": "2026-11-27"
+ },
+ "schweinheim-two-unit": {
+  "status": "gone",
+  "price": 699000,
+  "last_seen": "2026-12-13",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/39ed6e37-659c-4b9b-bf4d-0eb3179181fb",
+  "keys": [
+   "immowelt:39ed6e37-659c-4b9b-bf4d-0eb3179181fb"
+  ],
+  "gone": "2026-12-16"
+ },
+ "ueckesdorf-newbuild": {
+  "status": "unknown"
+ },
+ "ippendorf-186-house": {
+  "status": "listed",
+  "price": 679000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/7f78d136-b552-4fad-81a9-5619e36aa307",
+  "keys": [
+   "immowelt:7f78d136-b552-4fad-81a9-5619e36aa307"
+  ]
+ },
+ "roettgen-164-house": {
+  "status": "listed",
+  "price": 629000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen"
+  ],
+  "url": "https://www.immowelt.de/expose/52faa38e-4eef-445a-9b45-d7def11365da",
+  "keys": [
+   "immowelt:52faa38e-4eef-445a-9b45-d7def11365da",
+   "kleinanzeigen:3598957712"
+  ]
+ },
+ "ippendorf-dh-107": {
+  "status": "listed",
+  "price": 430000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/8a1a9051-d559-496f-a653-19ce0447fce6",
+  "keys": [
+   "immowelt:8a1a9051-d559-496f-a653-19ce0447fce6"
+  ]
+ },
+ "schweinheim-maisonette-121": {
+  "status": "listed",
+  "price": 349000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/e46dc131-ce2d-4def-8fba-ef368f487687",
+  "keys": [
+   "immowelt:e46dc131-ce2d-4def-8fba-ef368f487687",
+   "kleinanzeigen:3464431097"
+  ]
+ },
+ "friesdorf-200-house": {
+  "status": "listed",
+  "price": 648000,
+  "last_seen": "2026-12-21",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/837d1457-9f7a-4519-8f76-287b32c50229",
+  "keys": [
+   "immowelt:837d1457-9f7a-4519-8f76-287b32c50229"
+  ]
+ }
+}
