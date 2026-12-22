@@ -12,6 +12,7 @@ Usage:
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import sys
 from datetime import date
@@ -159,6 +160,17 @@ def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict
     }
 
 
+CHANGE_FIELDS = "key same_as price price_history listed_since area district size_m2 rooms plot_m2 kind title fit image"
+
+
+def change_payload(feed: dict[str, Any], listings: list[dict[str, Any]]) -> dict[str, Any]:
+    """What the shortlist page needs for "What changed": one compact row per live home and a data version."""
+    fields = CHANGE_FIELDS.split()
+    homes = [{k: o[k] for k in fields if o.get(k)} for o in feed["offers"] if o["active"]]
+    state = [[h["key"], h.get("price")] for h in homes] + [[row["id"], row.get("now")] for row in listings]
+    return {"version": hashlib.sha1(json.dumps(state).encode()).hexdigest()[:12], "homes": homes}
+
+
 def render(template_name: str, data: dict[str, Any]) -> str:
     template = (ROOT / "site" / template_name).read_text(encoding="utf-8")
     vendor = ROOT / "site" / "vendor"
@@ -221,6 +233,7 @@ def payload(private_model: Path | None, updated: str) -> dict[str, Any]:
         data["feed"] = {k: v for k, v in feed.items() if k not in ("offers", "runs")} | {
             "sources": [s["label"] for s in feed["sources"]]
         }
+        data["changes"] = change_payload(feed, listings)
     if private_model is not None:
         data["private"] = json.loads(private_model.read_text(encoding="utf-8"))
     return data

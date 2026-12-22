@@ -11,16 +11,16 @@
 <body>
 <header class="top"><div class="wrap">
   <h1>Hauskauf Bonn</h1>
-  <p class="sub">Listings, costs and rankings for a home near Ippendorf / Kottenforst · data as of <span id="updated"></span></p>
+  <p class="sub">Listings, costs and rankings for a home near Ippendorf / Kottenforst · <span id="updated"></span></p>
 </div></header>
 <nav class="sticky"><div class="wrap">
   <span class="navtabs"><a href="overview.html" class="tab on">Shortlist</a><a href="offers.html" class="tab">All offers<span class="count" id="offers-count"></span></a></span>
-  <a href="#ranking">Ranking</a><a href="#value">Cost vs quality</a><a href="#map-sec">Map</a><a href="#details">Homes</a><a href="#calc">Calculator</a><a href="#more">More</a>
+  <a href="#changes">What changed</a><a href="#ranking">Ranking</a><a href="#value">Cost vs quality</a><a href="#map-sec">Map</a><a href="#details">Homes</a><a href="#calc">Calculator</a><a href="#more">More</a>
 </div></nav>
 <main><div class="wrap">
 
-<div class="banner" id="feed-teaser" hidden></div>
-<div class="privacy" id="privacy-note">No personal data on this page. Model results are relative to a reference home. The calculators run in your browser; nothing is sent anywhere, and inputs are only remembered on this device if you tick the box.</div>
+<section class="card" id="changes" hidden></section>
+<div class="privacy" id="privacy-note">No personal data on this page. Model results are relative to a reference home. The calculators run in your browser; nothing is sent anywhere. Your weights, filters and last visit are remembered on this device, calculator inputs only if you tick the box.</div>
 
 <section id="ranking">
   <h2>Ranking</h2>
@@ -171,7 +171,7 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&
 const store = { get(k, d) { try { const v = localStorage.getItem("hk:" + k); return v ? JSON.parse(v) : d; } catch { return d; } },
                 set(k, v) { try { localStorage.setItem("hk:" + k, JSON.stringify(v)); } catch {} },
                 del(k) { try { localStorage.removeItem("hk:" + k); } catch {} } };
-$("#updated").textContent = DATA.updated;
+$("#updated").textContent = (DATA.feed ? `offers from ${new Date(DATA.feed.updated + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric"})} · ` : "") + `shortlist reviewed ${DATA.updated}`; $("#offers-count").textContent = DATA.feed?.active ?? "";
 const TYPE_LABEL = {flat: "Flat", house: "House", renovation: "Renovation", investment: "Investment", sold: "Sold"};
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const typeColor = t => css("--" + (t === "investment" || t === "sold" ? "muted" : t));
@@ -208,7 +208,7 @@ const PRESETS = [
   ["Money first", {money: 80}],
   ["Quality only", {money: 0}],
 ];
-function rerender() { store.set("weights2", W); renderRanking(); renderScatter(); renderCards(); colorMarkers(); }
+function rerender() { store.set("weights2", W); renderChanges(); renderRanking(); renderScatter(); renderCards(); colorMarkers(); }
 const IMPORTANCE = v => v === 0 ? "ignore" : v < 4 ? "low" : v < 9 ? "some" : v < 15 ? "medium" : v < 22 ? "high" : "very high";
 function share(k) { const tot = QC.CRITS.reduce((t, c) => t + W[c.id], 0) || 1; return Math.round(100 * W[k] / tot); }
 function updateShares() { document.querySelectorAll("#weights .wrow").forEach(r => { const k = r.dataset.k; r.querySelector(".val").innerHTML = `${IMPORTANCE(W[k])} <span class="note">${share(k)}%</span>`; }); }
@@ -762,15 +762,68 @@ function openTarget() {
 window.addEventListener("hashchange", openTarget);
 document.addEventListener("click", ev => { const a = ev.target.closest('a[href^="#"]'); if (a && a.getAttribute("href") === location.hash) openTarget(); });
 $("#market").addEventListener("toggle", () => { if ($("#market").open) renderMarket(); });
-function feedTeaser() {
-  const f = DATA.feed; if (!f) return;
-  $("#offers-count").textContent = f.active;
-  const t = $("#feed-teaser"); t.hidden = false;
-  t.innerHTML = `<div><b>${f.active}</b> offers tracked across ${f.sources.join(", ")}${f.new_today ? ` · <b>${f.new_today}</b> new on ${esc(f.updated)}` : ""}${f.fit ? ` · ${f.fit} in preferred areas with ≥105 m²` : ""}.</div><a class="btn primary" href="offers.html">Browse all offers →</a>`;
+// ---------- what changed: compared with the data you saw last time (kept on this device), or the last 7/30 days ----------
+const CH = DATA.changes, VISIT = (() => {
+  if (!CH) return {};
+  let v = store.get("visit", {});
+  if (v.cur?.version !== CH.version) {
+    const homes = {}, status = {};
+    for (const h of CH.homes) for (const k of [h.key, ...(h.same_as || [])]) homes[k] = h.price ?? 0;
+    for (const l of modelled) status[l.id] = [l.now?.status || "unknown", askNow(l)];
+    v = {prev: v.cur, cur: {version: CH.version, date: DATA.feed.updated, homes, status}};
+    store.set("visit", v);
+  }
+  return v;
+})();
+let changeWindow = VISIT.prev ? "visit" : "7", changeAll = false;
+function changes(win) {
+  const f = DATA.feed, snap = win === "visit" ? VISIT.prev : null;
+  const since = snap ? snap.date : new Date(Date.parse(f.updated) - win * 864e5).toISOString().slice(0, 10);
+  const priceAt = h => (h.price_history || []).filter(([d]) => d <= since).pop()?.[1] ?? null;
+  const fresh = [], prices = [], mine = [];
+  for (const h of CH.homes) {
+    const known = snap ? [h.key, ...(h.same_as || [])].some(k => k in snap.homes) : h.listed_since <= since || h.listed_since <= f.first_run;
+    // Not known but listed earlier: found late, not new.
+    if (!known) { if (h.listed_since >= since) fresh.push(h); continue; }
+    const before = (snap && snap.homes[h.key]) || priceAt(h) || h.price_history?.[0]?.[1];
+    if (before && h.price && before !== h.price) prices.push({...h, before});
+  }
+  for (const l of modelled) {
+    const n = l.now || {}, was = snap?.status[l.id];
+    if (n.status === "gone" && (snap ? was && was[0] !== "gone" : (n.checked || n.gone) > since)) mine.push([l, `<span class="badge off">Offline</span>`]);
+    else if (snap && was && was[0] === "gone" && n.status === "listed") mine.push([l, `<span class="badge new">Back online</span>`]);
+    else if (n.status === "listed" && (snap ? was && was[1] !== askNow(l) : newPrice(l) && n.price_since > since)) {
+      const old = snap ? was[1] : l.asking;
+      mine.push([l, `<span class="badge ${askNow(l) < old ? "down" : "up"}">${fmtK(old)} → ${fmtK(askNow(l))}</span>`]);
+    }
+  }
+  return {since, fresh, prices, mine};
+}
+function renderChanges() {
+  if (!CH) return;
+  const f = DATA.feed, S = Object.assign({}, QC.FILTER_DEFAULTS, store.get("offer-filters", {})), c = changes(changeWindow);
+  const ok = h => QC.passes(h, S), fit = h => Object.assign(h, QC.offerFit(h, W));
+  const fresh = c.fresh.filter(ok).map(fit).sort((a, b) => QC.byFit(a) - QC.byFit(b));
+  const prices = c.prices.filter(ok).map(fit).sort((a, b) => a.price / a.before - b.price / b.before);
+  const pic = h => { const d = DATA.districts[h.district]; return thumb({image: h.image, district: h.area, lat: d?.lat, lon: d?.lon}); };
+  const row = (h, extra) => `<li>${pic(h)}<div><a href="offers.html#o=${encodeURIComponent(h.key)}">${esc(h.area)} · ${h.kind === "house" ? "House" : "Flat"}${h.size_m2 ? ` · ${Math.round(h.size_m2)} m²` : ""}</a> ${extra}<br><span class="note">${h.price ? fmtE(h.price) : "Price on request"}${h.rooms ? ` · ${h.rooms} rooms` : ""} · fit ${h.you.toFixed(1)} / 5</span></div></li>`;
+  const N = changeAll ? Infinity : 4, more = Math.max(fresh.length, prices.length) > 4;
+  const col = (title, n, body, none) => `<div><h4>${title} <span class="note">${n}</span></h4>${n ? `<ul class="chlist">${body}</ul>` : `<p class="note">${none}</p>`}</div>`;
+  const move = h => `<span class="badge ${h.price < h.before ? "down" : "up"}">${h.price < h.before ? "↓" : "↑"} ${Math.abs(100 * (h.price / h.before - 1)).toFixed(0) || 0}%</span>`;
+  const limits = [S.kind && (S.kind === "house" ? "houses" : "flats"), S.size !== "" && `from ${S.size} m²`, S.price !== "" && `up to €${S.price}k`, S.rooms !== "" && `${S.rooms}+ rooms`, S.area && "your area choice"].filter(Boolean).join(", ");
+  $("#changes").hidden = false;
+  $("#changes").innerHTML = `<div class="chhead"><h2>What changed</h2><span class="seg">${[["visit", "Since last visit"], ["7", "7 days"], ["30", "30 days"]].map(([k, t]) => `<button type="button" data-w="${k}" class="${k === changeWindow ? "on" : ""}" aria-pressed="${k === changeWindow}"${k === "visit" && !VISIT.prev ? ' disabled title="Available once new data has arrived after this visit"' : ""}>${t}</button>`).join("")}</span></div>
+    <p class="note">Compared with ${day(c.since)}; data from ${day(f.updated)}. Homes ${esc(limits || "of any size and price")} (<a href="offers.html">change filters</a>), new ones by fit with your weights, prices by biggest drop.</p>
+    <div class="cols3">${col("Your shortlist", c.mine.length, c.mine.map(([l, b]) => `<li>${thumb(l)}<div><a href="#d-${l.id}">${esc(l.title)}</a> ${b}<br><span class="note">${esc(l.district)}</span></div></li>`).join(""), "No changes.")}
+      ${col("New homes", fresh.length, fresh.slice(0, N).map(h => row(h, "")).join(""), "Nothing new that fits your filters.")}
+      ${col("New prices", prices.length, prices.slice(0, N).map(h => row(h, move(h))).join(""), "No price changes.")}</div>
+    <div class="linkrow">${more ? `<button type="button" class="btn" id="ch-more">${changeAll ? "Show fewer" : "Show all"}</button>` : ""}<a class="btn primary" href="offers.html">Browse all ${f.active} offers →</a></div>`;
+  $("#changes").querySelectorAll("[data-w]").forEach(b => b.onclick = () => { changeWindow = b.dataset.w; changeAll = false; renderChanges(); });
+  if (more) $("#ch-more").onclick = () => { changeAll = !changeAll; renderChanges(); };
 }
 
 if (DATA.private) { $("#privacy-note").textContent = "PRIVATE VERSION – contains personal figures. Do not publish."; }
-buildWeights(); renderCriteria(); renderHoods(); renderRanking(); renderScatter(); renderMarket(); renderOther(); renderCards(); buildForms(); renderMap(); setupNav(); feedTeaser(); applyCalcPreset(); openTarget();
+buildWeights(); renderCriteria(); renderHoods(); renderRanking(); renderScatter(); renderMarket(); renderOther(); renderCards(); buildForms(); renderMap(); setupNav(); renderChanges(); applyCalcPreset(); openTarget();
 let rz; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { renderScatter(); renderMarket(); calcBuy(); }, 150); });
 </script>
 </body>

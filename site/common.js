@@ -127,5 +127,40 @@ const QC = (() => {
     return `<div class="dmap" title="Approximate area: ${e(label || "")}"><div class="dmap-in" style="transform:translate(${-offX}px,${-offY}px)">${tiles}</div>
       <span class="dmap-ring" style="width:${2 * rPx}px;height:${2 * rPx}px"></span>${label ? `<span class="dmap-label">${e(label)}</span>` : ""}<span class="dmap-attr">© OpenStreetMap</span></div>`;
   }
-  return {districtMap, rule, CRITS, BY, GROUPS, AM, districtOf, area, space, forListing, weighted, breakdownTable, label, bar, explain, m, setExamples: f => { examplesFn = f; }};
+  // ---------- offers: indicative scores, order and basic filters (used by the offers page and "What changed") ----------
+  const AREA_IDS = ["nature", "shopping", "schools", "transport", "city"];
+  // Indicative home criteria from the few facts a search result gives.
+  function homeRows(o) {
+    const r = o.rooms, office = r == null ? null
+      : r >= 5 ? {s: 5, why: `${r} rooms: bedroom, guest room, office and a spare room`}
+      : r >= 4 ? {s: 4, why: `${r} rooms: bedroom, guest room and office`}
+      : r >= 3 ? {s: 3, why: `${r} rooms: the office has to double as guest room`}
+      : {s: 1, why: `${r} rooms: no room for an office`};
+    let garden = null;
+    if (o.kind === "house" && o.plot_m2) garden = {s: o.plot_m2 >= 500 ? 5 : o.plot_m2 >= 250 ? 4 : 3, why: `House on a ${o.plot_m2.toLocaleString("en-US")} m² plot`};
+    else if (/garten/i.test(o.title)) garden = {s: 4, why: "Title mentions a garden"};
+    else if (/terrasse|dachterrasse/i.test(o.title)) garden = {s: 3, why: "Title mentions a terrace"};
+    else if (/balkon|loggia/i.test(o.title)) garden = {s: 2, why: "Title mentions a balcony"};
+    const stepfree = /erdgeschoss|\beg\b|barrierefrei|aufzug|lift|bungalow/i.test(o.title) ? {s: 5, why: "Title mentions ground floor / lift / barrier-free / bungalow"} : null;
+    return [["office", office], ["garden", garden], ["space", space(o.size_m2)], ["stepfree", stepfree]];
+  }
+  function offerScores(o) {
+    const sc = Object.fromEntries(homeRows(o)), d = o.district && AM[o.district] ? o.district : null;
+    for (const id of AREA_IDS) sc[id] = d ? area(id, d) : null;
+    sc.location = o.fit != null ? {s: o.fit, why: "district preference"} : null;
+    return sc;
+  }
+  // Fit with your weights, and over how many criteria: a search result doesn't reveal all 14.
+  function offerFit(o, W) { const sc = offerScores(o); return {you: weighted(sc, W), you_n: Object.values(sc).filter(x => x && x.s != null).length}; }
+  const byFit = o => -(o.you || 0) + (o.you_n < 5 ? 5 : 0) + (o.price ? 0 : 2);
+  const FILTER_DEFAULTS = {q: "", kind: "", size: 100, price: 900, rooms: "", area: "", src: "", new: "", sort: "you", private: false, gone: false};
+  function passes(o, S) {
+    if (S.kind && o.kind !== S.kind) return false;
+    if (S.size !== "" && o.size_m2 != null && o.size_m2 < S.size) return false;
+    if (S.price !== "" && o.price != null && o.price > S.price * 1000) return false;
+    if (S.rooms !== "" && o.rooms != null && o.rooms < S.rooms) return false;
+    if (S.area === "nohh" && o.district === "Heiderhof") return false;
+    return !(S.area && S.area !== "nohh" && (o.fit ?? 0) < +S.area);
+  }
+  return {AREA_IDS, homeRows, offerFit, byFit, FILTER_DEFAULTS, passes, districtMap, rule, CRITS, BY, GROUPS, AM, districtOf, area, space, forListing, weighted, breakdownTable, label, bar, explain, m, setExamples: f => { examplesFn = f; }};
 })();

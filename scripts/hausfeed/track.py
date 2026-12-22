@@ -79,6 +79,7 @@ def status(home: Record, offers: dict[str, Record], previous: Record | None = No
     out: Record = {
         "status": "listed" if active else "gone",
         "price": best.get("price"),
+        "price_since": best["price_history"][-1][0] if best.get("price_history") else None,
         "last_seen": max(o["last_seen"] for o in pool),
         "source": best["source"],
         "sources": sorted({o["source"] for o in pool}),

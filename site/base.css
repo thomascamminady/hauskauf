@@ -316,3 +316,12 @@ dialog.pv { width: min(860px, 94vw); }
   nav.sticky, .wpanel, #calc, .totop, .presets { display: none; }
   .card, .tablewrap { box-shadow: none; }
 }
+
+/* ---------- what changed ---------- */
+#changes { margin: 12px 0; }
+.chhead { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.chhead h2 { margin: 0; }
+#changes h4 { margin: 12px 0 6px; }
+.cols3 .chlist { margin: 0; padding: 0; list-style: none; }
+.chlist li { display: flex; gap: 10px; padding: 7px 0; border-top: 1px solid var(--border); font-size: 14px; }
+.seg button:disabled { opacity: .5; cursor: default; }

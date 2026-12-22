@@ -8,6 +8,7 @@
  "roettgen-two-family": {
   "status": "listed",
   "price": 620000,
+  "price_since": "2026-12-09",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -23,6 +24,7 @@
  "roettgener-maisonette": {
   "status": "listed",
   "price": 649000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -36,6 +38,7 @@
  "roettgen-1950-fixer": {
   "status": "listed",
   "price": 399000,
+  "price_since": "2026-11-29",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -54,6 +57,7 @@
  "schweinheim-garden-house": {
   "status": "gone",
   "price": 680000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-16",
   "source": "kleinanzeigen",
   "sources": [
@@ -70,6 +74,7 @@
  "mehlem-terraced": {
   "status": "listed",
   "price": 489000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-22",
   "source": "immowelt",
   "sources": [
@@ -83,6 +88,7 @@
  "heiderhof-terraced": {
   "status": "gone",
   "price": 670000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-01",
   "source": "immowelt",
   "sources": [
@@ -107,6 +113,7 @@
  "lengsdorf-house": {
   "status": "listed",
   "price": 478000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-22",
   "source": "immowelt",
   "sources": [
@@ -122,6 +129,7 @@
  "heiderhof-whole-floor": {
   "status": "gone",
   "price": 399000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-11-25",
   "source": "immowelt",
   "sources": [
@@ -143,6 +151,7 @@
  "friesdorf-kottenforst": {
   "status": "listed",
   "price": 495000,
+  "price_since": "2026-12-22",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -162,6 +171,7 @@
  "schweinheim-studio": {
   "status": "listed",
   "price": 575000,
+  "price_since": "2026-11-29",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -177,6 +187,7 @@
  "lengsdorf-flat": {
   "status": "listed",
   "price": 495000,
+  "price_since": "2026-12-22",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -190,6 +201,7 @@
  "ippendorf-garden-flat": {
   "status": "listed",
   "price": 549000,
+  "price_since": "2026-12-22",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -203,6 +215,7 @@
  "godesberg-villa-flat": {
   "status": "listed",
   "price": 625000,
+  "price_since": "2026-12-22",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -216,6 +229,7 @@
  "poppelsdorf-maisonette": {
   "status": "gone",
   "price": 515000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-11-21",
   "source": "immowelt",
   "sources": [
@@ -235,6 +249,7 @@
  "zentrum-maisonette": {
   "status": "listed",
   "price": 580000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -249,6 +264,7 @@
  "poppelsdorf-terrace": {
   "status": "listed",
   "price": 435000,
+  "price_since": "2026-12-22",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -265,6 +281,7 @@
  "pennenfeld-sunbalcony": {
   "status": "gone",
   "price": 349000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-01",
   "source": "immowelt",
   "sources": [
@@ -281,6 +298,7 @@
  "mehlem-200": {
   "status": "listed",
   "price": 475000,
+  "price_since": "2026-12-07",
   "last_seen": "2026-12-22",
   "source": "immowelt",
   "sources": [
@@ -300,6 +318,7 @@
  "ippendorf-fixer-598": {
   "status": "listed",
   "price": 598000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-22",
   "source": "immowelt",
   "sources": [
@@ -313,6 +332,7 @@
  "ippendorf-midterrace": {
   "status": "listed",
   "price": 699000,
+  "price_since": "2026-12-21",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -326,6 +346,7 @@
  "ueckesdorf-1995": {
   "status": "listed",
   "price": 655000,
+  "price_since": "2026-12-09",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -342,6 +363,7 @@
  "ueckesdorf-wintergarden": {
   "status": "listed",
   "price": 659000,
+  "price_since": "2026-12-22",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -360,6 +382,7 @@
  "schweinheim-1959": {
   "status": "gone",
   "price": 465000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-11-25",
   "source": "immowelt",
   "sources": [
@@ -374,6 +397,7 @@
  "schweinheim-two-unit": {
   "status": "gone",
   "price": 699000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-13",
   "source": "immowelt",
   "sources": [
@@ -391,6 +415,7 @@
  "ippendorf-186-house": {
   "status": "listed",
   "price": 679000,
+  "price_since": "2026-12-01",
   "last_seen": "2026-12-22",
   "source": "immowelt",
   "sources": [
@@ -404,6 +429,7 @@
  "roettgen-164-house": {
   "status": "listed",
   "price": 629000,
+  "price_since": "2026-12-16",
   "last_seen": "2026-12-22",
   "source": "immowelt",
   "sources": [
@@ -419,6 +445,7 @@
  "ippendorf-dh-107": {
   "status": "listed",
   "price": 430000,
+  "price_since": "2026-12-07",
   "last_seen": "2026-12-22",
   "source": "immowelt",
   "sources": [
@@ -432,6 +459,7 @@
  "schweinheim-maisonette-121": {
   "status": "listed",
   "price": 349000,
+  "price_since": "2026-12-22",
   "last_seen": "2026-12-22",
   "source": "kleinanzeigen",
   "sources": [
@@ -447,6 +475,7 @@
  "friesdorf-200-house": {
   "status": "listed",
   "price": 648000,
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-22",
   "source": "immowelt",
   "sources": [

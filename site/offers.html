@@ -70,27 +70,21 @@ const store = { get(k, d) { try { const v = localStorage.getItem("hk:" + k); ret
                 set(k, v) { try { localStorage.setItem("hk:" + k, JSON.stringify(v)); } catch {} } };
 const F = DATA.feed, OFFERS = F.offers, BYKEY = Object.fromEntries(OFFERS.map(o => [o.key, o]));
 // Neighbourhood scores per offer (district level, OpenStreetMap)
-const AREA_IDS = ["nature", "shopping", "schools", "transport", "city"];
+const AREA_IDS = QC.AREA_IDS;
 for (const o of OFFERS) {
   const d = o.district && QC.AM[o.district] ? o.district : null;
   o.hood = d ? Object.fromEntries(AREA_IDS.map(id => [id, QC.area(id, d)])) : null;
   o.hood_avg = d ? AREA_IDS.reduce((t, id) => t + (o.hood[id]?.s ?? 0), 0) / AREA_IDS.length : null;
 }
 // "Your weights": the criterion weights set on the Shortlist page (same browser), applied to what an offer reveals.
-const UW = Object.assign(Object.fromEntries(QC.CRITS.map(c => [c.id, c.weight])), (() => { try { return JSON.parse(localStorage.getItem("hk:weights2") || "{}"); } catch { return {}; } })());
-function offerScores(o) {
-  const sc = Object.fromEntries(homeRows(o)), hood = o.hood || {};
-  for (const id of AREA_IDS) sc[id] = hood[id] ?? null;
-  sc.location = o.fit != null ? {s: o.fit, why: "district preference"} : null;
-  return sc;
-}
-for (const o of OFFERS) { o.you = QC.weighted(offerScores(o), UW); o.you_n = Object.values(offerScores(o)).filter(x => x && x.s != null).length; }
+const UW = Object.assign(Object.fromEntries(QC.CRITS.map(c => [c.id, c.weight])), store.get("weights2", {}));
+for (const o of OFFERS) Object.assign(o, QC.offerFit(o, UW));
 const LABEL = Object.fromEntries(F.sources.map(s => [s.name, s.label]));
 const today = F.updated, dayDiff = d => Math.round((Date.parse(today) - Date.parse(d)) / 864e5);
 $("#updated").textContent = F.updated; $("#offers-count").textContent = F.active;
 
 // ---------- filters (kept on this device) ----------
-const DEF = {q: "", kind: "", size: 100, price: 900, rooms: "", area: "", src: "", new: "", sort: "you", private: false, gone: false};
+const DEF = QC.FILTER_DEFAULTS;
 let S = Object.assign({}, DEF, store.get("offer-filters", {}));
 const FIELDS = {q: "f-q", kind: "f-kind", size: "f-size", price: "f-price", rooms: "f-rooms", area: "f-area", src: "f-src", new: "f-new", sort: "f-sort", private: "f-private", gone: "f-gone"};
 F.sources.forEach(s => $("#f-src").add(new Option(s.label, s.name)));
@@ -109,12 +103,7 @@ function visible() {
   const q = S.q.trim().toLowerCase();
   const list = OFFERS.filter(o => {
     if (!S.gone && !o.active) return false;
-    if (S.kind && o.kind !== S.kind) return false;
-    if (S.size !== "" && o.size_m2 != null && o.size_m2 < S.size) return false;
-    if (S.price !== "" && o.price != null && o.price > S.price * 1000) return false;
-    if (S.rooms !== "" && o.rooms != null && o.rooms < S.rooms) return false;
-    if (S.area === "nohh" && o.district === "Heiderhof") return false;
-    if (S.area && S.area !== "nohh" && (o.fit ?? 0) < +S.area) return false;
+    if (!QC.passes(o, S)) return false;
     if (S.src && !o.sources.includes(S.src)) return false;
     if (S.new && (o.listed_since <= F.first_run || dayDiff(o.listed_since) >= +S.new)) return false;
     if (S.private && o.seller !== "private") return false;
@@ -123,7 +112,7 @@ function visible() {
   });
   const by = {old: o => Date.parse(o.listed_since) - (o.reposts || 0), new: o => -Date.parse(o.listed_since) - (o.price ?? 0) / 1e12, price: o => o.price ?? 1e12, m2: o => o.eur_m2 ?? 1e12,
               vs: o => o.vs_district ?? 1e3, size: o => -(o.size_m2 ?? 0), fit: o => -(o.fit ?? 0) * 1e7 + (o.eur_m2 ?? 0),
-              hood: o => -(o.hood_avg ?? -1), you: o => -(o.you || 0) + (o.you_n < 5 ? 5 : 0) + (o.price ? 0 : 2), forest: o => o.district && QC.AM[o.district]?.forest ? QC.AM[o.district].forest.m : 1e9}[S.sort] || (o => 0);
+              hood: o => -(o.hood_avg ?? -1), you: QC.byFit, forest: o => o.district && QC.AM[o.district]?.forest ? QC.AM[o.district].forest.m : 1e9}[S.sort] || (o => 0);
   return list.sort((a, b) => by(a) - by(b));
 }
 
@@ -193,7 +182,7 @@ function showPreview() {
     <div class="facts">${rows.map(([a, b]) => `<div><span>${a}</span>${b}</div>`).join("")}</div>
     ${hist && o.price_history.length > 1 ? `<p class="note">Price history: ${hist}</p>` : ""}
     <h4 style="margin:14px 0 4px">The home <span class="note">(indicative, from the listing facts – check the exposé)</span></h4>
-    <table class="qtable"><tbody>${homeRows(o).map(([id, x]) => `<tr><td>${QC.label(id)}</td><td class="num">${x ? x.s : "–"}</td><td>${QC.bar(x?.s)}</td><td class="why">${x ? x.why + QC.rule(id, x.s) : "not in the listing summary"}</td></tr>`).join("")}</tbody></table>
+    <table class="qtable"><tbody>${QC.homeRows(o).map(([id, x]) => `<tr><td>${QC.label(id)}</td><td class="num">${x ? x.s : "–"}</td><td>${QC.bar(x?.s)}</td><td class="why">${x ? x.why + QC.rule(id, x.s) : "not in the listing summary"}</td></tr>`).join("")}</tbody></table>
     ${o.hood ? `<h4 style="margin:14px 0 4px">Neighbourhood · ${esc(o.district)} <span class="note">(district centre, OpenStreetMap – click a criterion for its scale)</span></h4>
       <table class="qtable"><tbody>${AREA_IDS.map(id => { const x = o.hood[id]; return `<tr><td>${QC.label(id)}</td><td class="num">${x ? x.s : "–"}</td><td>${QC.bar(x?.s)}</td><td class="why">${x ? x.why + QC.rule(id, x.s) : ""}</td></tr>`; }).join("")}
       <tr><td>${QC.label("location")}</td><td class="num">${o.fit ?? "–"}</td><td>${QC.bar(o.fit)}</td><td class="why">Our district preference${QC.rule("location", o.fit)}</td></tr></tbody></table>`
@@ -202,21 +191,6 @@ function showPreview() {
       ${o.also_on.map(x => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">Also on ${esc(LABEL[x.source])} ↗</a>`).join("")}
       ${o.price ? `<a class="btn" href="${calcLink(o)}">Calculate costs</a>` : ""}</div>`;
   if (!pv.open) pv.showModal();
-}
-// Indicative home criteria from the few facts a search result gives.
-function homeRows(o) {
-  const r = o.rooms, office = r == null ? null
-    : r >= 5 ? {s: 5, why: `${r} rooms: bedroom, guest room, office and a spare room`}
-    : r >= 4 ? {s: 4, why: `${r} rooms: bedroom, guest room and office`}
-    : r >= 3 ? {s: 3, why: `${r} rooms: the office has to double as guest room`}
-    : {s: 1, why: `${r} rooms: no room for an office`};
-  let garden = null;
-  if (o.kind === "house" && o.plot_m2) garden = {s: o.plot_m2 >= 500 ? 5 : o.plot_m2 >= 250 ? 4 : 3, why: `House on a ${o.plot_m2.toLocaleString("en-US")} m² plot`};
-  else if (/garten/i.test(o.title)) garden = {s: 4, why: "Title mentions a garden"};
-  else if (/terrasse|dachterrasse/i.test(o.title)) garden = {s: 3, why: "Title mentions a terrace"};
-  else if (/balkon|loggia/i.test(o.title)) garden = {s: 2, why: "Title mentions a balcony"};
-  const stepfree = /erdgeschoss|\beg\b|barrierefrei|aufzug|lift|bungalow/i.test(o.title) ? {s: 5, why: "Title mentions ground floor / lift / barrier-free / bungalow"} : null;
-  return [["office", office], ["garden", garden], ["space", QC.space(o.size_m2)], ["stepfree", stepfree]];
 }
 function step(d) { const i = CUR.findIndex(x => "#o=" + x.key === decodeURIComponent(location.hash)); const n = CUR[i + d]; if (n) location.replace("#o=" + n.key); }
 $("#pv-prev").onclick = () => step(-1); $("#pv-next").onclick = () => step(1); $("#pv-close").onclick = () => pv.close();
