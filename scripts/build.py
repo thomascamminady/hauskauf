@@ -15,7 +15,6 @@ import csv
 import hashlib
 import json
 import sys
-from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -95,7 +94,6 @@ FEED_FIELDS = [
     "gone",
     "price_history",
 ]
-SHOW_GONE_DAYS = 14
 
 
 def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict[str, Any] | None:
@@ -108,15 +106,9 @@ def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict
     updated = feed["updated"]
     tracked = {row["url"]: row["id"] for row in listings if row.get("url")}
 
-    def recent(rec: dict[str, Any]) -> bool:
-        return (
-            rec.get("active")
-            or (date.fromisoformat(updated) - date.fromisoformat(rec.get("gone", updated))).days <= SHOW_GONE_DAYS
-        )
-
     offers: list[dict[str, Any]] = []
     for key, rec in feed["offers"].items():
-        if not recent(rec) or rec.get("replaced_by"):  # re-posted: the newer ad carries its history
+        if not rec.get("active"):  # only what is available now
             continue
         group = [key, *rec.get("same_as", [])]
         if min(group) != key:  # show each home once, under the smallest key
@@ -202,7 +194,7 @@ def attach_tracking(listings: list[dict[str, Any]], path: Path) -> None:
     """
     feed = optional_json(ROOT / "data" / "feed.json")
     previous: dict[str, dict[str, Any]] = optional_json(path) or {}
-    tracking = track.track(listings, feed["offers"], previous) if feed is not None else previous
+    tracking = track.track(listings, feed["offers"], previous, feed["updated"]) if feed is not None else previous
     if feed is not None:
         store.write_atomic(path, json.dumps(tracking, ensure_ascii=False, indent=1) + "\n")
     offers = feed["offers"] if feed is not None else {}
@@ -253,7 +245,9 @@ def main(out: str = "overview.html", private_model: str | None = None, updated: 
     data = payload(pm, updated)
     target = ROOT / out
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(render("template.html", data), encoding="utf-8")
+    # Homes that are offline or sold aren't sent to the page at all; the CSV export keeps every row.
+    shown = [r for r in data["listings"] if r["category"] != "sold" and r.get("now", {}).get("status") != "gone"]
+    target.write_text(render("template.html", {**data, "listings": shown}), encoding="utf-8")
     feed = feed_payload(data["listings"], data["market"])
     if feed is not None:
         offers_page = target.parent / "offers.html"

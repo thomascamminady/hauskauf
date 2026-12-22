@@ -34,7 +34,6 @@
         <option value="you">Your weights</option><option value="new">Newest first</option><option value="old">Longest on the market</option><option value="price">Price ↑</option><option value="m2">€/m² ↑</option>
         <option value="vs">Cheapest vs district</option><option value="size">Largest first</option><option value="fit">Preferred area first</option><option value="hood">Best neighbourhood</option><option value="forest">Closest to forest</option></select></label>
       <label class="check adv"><input type="checkbox" id="f-private"> Private sellers only</label>
-      <label class="check adv"><input type="checkbox" id="f-gone"> Show gone</label>
       <label class="fbtns"><span><button class="btn" id="f-more" type="button">More filters</button> <button class="btn" id="f-reset" type="button">Reset</button></span></label>
     </div>
   </div>
@@ -86,7 +85,7 @@ $("#updated").textContent = F.updated; $("#offers-count").textContent = F.active
 // ---------- filters (kept on this device) ----------
 const DEF = QC.FILTER_DEFAULTS;
 let S = Object.assign({}, DEF, store.get("offer-filters", {}));
-const FIELDS = {q: "f-q", kind: "f-kind", size: "f-size", price: "f-price", rooms: "f-rooms", area: "f-area", src: "f-src", new: "f-new", sort: "f-sort", private: "f-private", gone: "f-gone"};
+const FIELDS = {q: "f-q", kind: "f-kind", size: "f-size", price: "f-price", rooms: "f-rooms", area: "f-area", src: "f-src", new: "f-new", sort: "f-sort", private: "f-private"};
 F.sources.forEach(s => $("#f-src").add(new Option(s.label, s.name)));
 function syncInputs() { for (const [k, id] of Object.entries(FIELDS)) { const el = $("#" + id); if (el.type === "checkbox") el.checked = S[k]; else el.value = S[k]; } }
 for (const [k, id] of Object.entries(FIELDS)) {
@@ -102,7 +101,6 @@ $("#f-reset").onclick = () => { S = Object.assign({}, DEF); store.set("offer-fil
 function visible() {
   const q = S.q.trim().toLowerCase();
   const list = OFFERS.filter(o => {
-    if (!S.gone && !o.active) return false;
     if (!QC.passes(o, S)) return false;
     if (S.src && !o.sources.includes(S.src)) return false;
     if (S.new && (o.listed_since <= F.first_run || dayDiff(o.listed_since) >= +S.new)) return false;
@@ -121,10 +119,9 @@ function visible() {
 const marketTxt = o => { const d = dayDiff(o.listed_since); return `On the market ${o.listed_since <= F.first_run ? "at least " : ""}${d} day${d === 1 ? "" : "s"}, since ${o.listed_since}${o.listed_since <= F.first_run ? " or earlier" : ""}`; };
 function badges(o) {
   const b = [];
-  if (!o.active) b.push(`<span class="badge gone">gone ${esc(o.gone)}</span>`);
-  else if (o.listed_since > F.first_run && o.listed_since === today) b.push(`<span class="badge new">New</span>`);
+  if (o.listed_since > F.first_run && o.listed_since === today) b.push(`<span class="badge new">New</span>`);
   else if (o.listed_since > F.first_run && dayDiff(o.listed_since) < 7) b.push(`<span class="badge new">${dayDiff(o.listed_since)}d</span>`);
-  if (o.active && o.reposts) b.push(`<span class="badge" title="Put online again under a new ad number ${o.reposts}×. ${esc(marketTxt(o))}.">Re-posted ${o.reposts}×</span>`);
+  if (o.reposts) b.push(`<span class="badge" title="Put online again under a new ad number ${o.reposts}×. ${esc(marketTxt(o))}.">Re-posted ${o.reposts}×</span>`);
   if (o.price_change) b.push(`<span class="badge ${o.price_change < 0 ? "down" : "up"}">${o.price_change < 0 ? "↓" : "↑"} ${fmtK(Math.abs(o.price_change))}</span>`);
   if ((o.fit ?? 0) >= 4) b.push(`<span class="badge fit">Preferred area</span>`);
   if (o.seller === "private") b.push(`<span class="badge">Private</span>`);
@@ -138,9 +135,9 @@ const img = o => o.image ? `background-image:url('${esc(o.image)}')` : "";
 let CUR = [];
 function render() {
   CUR = visible();
-  $("#count").textContent = `${CUR.length} of ${OFFERS.filter(o => o.active).length} offers`;
+  $("#count").textContent = `${CUR.length} of ${OFFERS.length} offers`;
   $("#navinfo").textContent = `${CUR.length} shown`;
-  $("#offers").innerHTML = CUR.length ? CUR.map(o => `<article class="offer${o.active ? "" : " gone"}" data-k="${esc(o.key)}">
+  $("#offers").innerHTML = CUR.length ? CUR.map(o => `<article class="offer" data-k="${esc(o.key)}">
       <div class="thumb" style="${img(o)}">${o.image ? "" : areaMap(o)}<div class="badges">${badges(o)}</div></div>
       <div class="body"><div class="price">${o.price ? fmtE(o.price) : "Price on request"}</div>
         <div class="facts1">${facts(o)}</div>
@@ -174,7 +171,7 @@ function showPreview() {
   const rows = [["Price", o.price ? fmtE(o.price) : "on request"], ["Living area", o.size_m2 ? o.size_m2 + " m²" : "–"], ["Rooms", o.rooms ?? "–"],
     ["€/m²", o.eur_m2 ? fmtE(o.eur_m2) : "–"], ["District average", o.district_eur ? `${fmtE(o.district_eur)}/m²` : "–"], ["vs district", vsTxt(o).replace(" vs district", "") || "–"],
     ["Plot", o.plot_m2 ? o.plot_m2.toLocaleString("en-US") + " m²" : "–"], ["Energy class", o.energy_class ?? "–"], ["Seller", o.seller ?? "–"],
-    ["Area fit", o.fit != null ? o.fit + " / 5" : "–"], ["First seen", o.listed_since + (o.reposts ? ` <span class="note">re-posted ${o.reposts}×, this ad ${o.first_seen}</span>` : "")], ["On the market", `${o.listed_since <= F.first_run ? "≥ " : ""}${dayDiff(o.listed_since)} days`], ["Last seen", o.last_seen + (o.active ? "" : " (gone)")]];
+    ["Area fit", o.fit != null ? o.fit + " / 5" : "–"], ["First seen", o.listed_since + (o.reposts ? ` <span class="note">re-posted ${o.reposts}×, this ad ${o.first_seen}</span>` : "")], ["On the market", `${o.listed_since <= F.first_run ? "≥ " : ""}${dayDiff(o.listed_since)} days`], ["Last seen", o.last_seen]];
   $("#pv-body").innerHTML = `<div class="pv-pos">${i >= 0 ? `${i + 1} of ${CUR.length}` : ""}</div>
     <h3>${o.price ? fmtE(o.price) : ""} · ${esc(facts(o))}</h3>
     <div class="note" style="margin-bottom:8px">${esc(o.area)} ${o.zip ? "· " + esc(o.zip) : ""} · ${o.kind === "house" ? "House" : "Flat"} ${badges(o)}</div>
@@ -205,7 +202,7 @@ $("#runs").innerHTML = `<thead><tr><th>Date</th><th>Portal</th><th>Status</th><t
 
 window.addEventListener("scroll", () => $("#totop").classList.toggle("show", window.scrollY > 600), {passive: true});
 $("#totop").onclick = () => window.scrollTo({top: 0, behavior: "smooth"});
-if (["rooms", "src", "new", "private", "gone"].some(k => S[k] !== DEF[k])) { $("#filters").classList.add("showadv"); $("#f-more").textContent = "Fewer filters"; }
+if (["rooms", "src", "new", "private"].some(k => S[k] !== DEF[k])) { $("#filters").classList.add("showadv"); $("#f-more").textContent = "Fewer filters"; }
 syncInputs(); render(); showPreview();
 </script>
 </body>

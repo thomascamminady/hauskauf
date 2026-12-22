@@ -130,8 +130,6 @@ tr.hl td:first-child { font-weight: 600; }
 .badge.new { background: var(--accent); color: #fff; }
 .badge.down { background: color-mix(in srgb, var(--good) 18%, transparent); color: var(--good); }
 .badge.up { background: color-mix(in srgb, var(--bad) 15%, transparent); color: var(--bad); }
-.badge.gone { color: var(--text-3); }
-.badge.off { background: color-mix(in srgb, var(--warn) 18%, transparent); color: var(--warn); }
 .badge.on { background: none; color: var(--good); padding-inline: 0; }
 a.badge { text-decoration: none; }
 .badge.fit { background: color-mix(in srgb, var(--renovation) 16%, transparent); color: var(--renovation); }
@@ -264,7 +262,6 @@ details.more[open] > summary { margin-bottom: 8px; }
 .offers { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
 .offer { display: flex; flex-direction: column; overflow: hidden; cursor: pointer; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: border-color .15s, transform .15s; }
 .offer:hover { border-color: var(--text-3); transform: translateY(-1px); }
-.offer.gone { opacity: .55; }
 .thumb { position: relative; aspect-ratio: 4 / 3; background: var(--surface-2) center / cover no-repeat; }
 .thumb .badges { position: absolute; left: 8px; top: 8px; display: flex; gap: 4px; flex-wrap: wrap; }
 .thumb .badges .badge { box-shadow: 0 1px 3px rgb(0 0 0 / .2); }

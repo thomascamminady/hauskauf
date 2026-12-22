@@ -153,7 +153,7 @@ const QC = (() => {
   // Fit with your weights, and over how many criteria: a search result doesn't reveal all 14.
   function offerFit(o, W) { const sc = offerScores(o); return {you: weighted(sc, W), you_n: Object.values(sc).filter(x => x && x.s != null).length}; }
   const byFit = o => -(o.you || 0) + (o.you_n < 5 ? 5 : 0) + (o.price ? 0 : 2);
-  const FILTER_DEFAULTS = {q: "", kind: "", size: 100, price: 900, rooms: "", area: "", src: "", new: "", sort: "you", private: false, gone: false};
+  const FILTER_DEFAULTS = {q: "", kind: "", size: 100, price: 900, rooms: "", area: "", src: "", new: "", sort: "you", private: false};
   function passes(o, S) {
     if (S.kind && o.kind !== S.kind) return false;
     if (S.size !== "" && o.size_m2 != null && o.size_m2 < S.size) return false;

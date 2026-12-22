@@ -512,3 +512,9 @@ def test_track_offline_flag_for_portals_outside_the_feed() -> None:
     home = _home(offline="2026-12-22")
     assert track.status(home, {}) == {"status": "gone", "checked": "2026-12-22", "keys": []}
     assert track.status(home, {"a": _feed_offer()})["status"] == "listed"
+
+
+def test_track_online_flag_expires() -> None:
+    home = _home(online="2026-12-01")
+    assert track.status(home, {}, None, "2026-12-15")["status"] == "listed"
+    assert track.status(home, {}, None, "2026-12-16")["status"] == "unknown"

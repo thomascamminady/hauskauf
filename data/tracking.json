@@ -412,6 +412,37 @@
  "ueckesdorf-newbuild": {
   "status": "unknown"
  },
+ "brueser-berg-4units": {
+  "status": "listed",
+  "price": 498000,
+  "price_since": "2026-11-15",
+  "last_seen": "2026-12-22",
+  "source": "immowelt",
+  "sources": [
+   "immowelt"
+  ],
+  "url": "https://www.immowelt.de/expose/e4734cd9-d416-476f-bacb-ead07ee2be56",
+  "keys": [
+   "immowelt:e4734cd9-d416-476f-bacb-ead07ee2be56"
+  ]
+ },
+ "rosenburg-apartments": {
+  "status": "listed",
+  "price": 495000,
+  "price_since": "2026-12-09",
+  "last_seen": "2026-12-22",
+  "source": "kleinanzeigen",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/rendite-trifft-romantik-investieren-in-der-rosenburg/3548312420-196-23695",
+  "keys": [
+   "immowelt:a65a596f-8ef5-4e4c-9f5b-0deccf764217",
+   "immowelt:b0728c06-64c8-4e4b-816f-88d0648663f9",
+   "kleinanzeigen:3548312420"
+  ]
+ },
  "ippendorf-186-house": {
   "status": "listed",
   "price": 679000,
