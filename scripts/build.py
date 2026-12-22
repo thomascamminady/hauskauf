@@ -23,6 +23,7 @@ import fire
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from hausfeed import store, track
 from hausfeed.core import zip_area
+from hausfeed.repost import full_history
 
 ROOT = Path(__file__).resolve().parent.parent
 MARKER = "/*__DATA__*/null"
@@ -114,7 +115,7 @@ def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict
 
     offers: list[dict[str, Any]] = []
     for key, rec in feed["offers"].items():
-        if not recent(rec):
+        if not recent(rec) or rec.get("replaced_by"):  # re-posted: the newer ad carries its history
             continue
         group = [key, *rec.get("same_as", [])]
         if min(group) != key:  # show each home once, under the smallest key
@@ -134,7 +135,11 @@ def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict
         out["vs_district"] = round(100 * (out["eur_m2"] / avg - 1)) if out["eur_m2"] and avg else None
         out["fit"] = scores.get(district or "")
         out["area"] = district or zip_area(rec.get("zip"))
-        hist = rec.get("price_history") or []
+        mates = [feed["offers"][k] for k in group if k in feed["offers"]]
+        out["listed_since"] = min(r.get("listed_since", r["first_seen"]) for r in mates)
+        out["also_on"] = [{"source": r["source"], "url": r["url"]} for r in mates if r["source"] != rec["source"]]
+        out["reposts"] = max(r.get("reposts", 0) for r in mates)
+        out["price_history"] = hist = full_history(rec)
         out["price_change"] = hist[-1][1] - hist[0][1] if len(hist) > 1 else None
         out["tracked"] = next((tracked[rec[k]] for k in ["url"] if rec.get(k) in tracked), None)
         offers.append(out)
@@ -146,7 +151,7 @@ def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict
         "updated": updated,
         "offers": offers,
         "active": len(active),
-        "new_today": sum(1 for o in active if o["first_seen"] == updated and updated > first_run),
+        "new_today": sum(1 for o in active if o["listed_since"] == updated and updated > first_run),
         "first_run": first_run,
         "fit": sum(1 for o in active if (o["fit"] or 0) >= 4 and (o["size_m2"] or 0) >= 105),
         "sources": [{"name": s, "label": SOURCE_LABELS.get(s, s)} for s in used],

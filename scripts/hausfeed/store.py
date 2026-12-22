@@ -10,6 +10,7 @@ from typing import Any
 
 from hausfeed.core import Offer, is_new_build
 from hausfeed.fetch import CrawlResult
+from hausfeed.repost import link_reposts
 
 FeedDict = dict[str, Any]
 KEEP_GONE_DAYS = 60
@@ -63,9 +64,11 @@ def _days_between(a: str, b: str) -> int:
 
 
 def merge(feed: FeedDict, results: list[CrawlResult], today: str, config: dict[str, Any]) -> dict[str, int]:
-    """Fold one run into ``feed`` in place. Returns counts for the run log."""
+    """Fold one run into ``feed`` in place. Returns counts for the run log; re-posted ads aren't new or gone."""
     offers: dict[str, FeedDict] = feed["offers"]
-    stats = {"new": 0, "price_changed": 0, "gone": 0, "seen": 0}
+    stats = {"new": 0, "reposted": 0, "price_changed": 0, "gone": 0, "seen": 0}
+    added: set[str] = set()
+    dropped: set[str] = set()
     # Filters apply retroactively: drop stored offers that today's rules would reject.
     for key in [k for k, r in offers.items() if not keep_record(r, config)]:
         del offers[key]
@@ -87,7 +90,7 @@ def merge(feed: FeedDict, results: list[CrawlResult], today: str, config: dict[s
                     "active": True,
                     "price_history": [[today, o.price]] if o.price else [],
                 }
-                stats["new"] += 1
+                added.add(o.key)
                 continue
             if o.price and old.get("price") and o.price != old["price"]:
                 old.setdefault("price_history", []).append([today, o.price])
@@ -105,7 +108,7 @@ def merge(feed: FeedDict, results: list[CrawlResult], today: str, config: dict[s
                 if rec["source"] == res.source and rec.get("active") and key not in seen_now:
                     rec["active"] = False
                     rec["gone"] = today
-                    stats["gone"] += 1
+                    dropped.add(key)
         feed["runs"].append(
             {
                 "date": today,
@@ -124,7 +127,11 @@ def merge(feed: FeedDict, results: list[CrawlResult], today: str, config: dict[s
         del offers[key]
     feed["runs"] = feed["runs"][-MAX_RUNS:]
     feed["updated"] = today
-    link_duplicates(offers)
+    continues = link_reposts(offers)
+    link_duplicates(offers, continues)
+    stats["reposted"] = len(added & continues.keys())
+    stats["new"] = len(added) - stats["reposted"]
+    stats["gone"] = len(dropped - {k for key in added for k in continues.get(key, ())})
     return stats
 
 
@@ -134,8 +141,10 @@ def _sig(r: FeedDict) -> tuple[str, str, int] | None:
     return (r["kind"], r["zip"], round(r["size_m2"]))
 
 
-def link_duplicates(offers: dict[str, FeedDict]) -> None:
-    """Mark the same home on several portals: same kind, zip, rounded m² and price within 3 %."""
+def link_duplicates(offers: dict[str, FeedDict], continues: dict[str, set[str]] | None = None) -> None:
+    """Mark the same home listed twice: same kind, zip, rounded m² and price within 3 % on another portal or with
+    the same title, or two live ads on one portal that both continue the same older ad (``link_reposts``)."""
+    mates: dict[str, set[str]] = {}
     groups: dict[tuple[str, str, int], list[str]] = {}
     for key, r in offers.items():
         r.pop("same_as", None)
@@ -146,12 +155,24 @@ def link_duplicates(offers: dict[str, FeedDict]) -> None:
         if len(keys) < 2:
             continue
         for k in keys:
-            mates = [
+            mates.setdefault(k, set()).update(
                 m
                 for m in keys
                 if m != k
                 and (offers[m]["source"] != offers[k]["source"] or offers[m]["title"] == offers[k]["title"])
                 and abs(offers[m]["price"] - offers[k]["price"]) <= 0.03 * offers[k]["price"]
-            ]
-            if mates:
-                offers[k]["same_as"] = sorted(mates)
+            )
+    live = [k for k in continues or {} if offers[k].get("active")]
+    for k in live:
+        mates.setdefault(k, set()).update(m for m in live if m != k and (continues or {})[k] & (continues or {})[m])
+    done: set[str] = set()
+    for start in mates:
+        home, todo = {start}, [start]
+        while todo:  # everything connected is one home, so each copy lists all the others
+            for m in mates.get(todo.pop(), set()) - home:
+                home.add(m)
+                todo.append(m)
+        if start not in done and len(home) > 1:
+            for k in home:
+                offers[k]["same_as"] = sorted(home - {k})
+        done |= home

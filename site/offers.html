@@ -31,7 +31,7 @@
       <label class="adv">Source<select id="f-src"><option value="">All portals</option></select></label>
       <label class="adv">Seen<select id="f-new"><option value="">Any time</option><option value="1">New in latest run</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></label>
       <label>Sort<select id="f-sort">
-        <option value="you">Your weights</option><option value="new">Newest first</option><option value="price">Price ↑</option><option value="m2">€/m² ↑</option>
+        <option value="you">Your weights</option><option value="new">Newest first</option><option value="old">Longest on the market</option><option value="price">Price ↑</option><option value="m2">€/m² ↑</option>
         <option value="vs">Cheapest vs district</option><option value="size">Largest first</option><option value="fit">Preferred area first</option><option value="hood">Best neighbourhood</option><option value="forest">Closest to forest</option></select></label>
       <label class="check adv"><input type="checkbox" id="f-private"> Private sellers only</label>
       <label class="check adv"><input type="checkbox" id="f-gone"> Show gone</label>
@@ -116,23 +116,26 @@ function visible() {
     if (S.area === "nohh" && o.district === "Heiderhof") return false;
     if (S.area && S.area !== "nohh" && (o.fit ?? 0) < +S.area) return false;
     if (S.src && !o.sources.includes(S.src)) return false;
-    if (S.new && (o.first_seen <= F.first_run || dayDiff(o.first_seen) >= +S.new)) return false;
+    if (S.new && (o.listed_since <= F.first_run || dayDiff(o.listed_since) >= +S.new)) return false;
     if (S.private && o.seller !== "private") return false;
     if (q && !`${o.title} ${o.area} ${o.zip ?? ""}`.toLowerCase().includes(q)) return false;
     return true;
   });
-  const by = {new: o => -Date.parse(o.first_seen) - (o.price ?? 0) / 1e12, price: o => o.price ?? 1e12, m2: o => o.eur_m2 ?? 1e12,
+  const by = {old: o => Date.parse(o.listed_since) - (o.reposts || 0), new: o => -Date.parse(o.listed_since) - (o.price ?? 0) / 1e12, price: o => o.price ?? 1e12, m2: o => o.eur_m2 ?? 1e12,
               vs: o => o.vs_district ?? 1e3, size: o => -(o.size_m2 ?? 0), fit: o => -(o.fit ?? 0) * 1e7 + (o.eur_m2 ?? 0),
               hood: o => -(o.hood_avg ?? -1), you: o => -(o.you || 0) + (o.you_n < 5 ? 5 : 0) + (o.price ? 0 : 2), forest: o => o.district && QC.AM[o.district]?.forest ? QC.AM[o.district].forest.m : 1e9}[S.sort] || (o => 0);
   return list.sort((a, b) => by(a) - by(b));
 }
 
 // ---------- cards ----------
+// Homes from the very first run may have been online for longer, hence "at least".
+const marketTxt = o => { const d = dayDiff(o.listed_since); return `On the market ${o.listed_since <= F.first_run ? "at least " : ""}${d} day${d === 1 ? "" : "s"}, since ${o.listed_since}${o.listed_since <= F.first_run ? " or earlier" : ""}`; };
 function badges(o) {
   const b = [];
   if (!o.active) b.push(`<span class="badge gone">gone ${esc(o.gone)}</span>`);
-  else if (o.first_seen > F.first_run && o.first_seen === today) b.push(`<span class="badge new">New</span>`);
-  else if (o.first_seen > F.first_run && dayDiff(o.first_seen) < 7) b.push(`<span class="badge new">${dayDiff(o.first_seen)}d</span>`);
+  else if (o.listed_since > F.first_run && o.listed_since === today) b.push(`<span class="badge new">New</span>`);
+  else if (o.listed_since > F.first_run && dayDiff(o.listed_since) < 7) b.push(`<span class="badge new">${dayDiff(o.listed_since)}d</span>`);
+  if (o.active && o.reposts) b.push(`<span class="badge" title="Put online again under a new ad number ${o.reposts}×. ${esc(marketTxt(o))}.">Re-posted ${o.reposts}×</span>`);
   if (o.price_change) b.push(`<span class="badge ${o.price_change < 0 ? "down" : "up"}">${o.price_change < 0 ? "↓" : "↑"} ${fmtK(Math.abs(o.price_change))}</span>`);
   if ((o.fit ?? 0) >= 4) b.push(`<span class="badge fit">Preferred area</span>`);
   if (o.seller === "private") b.push(`<span class="badge">Private</span>`);
@@ -182,8 +185,7 @@ function showPreview() {
   const rows = [["Price", o.price ? fmtE(o.price) : "on request"], ["Living area", o.size_m2 ? o.size_m2 + " m²" : "–"], ["Rooms", o.rooms ?? "–"],
     ["€/m²", o.eur_m2 ? fmtE(o.eur_m2) : "–"], ["District average", o.district_eur ? `${fmtE(o.district_eur)}/m²` : "–"], ["vs district", vsTxt(o).replace(" vs district", "") || "–"],
     ["Plot", o.plot_m2 ? o.plot_m2.toLocaleString("en-US") + " m²" : "–"], ["Energy class", o.energy_class ?? "–"], ["Seller", o.seller ?? "–"],
-    ["Area fit", o.fit != null ? o.fit + " / 5" : "–"], ["First seen", o.first_seen], ["Last seen", o.last_seen + (o.active ? "" : " (gone)")]];
-  const others = o.same_as.map(k => BYKEY[k]).filter(Boolean);
+    ["Area fit", o.fit != null ? o.fit + " / 5" : "–"], ["First seen", o.listed_since + (o.reposts ? ` <span class="note">re-posted ${o.reposts}×, this ad ${o.first_seen}</span>` : "")], ["On the market", `${o.listed_since <= F.first_run ? "≥ " : ""}${dayDiff(o.listed_since)} days`], ["Last seen", o.last_seen + (o.active ? "" : " (gone)")]];
   $("#pv-body").innerHTML = `<div class="pv-pos">${i >= 0 ? `${i + 1} of ${CUR.length}` : ""}</div>
     <h3>${o.price ? fmtE(o.price) : ""} · ${esc(facts(o))}</h3>
     <div class="note" style="margin-bottom:8px">${esc(o.area)} ${o.zip ? "· " + esc(o.zip) : ""} · ${o.kind === "house" ? "House" : "Flat"} ${badges(o)}</div>
@@ -197,7 +199,7 @@ function showPreview() {
       <tr><td>${QC.label("location")}</td><td class="num">${o.fit ?? "–"}</td><td>${QC.bar(o.fit)}</td><td class="why">Our district preference${QC.rule("location", o.fit)}</td></tr></tbody></table>`
       : `<p class="note">No neighbourhood data: the listing only gives postcode ${esc(o.zip ?? "")}.</p>`}
     <div class="linkrow" style="margin-top:12px"><a class="btn primary" href="${esc(o.url)}" target="_blank" rel="noopener">Open on ${esc(LABEL[o.source])} ↗</a>
-      ${others.map(x => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">Also on ${esc(LABEL[x.source])} ↗</a>`).join("")}
+      ${o.also_on.map(x => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">Also on ${esc(LABEL[x.source])} ↗</a>`).join("")}
       ${o.price ? `<a class="btn" href="${calcLink(o)}">Calculate costs</a>` : ""}</div>`;
   if (!pv.open) pv.showModal();
 }

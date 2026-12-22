@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import sys
+from dataclasses import replace
 from pathlib import Path
 
 import pytest
@@ -23,6 +24,7 @@ from hausfeed.core import (
     squash,
 )
 from hausfeed.fetch import CrawlResult, crawl
+from hausfeed.repost import full_history
 from hausfeed.sources.immowelt import Immowelt
 from hausfeed.sources.kleinanzeigen import Kleinanzeigen, search_url
 from hausfeed.sources.ohnemakler import OhneMakler
@@ -249,7 +251,7 @@ def test_merge_tracks_new_price_change_and_gone() -> None:
     r2 = CrawlResult("kleinanzeigen", [_offer("a", 480000)], 1)
     s2 = store.merge(feed, [r2], "2026-11-16", cfg)
     a, b = feed["offers"]["kleinanzeigen:a"], feed["offers"]["kleinanzeigen:b"]
-    assert s2 == {"new": 0, "price_changed": 1, "gone": 1, "seen": 1}
+    assert s2 == {"new": 0, "reposted": 0, "price_changed": 1, "gone": 1, "seen": 1}
     assert a["price_history"] == [["2026-11-15", 500000], ["2026-11-16", 480000]]
     assert b["active"] is False and b["gone"] == "2026-11-16"
 
@@ -450,3 +452,45 @@ def test_track_gone_survives_feed_cleanup() -> None:
     gone = track.track([_home()], {"a": _feed_offer(active=False, gone="2026-12-03")}, {})
     assert (gone["h"]["status"], gone["h"]["gone"]) == ("gone", "2026-12-03")
     assert track.track([_home()], {}, gone) == gone
+
+
+# --- re-posted ads -------------------------------------------------------------------------------
+
+
+def _run(feed: dict, day: str, *offers: Offer) -> dict[str, int]:
+    return store.merge(feed, [CrawlResult("kleinanzeigen", list(offers), 1)], day, {})
+
+
+def test_repost_keeps_date_and_prices_and_is_not_new() -> None:
+    feed = store.load(Path("/nonexistent"))
+    _run(feed, "2026-11-15", _offer("a", 500000))
+    s = _run(feed, "2026-11-20", _offer("b", 470000, size=120.3))
+    assert (s["new"], s["reposted"], s["gone"]) == (0, 1, 0)
+    _run(feed, "2026-11-25", _offer("c", 470000, size=120.9))
+    c = feed["offers"]["kleinanzeigen:c"]
+    assert (c["listed_since"], c["reposts"]) == ("2026-11-15", 2)
+    assert full_history(c) == [["2026-11-15", 500000], ["2026-11-20", 470000]]
+    assert feed["offers"]["kleinanzeigen:b"]["replaced_by"] == "kleinanzeigen:c"
+    # The feed forgets old offers after 60 days; the history stays with the live ad.
+    _run(feed, "2027-02-15", _offer("c", 470000, size=120.9))
+    assert list(feed["offers"]) == ["kleinanzeigen:c"]
+    assert feed["offers"]["kleinanzeigen:c"]["listed_since"] == "2026-11-15"
+    assert feed["offers"]["kleinanzeigen:c"]["reposts"] == 2
+
+
+@pytest.mark.parametrize("new", [_offer("b", 400000), _offer("b", 500000, size=123), _offer("b", 440000, size=120.8)])
+def test_different_home_is_no_repost(new: Offer) -> None:
+    feed = store.load(Path("/nonexistent"))
+    _run(feed, "2026-11-15", _offer("a", 500000))
+    s = _run(feed, "2026-11-20", new)
+    assert (s["new"], s["reposted"], s["gone"]) == (1, 0, 1)
+
+
+def test_ads_online_together_are_not_reposts_but_shared_ancestor_merges_them() -> None:
+    feed = store.load(Path("/nonexistent"))
+    _run(feed, "2026-11-15", _offer("a", 500000))
+    _run(feed, "2026-11-16", _offer("a", 500000), _offer("b", 500000))
+    assert "reposts" not in feed["offers"]["kleinanzeigen:b"]
+    x, y = replace(_offer("x", 500000, size=120.4), title="other title"), _offer("y", 500000, size=120.6)
+    _run(feed, "2026-11-20", x, y)
+    assert feed["offers"]["kleinanzeigen:x"]["same_as"] == ["kleinanzeigen:y"]

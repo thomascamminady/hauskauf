@@ -33,7 +33,7 @@ from `private/` into tracked files, commit messages, issues or PR descriptions.
 | `site/template.html` | All HTML/CSS/JS; data is injected at `/*__DATA__*/null`; Leaflet inlined at build |
 | `scripts/build.py` | `uv run scripts/build.py` → `overview.html`, `offers.html`, `index.html`, `data/listings.csv` |
 | `scripts/scrape.py` | Offer feed: crawls the portals into `data/feed.json` (GitHub Action `refresh-data.yml`, every other day) |
-| `scripts/hausfeed/` | Feed package: `core.py` (Offer/Page/Source protocol, parsing, location cleaning), `sources/*` (one adapter per portal), `fetch.py` (polite crawl), `store.py` (merge, price history, gone, duplicates) |
+| `scripts/hausfeed/` | Feed package: `core.py` (Offer/Page/Source protocol, parsing, location cleaning), `sources/*` (one adapter per portal), `fetch.py` (polite crawl), `store.py` (merge, price history, gone, duplicates), `repost.py` (re-posted ads keep their first date and price history: `listed_since`, `earlier_prices`, `reposts`), `track.py` |
 | `data/feed.json` | Every offer seen (generated). `data/feed_config.json`: coarse filters + district area-fit scores |
 | `site/offers.html`, `site/base.css` | Offers page template; the single stylesheet for both pages |
 | `.claude/skills/refresh-data/` | Skill: pull the latest data (trigger the Action or run locally), check, publish |
