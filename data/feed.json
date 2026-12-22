@@ -3,14 +3,6 @@
  "runs": [
   {
    "date": "2026-11-17",
-   "source": "immowelt",
-   "ok": true,
-   "requests": 87,
-   "offers": 383,
-   "errors": []
-  },
-  {
-   "date": "2026-11-17",
    "source": "kleinanzeigen",
    "ok": false,
    "requests": 4,
@@ -482,6 +474,14 @@
    "ok": true,
    "requests": 14,
    "offers": 9,
+   "errors": []
+  },
+  {
+   "date": "2026-12-22",
+   "source": "kleinanzeigen",
+   "ok": true,
+   "requests": 32,
+   "offers": 377,
    "errors": []
   },
   {
@@ -20700,10 +20700,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:af18d5c4-2a89-4a50-aa4d-b27dd53ef4c3"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:2399989712": {
    "source": "kleinanzeigen",
@@ -20736,10 +20736,10 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:a5c75a28-ca89-4848-8c8a-a5c24259ce3b"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:2399989956": {
    "source": "kleinanzeigen",
@@ -20819,10 +20819,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:7d4b3826-70e6-487f-8fa9-e20be0a5c298"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:2399992156": {
    "source": "kleinanzeigen",
@@ -20855,12 +20855,12 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:46c6c365-b4cc-4f71-83cb-299b2fe772dc",
     "immowelt:6db60fee-bfa6-4a8d-b0f7-20ef365c0889",
     "kleinanzeigen:3118230623"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:2406109928": {
    "source": "kleinanzeigen",
@@ -20893,10 +20893,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:a146e341-eeab-4deb-a069-eb1c366c0af9"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:2644290289": {
    "source": "kleinanzeigen",
@@ -21013,14 +21013,14 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:512e485c-e5e0-450c-8cbd-dc4527cf1763",
     "immowelt:87732fe4-8f21-45e7-8d53-d277669656ff",
     "immowelt:ce26c0f7-fb38-4683-8c75-866ffb20bc44",
     "kleinanzeigen:2940961414",
     "kleinanzeigen:2940961417"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:2791828952": {
    "source": "kleinanzeigen",
@@ -21053,10 +21053,10 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:99668df2-1f4c-4c3a-a8b5-a240dffc7b47"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:2814990656": {
    "source": "kleinanzeigen",
@@ -21239,10 +21239,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:e0f20636-c15c-45ad-b0d1-cf8b89976d88"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:2940961414": {
    "source": "kleinanzeigen",
@@ -21275,14 +21275,14 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:512e485c-e5e0-450c-8cbd-dc4527cf1763",
     "immowelt:87732fe4-8f21-45e7-8d53-d277669656ff",
     "immowelt:ce26c0f7-fb38-4683-8c75-866ffb20bc44",
     "kleinanzeigen:2756059870",
     "kleinanzeigen:2940961417"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:2940961417": {
    "source": "kleinanzeigen",
@@ -21315,14 +21315,14 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:512e485c-e5e0-450c-8cbd-dc4527cf1763",
     "immowelt:87732fe4-8f21-45e7-8d53-d277669656ff",
     "immowelt:ce26c0f7-fb38-4683-8c75-866ffb20bc44",
     "kleinanzeigen:2756059870",
     "kleinanzeigen:2940961414"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3008750509": {
    "source": "kleinanzeigen",
@@ -21383,10 +21383,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:e1b0292c-fab2-4b73-bf37-aa91b348c0fa"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3108314483": {
    "source": "kleinanzeigen",
@@ -21442,10 +21442,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:1da1dfd4-003a-425a-b5ec-08d0783a7dba"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3117836312": {
    "source": "kleinanzeigen",
@@ -21501,12 +21501,12 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:46c6c365-b4cc-4f71-83cb-299b2fe772dc",
     "immowelt:6db60fee-bfa6-4a8d-b0f7-20ef365c0889",
     "kleinanzeigen:2399992156"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3131491878": {
    "source": "kleinanzeigen",
@@ -21533,13 +21533,13 @@
      850000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:05d5ea21-5514-41f2-990c-c50d21893598",
     "immowelt:6a20ed83-5cd4-4f44-874d-9b0c87982da0",
     "immowelt:7ef74a54-f478-48b9-b253-b0b88065b0d1",
     "kleinanzeigen:3605733699"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3137875649": {
    "source": "kleinanzeigen",
@@ -21568,13 +21568,13 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:49fa4fcc-9d7a-4274-b6d2-57aeaa500546",
     "immowelt:bb0a101b-7404-424d-8285-3eaf70be3d6c",
     "immowelt:c815e0fc-fe08-416e-89f3-82e306bb23c1",
     "kleinanzeigen:3605727309"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3153408562": {
    "source": "kleinanzeigen",
@@ -21659,10 +21659,10 @@
      795000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:ea46853e-616c-49e2-aaf7-dd4691c7a6dc"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3165310388": {
    "source": "kleinanzeigen",
@@ -22112,10 +22112,10 @@
      549000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:8cf53704-d0a5-4cc8-919b-c6f728de2f5a"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3290406790": {
    "source": "kleinanzeigen",
@@ -22142,10 +22142,10 @@
      679000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:a5d8258b-8142-496d-a7ba-187b06652307"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3304613495": {
    "source": "kleinanzeigen",
@@ -22174,10 +22174,10 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:f6fcfbff-4035-495f-97a8-03880e63a1e5"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3306281756": {
    "source": "kleinanzeigen",
@@ -22261,10 +22261,10 @@
      895000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:a1a0718c-8716-41d9-aa0d-2cb7ff169704"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3317853891": {
    "source": "kleinanzeigen",
@@ -22291,11 +22291,11 @@
      769000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:9822a357-be09-406f-bc5c-f0fed2541571",
     "immowelt:dbaed4f8-a269-4c2b-96ed-460fbb6acba1"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3318184027": {
    "source": "kleinanzeigen",
@@ -22490,10 +22490,10 @@
      410000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:0b7b2487-6f31-446e-9d34-13e1b8ee8307"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3337470025": {
    "source": "kleinanzeigen",
@@ -22522,10 +22522,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:e8c981d5-c6e9-46e6-810d-87aa33cbdc71"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3341420548": {
    "source": "kleinanzeigen",
@@ -22581,10 +22581,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:94c79fc0-70af-438e-83ac-7ded9bc8c903"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3345324087": {
    "source": "kleinanzeigen",
@@ -22611,10 +22611,10 @@
      360000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:cc9c03b0-45da-4e1c-8939-d03caf8c5814"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3351948668": {
    "source": "kleinanzeigen",
@@ -22643,10 +22643,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:f21631c3-2294-4c88-b241-95107ac03538"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3355391984": {
    "source": "kleinanzeigen",
@@ -22673,10 +22673,10 @@
      856900
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:2a9db2b9-7790-443c-92eb-bb41688b1829"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3358040820": {
    "source": "kleinanzeigen",
@@ -22763,10 +22763,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:6d4fb48f-c9b8-47e0-8913-f3a7a38e68ad"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3375725043": {
    "source": "kleinanzeigen",
@@ -23079,10 +23079,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:18b03ae6-1ab3-487c-9140-613d80ee18d0"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3409028016": {
    "source": "kleinanzeigen",
@@ -23259,10 +23259,10 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:74151606-4f5c-4cfc-97ac-d7f46534b335"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3415347847": {
    "source": "kleinanzeigen",
@@ -23318,10 +23318,10 @@
      625000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:02bab431-018c-4576-a007-0d3ccbabedae"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3417032051": {
    "source": "kleinanzeigen",
@@ -23429,10 +23429,10 @@
      649000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:10b4762f-2f44-4017-a4cd-976d4d12bf58"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3427164365": {
    "source": "kleinanzeigen",
@@ -23459,10 +23459,10 @@
      440000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:31fc35f1-b26c-47cb-b8fa-2b4a1216388a"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3427926954": {
    "source": "kleinanzeigen",
@@ -23577,10 +23577,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:91bdd325-a061-4c48-8a46-0c549d830abf"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3433849470": {
    "source": "kleinanzeigen",
@@ -23613,10 +23613,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:cc56694c-d114-460f-a80d-6d2c9e95f154"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3436177755": {
    "source": "kleinanzeigen",
@@ -23765,10 +23765,10 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:15d131ed-df62-44f2-bdc5-cef382180ca7"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3440989744": {
    "source": "kleinanzeigen",
@@ -23797,10 +23797,10 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:519ad0d5-4d12-4b1e-bc37-44ec7ee3e39b"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3442015200": {
    "source": "kleinanzeigen",
@@ -23870,7 +23870,7 @@
    "district": "Mehlem",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e9/e95dd5c3-e8eb-404b-9fc2-dcb6f81161ab?rule=$_59.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e9/e95dd5c3-e8eb-404b-9fc2-dcb6f81161ab?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-22",
@@ -24251,10 +24251,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:e46dc131-ce2d-4def-8fba-ef368f487687"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3464576530": {
    "source": "kleinanzeigen",
@@ -24287,10 +24287,10 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:f4742669-7fe2-4def-804d-f0a4de3da787"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3466235200": {
    "source": "kleinanzeigen",
@@ -24457,10 +24457,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:5b798b54-4f76-43aa-b9e2-8be5c68a608a"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3471405543": {
    "source": "kleinanzeigen",
@@ -24544,10 +24544,10 @@
      895000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:7d199907-2f8e-4782-a8cd-42838be1a2ae"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3476233275": {
    "source": "kleinanzeigen",
@@ -24644,10 +24644,10 @@
      599000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:86886bef-5f14-4ddc-ae7a-8c5dfc185b6f"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3476673702": {
    "source": "kleinanzeigen",
@@ -24725,10 +24725,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:b4ac71ac-950f-4177-87eb-c0fcfc622dcf"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3481194847": {
    "source": "kleinanzeigen",
@@ -24757,10 +24757,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:71062186-3e5a-40e8-8fe0-6b8bb4f9a1dc"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3482211529": {
    "source": "kleinanzeigen",
@@ -25076,10 +25076,10 @@
      698500
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:444f7cec-0825-4690-8bf1-25a83303ccf1"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3496114493": {
    "source": "kleinanzeigen",
@@ -25245,10 +25245,10 @@
    "price_history": [],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:374ac69f-32b4-4955-b5d5-22bef31bf48d"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3499084173": {
    "source": "kleinanzeigen",
@@ -25277,10 +25277,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:7b48fecf-8036-4639-99b0-0fbd57f7c783"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3499621698": {
    "source": "kleinanzeigen",
@@ -25309,10 +25309,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:d4ddcbf7-fc28-4fc8-bb8c-487adf082d8b"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3500689673": {
    "source": "kleinanzeigen",
@@ -25395,10 +25395,10 @@
      830000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:f72add35-5ea8-44b8-a74f-e7b004fb57c2"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3502452069": {
    "source": "kleinanzeigen",
@@ -25452,10 +25452,10 @@
      579000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:986c89dc-5fd6-4176-a85e-fe483a5988a4"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3502779966": {
    "source": "kleinanzeigen",
@@ -25616,10 +25616,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:79705f2e-fc0b-4a44-8c97-8de2c8c687a1"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3506277956": {
    "source": "kleinanzeigen",
@@ -25677,10 +25677,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:333d2132-3b2a-478b-bb49-ce454c0ebac8"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3507120577": {
    "source": "kleinanzeigen",
@@ -26324,8 +26324,8 @@
     ]
    ],
    "gone": "2026-12-16",
-   "replaced_by": "kleinanzeigen:3602226244",
-   "listed_since": "2026-11-15"
+   "listed_since": "2026-11-15",
+   "replaced_by": "kleinanzeigen:3602226244"
   },
   "kleinanzeigen:3515261620": {
    "source": "kleinanzeigen",
@@ -26382,10 +26382,10 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:e8538c29-58d5-41f9-ad54-a279c6326ffb"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3515897376": {
    "source": "kleinanzeigen",
@@ -26564,7 +26564,7 @@
    "district": "Brüser Berg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98845e4e-e5ed-4a3f-b23e-30ffc625418b?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98845e4e-e5ed-4a3f-b23e-30ffc625418b?rule=$_59.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-22",
@@ -26814,10 +26814,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:a8d2ac30-d398-4c0f-8dff-8fa15fab6320"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3522695557": {
    "source": "kleinanzeigen",
@@ -26954,10 +26954,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "ohnemakler:458866"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3525169657": {
    "source": "kleinanzeigen",
@@ -27051,10 +27051,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:15d60c19-68a3-4d65-8c01-ccec7ce063f6"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3527320335": {
    "source": "kleinanzeigen",
@@ -27109,10 +27109,10 @@
      450000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:a5fd93e2-cc76-465b-ad76-e06c06cf1904"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3528640036": {
    "source": "kleinanzeigen",
@@ -27139,10 +27139,10 @@
      659000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:4c45510d-4cc3-40ad-8b24-f6c35cd37443"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3528895368": {
    "source": "kleinanzeigen",
@@ -27169,10 +27169,10 @@
      395000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:d65239b2-d08d-48b0-8448-5c92e91a4ed2"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3529403026": {
    "source": "kleinanzeigen",
@@ -27369,10 +27369,10 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:06334f16-a4d8-4d5f-b7c7-5cc83a48337e"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3533658433": {
    "source": "kleinanzeigen",
@@ -27460,8 +27460,8 @@
     ]
    ],
    "gone": "2026-11-18",
-   "replaced_by": "kleinanzeigen:3577061948",
-   "listed_since": "2026-11-15"
+   "listed_since": "2026-11-15",
+   "replaced_by": "kleinanzeigen:3577061948"
   },
   "kleinanzeigen:3534004727": {
    "source": "kleinanzeigen",
@@ -27601,10 +27601,10 @@
    ],
    "gone": "2026-12-21",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:d734c4d6-b392-4457-9843-8f063a4c0c1b"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3538703755": {
    "source": "kleinanzeigen",
@@ -28210,8 +28210,8 @@
     ]
    ],
    "gone": "2026-11-19",
-   "replaced_by": "kleinanzeigen:3576294159",
-   "listed_since": "2026-11-15"
+   "listed_since": "2026-11-15",
+   "replaced_by": "kleinanzeigen:3576294159"
   },
   "kleinanzeigen:3545416266": {
    "source": "kleinanzeigen",
@@ -28352,10 +28352,10 @@
    ],
    "gone": "2026-11-29",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:0c486b1f-e273-4049-a924-8537f04994d3"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3548312420": {
    "source": "kleinanzeigen",
@@ -28384,10 +28384,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:a65a596f-8ef5-4e4c-9f5b-0deccf764217"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3548395015": {
    "source": "kleinanzeigen",
@@ -29043,10 +29043,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:b8ff3f5a-0b00-4570-bba8-9bb6874e05dd"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3554969337": {
    "source": "kleinanzeigen",
@@ -29103,10 +29103,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:8c9bf3f8-fb1a-4d7e-b2e7-9411c4f8bd28"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3555386834": {
    "source": "kleinanzeigen",
@@ -29301,10 +29301,10 @@
    ],
    "gone": "2026-12-09",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:6f260c31-61ba-4e9b-adf9-2b7ffe8a9b95"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3556529191": {
    "source": "kleinanzeigen",
@@ -29416,10 +29416,10 @@
      1145800
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:aba7f170-d49d-4f2c-80ac-b41c60cddcbd"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3557370159": {
    "source": "kleinanzeigen",
@@ -29530,10 +29530,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:6b157176-cd1f-4e78-9bd1-5b51311d5525"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3559486348": {
    "source": "kleinanzeigen",
@@ -29589,10 +29589,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:2691b0b7-1748-4e9f-8995-6607ab6dd5e9"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3559803475": {
    "source": "kleinanzeigen",
@@ -29917,10 +29917,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:fb2e5375-fc37-45a3-9420-f5db5d59e44e"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3562154155": {
    "source": "kleinanzeigen",
@@ -29976,10 +29976,10 @@
    ],
    "gone": "2026-12-16",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:3655c2f7-8db6-4c13-9b8f-2047c4e27a6d"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3562869207": {
    "source": "kleinanzeigen",
@@ -30008,10 +30008,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-22",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:b0948169-68cd-4004-8ec1-8a48b88b9beb"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3562981999": {
    "source": "kleinanzeigen",
@@ -30069,10 +30069,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:1db9878d-950b-4959-a8bd-2e621a01bcc7"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3563416819": {
    "source": "kleinanzeigen",
@@ -30099,10 +30099,10 @@
      319000
     ]
    ],
+   "listed_since": "2026-11-15",
    "same_as": [
     "immowelt:df9adbe9-f069-4b4a-8313-6a546a70086e"
-   ],
-   "listed_since": "2026-11-15"
+   ]
   },
   "kleinanzeigen:3563928122": {
    "source": "kleinanzeigen",
@@ -31652,7 +31652,7 @@
      779000
     ]
    ],
-   "listed_since": "2026-11-18",
+   "listed_since": "2026-11-15",
    "earlier_prices": [
     [
      "2026-11-18",
@@ -31743,7 +31743,7 @@
    ],
    "gone": "2026-12-21",
    "reappeared": "2026-12-21",
-   "listed_since": "2026-11-16",
+   "listed_since": "2026-11-15",
    "earlier_prices": [
     [
      "2026-11-16",
@@ -31891,10 +31891,10 @@
    ],
    "gone": "2026-12-11",
    "reappeared": "2026-12-21",
+   "listed_since": "2026-11-29",
    "same_as": [
     "immowelt:ad15fba0-b743-428e-aa55-d280ba73de44"
-   ],
-   "listed_since": "2026-11-29"
+   ]
   },
   "kleinanzeigen:3580717197": {
    "source": "kleinanzeigen",
@@ -32963,10 +32963,10 @@
      225000
     ]
    ],
+   "listed_since": "2026-12-09",
    "same_as": [
     "immowelt:a2abfd84-f3d2-4ef4-b773-e75eea059559"
-   ],
-   "listed_since": "2026-12-09"
+   ]
   },
   "kleinanzeigen:3586552634": {
    "source": "kleinanzeigen",
@@ -35018,7 +35018,7 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d5382aa-f45a-4b8e-99a5-47712fd26298?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d5382aa-f45a-4b8e-99a5-47712fd26298?rule=$_59.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
@@ -35044,7 +35044,7 @@
    "district": "Lannesdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d145c13b-c8a3-4837-8645-e61c5ed93a4b?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d145c13b-c8a3-4837-8645-e61c5ed93a4b?rule=$_59.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
@@ -35363,7 +35363,7 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/77a176b5-9c0a-4221-b2a0-10e39ae16945?rule=$_59.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/77a176b5-9c0a-4221-b2a0-10e39ae16945?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
@@ -35502,7 +35502,7 @@
    "district": "Zentrum",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/433859ce-f191-42bb-b157-c762efee2c7e?rule=$_59.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/433859ce-f191-42bb-b157-c762efee2c7e?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
@@ -35669,7 +35669,7 @@
      900000
     ]
    ],
-   "listed_since": "2026-12-11",
+   "listed_since": "2026-11-15",
    "earlier_prices": [
     [
      "2026-12-11",
