@@ -41,7 +41,7 @@ Run `gh run watch` in the background; you'll be notified when it ends.
 
 
 ```bash
-uv run scripts/scrape.py                 # all portals, polite 2 s delay, ~6 min – run in the background
+uv run scripts/scrape.py                 # all portals side by side, polite 2 s delay, ~5 min – run in the background
 uv run scripts/amenities.py --refresh    # optional; Overpass is often busy – it retries, resumes and skips failures
 uv run scripts/build.py
 uv run pytest -q && uv run ruff check scripts tests && uv run ty check scripts tests
@@ -55,7 +55,7 @@ and commits whatever finished. Look for `::warning::` lines / annotations to see
 ## 3. Sanity-check before publishing
 
 - Scrape summary: every portal `0 errors` (or only 404s past the last page); offers per portal roughly as before
-  (Immowelt ~450, Kleinanzeigen ~250, ohne-makler ~15). A portal suddenly at 0 means its markup changed – fix the
+  (raw: Immowelt ~730, Kleinanzeigen ~740, ohne-makler ~11). A portal suddenly at 0 means its markup changed – fix the
   adapter in `scripts/hausfeed/sources/` and add a fixture test; don't publish a feed that marked everything gone
   (failed runs never mark offers gone, so a 0 is a parsing problem).
 - New builds and builder ads stay out (`core.is_new_build`); spot-check the newest offers on `offers.html`.

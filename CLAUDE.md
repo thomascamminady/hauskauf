@@ -53,6 +53,10 @@ from `private/` into tracked files, commit messages, issues or PR descriptions.
   and adding a synthetic fixture test. Never store street addresses or contact names; `clean_location` reduces
   locations to postcode + district. ImmoScout24 blocks automated access – don't try to get around it.
   Off-plan / unfinished new builds are dropped (`core.is_new_build`, config `exclude_new_build`).
+- **Homes that are offline:** hidden from all shortlist views by default (toggle above the ranking). The feed decides this
+  automatically; for homes it can't see (ImmoScout24, broker sites) set `"offline": "YYYY-MM-DD"` in `listings.json`.
+- **Kleinanzeigen paging:** the pager only links five pages, so the adapter computes pages from the result total. A crawl
+  with any failed page never marks offers gone. Deleted ads redirect to a category page.
 - **Photos:** offers carry the portal's photo URL (hotlinked, never copied). Shortlist homes get `image` by hand
   (Kleinanzeigen/broker `og:image`) or automatically at build time from the same home in the feed
   (`build.attach_tracking`, matching rules in `hausfeed/track.py`), which also adds status badges, new prices and "Also on" links.

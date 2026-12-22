@@ -176,7 +176,11 @@ const TYPE_LABEL = {flat: "Flat", house: "House", renovation: "Renovation", inve
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const typeColor = t => css("--" + (t === "investment" || t === "sold" ? "muted" : t));
 const SHORT = {};
-const shortlist = DATA.listings.filter(l => l.category === "shortlist" && DATA.model[l.id]);
+// Homes that are no longer online stay out of every view unless you ask for them.
+const isGone = l => l.now?.status === "gone", SHOW_GONE = !!store.get("show-gone", false);
+const modelled = DATA.listings.filter(l => l.category === "shortlist" && DATA.model[l.id]), goneHomes = modelled.filter(isGone);
+const shortlist = modelled.filter(l => SHOW_GONE || !isGone(l));
+function setShowGone(on) { store.set("show-gone", on); location.reload(); }
 shortlist.forEach(l => SHORT[l.id] = l.short || l.title);
 
 // ---------- weights & scores ----------
@@ -266,7 +270,8 @@ const askNow = l => newPrice(l) ?? l.asking;
 const day = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "short"});
 function statusBadge(l) {
   const n = l.now;
-  if (!n || n.status === "unknown") return "";
+  if (!n || n.status === "unknown") return `<span class="badge" title="Not found in the offer feed (often only on ImmoScout24, which can't be read automatically). Check the original listing.">Not checked since ${day(l.first_seen)}</span>`;
+  if (n.checked) return `<span class="badge off" title="The original listing was offline when checked">Offline · checked ${day(n.checked)}</span>`;
   const where = (n.sources || []).map(x => PORTALS[x] || x).join(" and ");
   if (n.status === "gone") return `<span class="badge off" title="No longer on ${esc(where)}, last seen ${day(n.last_seen)}. Matched by district, size and price, so check the original listing.">Probably gone · seen ${day(n.last_seen)}</span>`;
   const p = newPrice(l);
@@ -311,8 +316,9 @@ function renderRanking() {
   }).join("")}</tbody>`;
   t.querySelectorAll(".qbtn").forEach(b => b.onclick = () => { const id = b.dataset.id; OPEN.has(id) ? OPEN.delete(id) : OPEN.add(id); renderRanking(); });
   t.querySelectorAll("th.sortable").forEach(th => th.onclick = () => { const k = th.dataset.k; if (sortKey === k) sortDir *= -1; else { sortKey = k; sortDir = -1; } renderRanking(); });
-  const by = st => shortlist.filter(l => (l.now?.status || "unknown") === st).length, drops = shortlist.filter(newPrice).length;
-  $("#track-note").innerHTML = `Checked against the offer feed: <b>${by("listed")}</b> still listed${drops ? ` (${drops} with a new price)` : ""}, <b>${by("gone")}</b> probably gone. The other <b>${by("unknown")}</b> aren't in the feed, mostly because they're only on ImmoScout24, so check those by hand.`;
+  const by = st => modelled.filter(l => (l.now?.status || "unknown") === st).length, drops = modelled.filter(newPrice).length;
+  $("#track-note").innerHTML = `Checked against the offer feed: <b>${by("listed")}</b> still listed${drops ? ` (${drops} with a new price)` : ""}, <b>${by("gone")}</b> probably gone and ${SHOW_GONE ? "shown below" : "hidden"}. The other <b>${by("unknown")}</b> aren't in the feed, mostly because they're only on ImmoScout24, so check those by hand.${goneHomes.length ? ` <label class="check"><input type="checkbox" id="show-gone"${SHOW_GONE ? " checked" : ""}> Show homes that are gone</label>` : ""}`;
+  $("#show-gone")?.addEventListener("change", e => setShowGone(e.target.checked));
   const top = [...rs].sort((a, b) => b.c - a.c);
   const best$ = [...rs].sort((a, b) => b.m.vs_ref_20y - a.m.vs_ref_20y)[0], bestQ = [...rs].sort((a, b) => b.q - a.q)[0];
   $("#kpis").innerHTML = [[top[0].l.title, "Top with your weights"], [best$.l.title, "Best on money"], [bestQ.l.title, "Best on quality"], [String(shortlist.length), "Homes modelled"]]
@@ -404,7 +410,7 @@ function renderMap() {
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 18, attribution: "© OpenStreetMap contributors"}).addTo(map);
   const counts = {}; MARKERS = [];
   DATA.listings.forEach(l => {
-    if (l.lat == null) return;
+    if (l.lat == null || (!SHOW_GONE && isGone(l))) return;
     const n = counts[l.district] = (counts[l.district] || 0) + 1, a = n * 2.4, r = 0.0018 * Math.sqrt(n);
     const lat = l.lat + r * Math.sin(a), lon = l.lon + r * 1.5 * Math.cos(a);
     const short = l.category === "shortlist";
@@ -496,7 +502,7 @@ function renderCards() {
 
 // ---------- other tables ----------
 function renderOther() {
-  const sc = DATA.listings.filter(l => l.category === "screened");
+  const sc = DATA.listings.filter(l => l.category === "screened" && (SHOW_GONE || !isGone(l)));
   $("#screened-table").innerHTML = `<thead><tr><th>Home</th><th>District</th><th class="num">Asking</th><th class="num">m²</th><th class="num">€/m²</th><th>Bathrooms</th><th>Built</th><th>Why not</th></tr></thead><tbody>${sc.map(l => `<tr><td><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a> <span class="pill ${l.type}">${TYPE_LABEL[l.type]}</span> ${statusBadge(l)}</td><td>${esc(l.district)}</td><td class="num">${askCell(l)}</td><td class="num">${l.size_m2}</td><td class="num">${fmtE(l.asking / l.size_m2)}</td><td>${esc(l.baths)}</td><td>${esc(l.built)}</td><td>${esc(l.reason)}</td></tr>`).join("")}</tbody>`;
   const iv = DATA.listings.filter(l => l.category === "investment" || l.category === "sold");
   $("#invest-table").innerHTML = `<thead><tr><th>Home</th><th>District</th><th class="num">Asking</th><th class="num">m²</th><th>Verdict</th></tr></thead><tbody>${iv.map(l => `<tr><td><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a> <span class="pill ${l.category}">${TYPE_LABEL[l.category]}</span></td><td>${esc(l.district)}</td><td class="num">${fmtK(l.asking)}</td><td class="num">${l.size_m2}</td><td>${esc(l.reason)}</td></tr>`).join("")}</tbody>`;
@@ -747,7 +753,9 @@ function setupNav() {
 }
 // Links into a folded section (e.g. #criteria) unfold it first.
 function openTarget() {
-  const id = decodeURIComponent(location.hash.slice(1).split("?")[0]), el = id && document.getElementById(id);
+  const id = decodeURIComponent(location.hash.slice(1).split("?")[0]);
+  if (!SHOW_GONE && goneHomes.some(l => "d-" + l.id === id)) return setShowGone(true); // a link to a hidden home shows it
+  const el = id && document.getElementById(id);
   const d = el && (el.tagName === "DETAILS" ? el : el.closest("details"));
   if (d && !d.open) { d.open = true; requestAnimationFrame(() => el.scrollIntoView()); }
 }

@@ -25,6 +25,7 @@ BASE = "https://www.kleinanzeigen.de"
 PLACES = {"bonn": 1038, "wachtberg": 1661}
 CATEGORIES: dict[Kind, tuple[str, int]] = {"flat": ("wohnung-kaufen", 196), "house": ("haus-kaufen", 208)}
 MAX_PAGES = 40
+PER_PAGE = 25
 
 
 def search_url(kind: Kind, place: str, page: int = 1) -> str:
@@ -89,7 +90,14 @@ class Kleinanzeigen:
                 )
             )
         n = _page_of(url)
-        if tree.css("article[data-adid]") and n < MAX_PAGES:
+        # The pager only links the first five pages, so page numbers come from the total ("1 - 25 von 331").
+        total = re.search(r"\d+\s*-\s*\d+ von ([\d.]+)", html)
+        if total and n == 1:
+            last = min(MAX_PAGES, -(-int(total.group(1).replace(".", "")) // PER_PAGE))
+            place = re.search(r"/s-[^/]+/([^/]+)/", url)
+            if place and place.group(1) in PLACES:
+                page.follow.extend(search_url(kind, place.group(1), i) for i in range(2, last + 1))
+        elif not total and tree.css("article[data-adid]") and n < MAX_PAGES:
             nxt = tree.css_first(f'a[href*="/seite:{n + 1}/"]')
             if nxt is not None:
                 page.follow.append(urljoin(BASE, nxt.attributes.get("href") or ""))

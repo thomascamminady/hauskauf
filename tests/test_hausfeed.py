@@ -494,3 +494,21 @@ def test_ads_online_together_are_not_reposts_but_shared_ancestor_merges_them() -
     x, y = replace(_offer("x", 500000, size=120.4), title="other title"), _offer("y", 500000, size=120.6)
     _run(feed, "2026-11-20", x, y)
     assert feed["offers"]["kleinanzeigen:x"]["same_as"] == ["kleinanzeigen:y"]
+
+
+def test_kleinanzeigen_reads_all_pages_from_total() -> None:
+    url = search_url("house", "bonn")
+    html = '<span>1 - 25 von 322 Ergebnissen</span><a href="/s-haus-kaufen/bonn/seite:2/c208l1038">2</a>'
+    follow = Kleinanzeigen().parse(html, url).follow
+    assert len(follow) == 12 and follow[-1] == search_url("house", "bonn", 13)
+    assert Kleinanzeigen().parse(html.replace("1 - 25", "26 - 50"), search_url("house", "bonn", 2)).follow == []
+
+
+def test_failed_page_marks_nothing_gone() -> None:
+    assert not CrawlResult("kleinanzeigen", [_offer("a", 500000)], 3, ["page x: ReadTimeout"]).ok
+
+
+def test_track_offline_flag_for_portals_outside_the_feed() -> None:
+    home = _home(offline="2026-12-22")
+    assert track.status(home, {}) == {"status": "gone", "checked": "2026-12-22", "keys": []}
+    assert track.status(home, {"a": _feed_offer()})["status"] == "listed"

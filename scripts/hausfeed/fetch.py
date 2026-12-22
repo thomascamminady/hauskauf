@@ -30,8 +30,8 @@ class CrawlResult:
 
     @property
     def ok(self) -> bool:
-        """Only a complete crawl whose seed pages all loaded may mark missing offers as gone."""
-        return self.complete and self.requests > 0 and not any(e.startswith("seed") for e in self.errors)
+        """Only a complete crawl without a single failed page may mark missing offers as gone."""
+        return self.complete and self.requests > 0 and not self.errors
 
 
 def http_getter(client: httpx.Client, delay: float) -> Getter:

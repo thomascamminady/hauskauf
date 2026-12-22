@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import sys
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -24,6 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from hausfeed import sources as portals
 from hausfeed import store
+from hausfeed.core import Source
 from hausfeed.fetch import HEADERS, CrawlResult, crawl, http_getter
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -59,17 +61,26 @@ def main(
     problems: list[str] = []
     with httpx.Client(headers=HEADERS, follow_redirects=True, timeout=httpx.Timeout(30, connect=10)) as client:
         get = http_getter(client, delay)
-        for src in portals.by_name(names):
+
+        def fetch(src: Source) -> CrawlResult:
             try:
-                res = crawl(src, get, max_requests=max_requests, budget_s=budget)
+                return crawl(src, get, max_requests=max_requests, budget_s=budget)
             except Exception as e:  # noqa: BLE001 – crawl() shouldn't raise, but never let one portal stop the run
-                res = CrawlResult(source=src.name, complete=False, errors=[f"seed crash: {type(e).__name__} {e}"])
+                return CrawlResult(source=src.name, complete=False, errors=[f"seed crash: {type(e).__name__} {e}"])
+
+        # Portals run side by side (each at its own polite pace); merging and saving happens here, one at a time.
+        chosen = portals.by_name(names)
+        pool = ThreadPoolExecutor(max_workers=max(1, len(chosen)))
+        for done in as_completed([pool.submit(fetch, src) for src in chosen]):
+            res = done.result()
             state = "ok" if res.ok else "INCOMPLETE (nothing marked gone)"
-            print(f"{src.name}: {len(res.offers)} offers from {res.requests} pages, {len(res.errors)} errors – {state}")
+            print(
+                f"{res.source}: {len(res.offers)} offers from {res.requests} pages, {len(res.errors)} errors – {state}"
+            )
             for e in res.errors[:3]:
                 print("   ", e)
             if not res.ok or not res.offers:
-                problems.append(f"{src.name}: {len(res.offers)} offers, {res.errors[:1]}")
+                problems.append(f"{res.source}: {len(res.offers)} offers, {res.errors[:1]}")
             stats = store.merge(data, [res], today, config)
             print(f"   merged: {stats}")
             if not dry_run:

@@ -62,6 +62,9 @@ def match(home: Record, offers: dict[str, Record], known: list[str] | None = Non
 def status(home: Record, offers: dict[str, Record], previous: Record | None = None) -> Record:
     """{"status": listed | gone | unknown, ...}. A "gone" result outlives the feed's own clean-up of old offers."""
     keys = match(home, offers, (previous or {}).get("keys"))
+    if home.get("offline") and not any(offers[k].get("active") for k in keys):
+        # Checked by hand on a portal the feed doesn't cover: "offline": "YYYY-MM-DD" in listings.json.
+        return {"status": "gone", "checked": home["offline"], "keys": keys}
     if not keys:
         return previous if previous and previous["status"] == "gone" else {"status": "unknown"}
     group = [offers[k] for k in keys]
