@@ -33,7 +33,7 @@ jobs:
       - name: Scrape portals
         timeout-minutes: 25 # 2 portals × 10 min budget each, saved after every portal
         continue-on-error: true
-        # Kleinanzeigen answers GitHub runners with 403, so it is refreshed locally on request (/refresh-data).
+        # Kleinanzeigen answers GitHub runners with 403, so a Mac does it daily (scripts/refresh_local.sh).
         run: uv run scripts/scrape.py --budget=600 --sources=immowelt,ohnemakler
       - name: Neighbourhood facts (on request, or on the 1st of the month)
         if: ${{ !cancelled() && (inputs.amenities || github.event_name == 'schedule') }}

@@ -10,7 +10,8 @@ the month) and refreshes neighbourhood facts on the 1st. Prefer triggering that 
 Action is failing or the user wants to watch it here.
 
 **Kleinanzeigen is blocked on GitHub** (403 for GitHub's servers since Nov 2026), so the Action only scrapes Immowelt
-and ohne-makler. The user decided Kleinanzeigen is refreshed **locally, on request** – whenever this skill runs, always
+and ohne-makler. The user's Mac refreshes Kleinanzeigen **daily at 07:30** (`scripts/refresh_local.sh`, launchd job
+`local.hauskauf-refresh`, log `~/Library/Logs/hauskauf-refresh.log`). Check that log first. When this skill runs, still
 do step 2b for Kleinanzeigen (`uv run scripts/scrape.py --sources=kleinanzeigen`), even if the Action is healthy. Don't
 try to get around the block (no proxies or disguised clients).
 
