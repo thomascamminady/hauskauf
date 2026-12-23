@@ -72,7 +72,7 @@
   "gone": "2026-12-21"
  },
  "mehlem-terraced": {
-  "status": "listed",
+  "status": "gone",
   "price": 489000,
   "price_since": "2026-11-15",
   "last_seen": "2026-12-22",
@@ -83,7 +83,8 @@
   "url": "https://www.immowelt.de/expose/b9f75599-98aa-455a-bcac-4f113f848744",
   "keys": [
    "immowelt:b9f75599-98aa-455a-bcac-4f113f848744"
-  ]
+  ],
+  "gone": "2026-12-23"
  },
  "heiderhof-terraced": {
   "status": "gone",
@@ -319,7 +320,7 @@
   "status": "listed",
   "price": 598000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "source": "immowelt",
   "sources": [
    "immowelt"
@@ -416,7 +417,7 @@
   "status": "listed",
   "price": 498000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "source": "immowelt",
   "sources": [
    "immowelt"
@@ -447,7 +448,7 @@
   "status": "listed",
   "price": 679000,
   "price_since": "2026-12-01",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "source": "immowelt",
   "sources": [
    "immowelt"
@@ -477,7 +478,7 @@
   "status": "listed",
   "price": 430000,
   "price_since": "2026-12-07",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "source": "immowelt",
   "sources": [
    "immowelt"
@@ -507,7 +508,7 @@
   "status": "listed",
   "price": 648000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "source": "immowelt",
   "sources": [
    "immowelt"
