@@ -542,5 +542,132 @@
   "keys": [
    "immowelt:837d1457-9f7a-4519-8f76-287b32c50229"
   ]
+ },
+ "kessenich-two-flats": {
+  "status": "listed",
+  "price": 699000,
+  "price_since": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "source": "sz",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
+  ],
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/bonn-2-wohnungen-vermieten-oder-selbst-einziehen-beides-ist-sofort-moeglich-provisionsfrei-fuer-kaeufer-GMM68B",
+  "keys": [
+   "immowelt:29746631-8cad-47f4-9f0f-375a462a8f40",
+   "kleinanzeigen:3261182657",
+   "sz:GMM68B",
+   "sz:GMSHFR"
+  ]
+ },
+ "lengsdorf-annex-house": {
+  "status": "listed",
+  "price": 659000,
+  "price_since": "2026-12-22",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegig-familienhaus-mit-besonderem-charm-terrasse-und-garten/3580969994-208-23718",
+  "keys": [
+   "kleinanzeigen:3580969994"
+  ]
+ },
+ "brueser-berg-185": {
+  "status": "listed",
+  "price": 539000,
+  "price_since": "2026-11-15",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/185-m-familienglueck-grosszuegiges-reihenhaus-mit-sonnigem-garten-sauna/3540555854-208-1051",
+  "keys": [
+   "kleinanzeigen:3540555854"
+  ]
+ },
+ "brueser-berg-courtyard": {
+  "status": "listed",
+  "price": 540000,
+  "price_since": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "source": "sz",
+  "sources": [
+   "ohnemakler",
+   "sz"
+  ],
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/einfamilienhaus-brueser-berg-GXL2XJ",
+  "keys": [
+   "immowelt:cdaaab9d-b4a9-4ee9-8d9a-b06c3bfb8987",
+   "ohnemakler:464198",
+   "sz:GXL2XJ"
+  ]
+ },
+ "pennenfeld-modernised": {
+  "status": "listed",
+  "price": 590000,
+  "price_since": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "source": "sz",
+  "sources": [
+   "kleinanzeigen",
+   "sz"
+  ],
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/umfangreich-modernisiertes-einfamilienhaus-gehobene-ausstattung-zentrale-lage-bonn-bad-godesberg-G74QYZ",
+  "keys": [
+   "immowelt:6b312b8c-f7f1-4e48-a9bb-7c70df527e6c",
+   "kleinanzeigen:2699005763",
+   "sz:G74QYZ"
+  ]
+ },
+ "muffendorf-1956-semi": {
+  "status": "listed",
+  "price": 495000,
+  "price_since": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "source": "sz",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
+  ],
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/siebengebirgsromantik-wunderschoene-dhh-3-schlafzimmer-herrlicher-ausblick-auf-das-siebengebirge-GXVN5C",
+  "keys": [
+   "immowelt:cc56694c-d114-460f-a80d-6d2c9e95f154",
+   "kleinanzeigen:3433849470",
+   "sz:GXVN5C"
+  ]
+ },
+ "muffendorf-1980-multigen": {
+  "status": "listed",
+  "price": 559000,
+  "price_since": "2026-12-09",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mehrgenerationenhaus-mit-einliegerwohnung-in-bonn-muffendorf/3512533114-208-23739",
+  "keys": [
+   "kleinanzeigen:3512533114"
+  ]
+ },
+ "lengsdorf-1905-terrace": {
+  "status": "listed",
+  "price": 409000,
+  "price_since": "2026-12-22",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/gepflegtes-reihenmittelhaus-mit-wintergarten-und-grosszuegigem-garten-in-bonn-lengsdorf/3552294538-208-1049",
+  "keys": [
+   "kleinanzeigen:3552294538"
+  ]
  }
 }

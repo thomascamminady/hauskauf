@@ -1942,25 +1942,81 @@
  },
  {
   "id": "ueckesdorf-1995",
-  "category": "screened",
+  "category": "shortlist",
   "type": "house",
-  "title": "End-of-terrace architect's house",
+  "title": "1995 end-of-terrace architect house",
   "district": "Ückesdorf",
-  "portal": "ImmoScout24",
-  "url": "https://www.immobilienscout24.de/expose/171703855",
+  "area_note": "Quiet, close to the woods",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/exklusives-familienhaus-in-bonn-ueckesdorf/3550180374-208-23728",
   "asking": 655000,
+  "extras": "Garage + parking space",
+  "broker_pct": 3.57,
+  "private_sale": false,
   "size_m2": 143,
+  "plot_m2": 220,
   "rooms": 6,
-  "baths": "2",
+  "bedrooms": 5,
+  "baths": "2 (one in the basement)",
   "built": "1995",
-  "reason": "Small 220 m² plot; priced above the shortlist.",
+  "heating": "Gas, underfloor heating",
+  "energy": "Class C (consumption)",
+  "service_charge": null,
+  "availability": "Not stated",
+  "highlights": [
+   "Best energy class of the houses here (C)",
+   "Five bedrooms and a 17 m² roof terrace",
+   "Extra 31 m² finished basement room",
+   "Well kept"
+  ],
+  "risks": [
+   "Small garden (about 50 m²)",
+   "Boiler may be the original; €20k assumed"
+  ],
+  "checks": [
+   "Boiler age",
+   "Condition of roof terrace and balconies"
+  ],
+  "verdict": "The soundest house of this group in a good area, but the price is high and the garden small.",
   "price_history": [],
   "first_seen": "2026-11-15",
-  "highlights": [],
-  "risks": [],
-  "checks": [],
   "lat": 50.6933,
-  "lon": 7.0679
+  "lon": 7.0679,
+  "short": "Ückesdorf 1995 house",
+  "features": {
+   "guests": {
+    "s": 4,
+    "why": "Five bedrooms; finished basement room next to a second bathroom"
+   },
+   "office": {
+    "s": 5,
+    "why": "6 rooms plus finished basement room"
+   },
+   "garden": {
+    "s": 3.5,
+    "why": "About 50 m² garden plus 17 m² roof terrace"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "Three floors"
+   },
+   "condition": {
+    "s": 4,
+    "why": "1995, well kept, class C, underfloor heating"
+   },
+   "quiet": {
+    "s": 4,
+    "why": "Ad describes a quiet setting close to nature"
+   },
+   "location": {
+    "s": 4,
+    "why": "Ückesdorf: next to the preferred areas"
+   },
+   "risk": {
+    "s": 4,
+    "why": "Solid 1995 building; boiler age open"
+   }
+  }
  },
  {
   "id": "ueckesdorf-1965",
@@ -2492,5 +2548,457 @@
     "why": "Full building project; large and uncertain budget"
    }
   }
+ },
+ {
+  "id": "kessenich-two-flats",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Semi-detached house with two vacant flats",
+  "district": "Kessenich",
+  "area_note": "",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/2-wohnungen-vermieten-oder-selbst-einziehen-beides-ist-sofort-moeglich-provisionsfrei-fuer-kaeufer-/3261182657-208-23696",
+  "asking": 699000,
+  "extras": "Single garage",
+  "broker_pct": 0,
+  "private_sale": false,
+  "size_m2": 137,
+  "plot_m2": 517,
+  "rooms": 7,
+  "bedrooms": "4 (2 per flat)",
+  "baths": "2 + small baths in basement and attic",
+  "built": "1963",
+  "heating": "Gas central (2004)",
+  "energy": "110 kWh/m²·yr (consumption, D)",
+  "service_charge": null,
+  "availability": "Immediately",
+  "highlights": [
+   "Two equal flats, both vacant: live in one, family or tenants in the other",
+   "No buyer commission",
+   "Roof insulated and re-covered in 2017",
+   "517 m² plot"
+  ],
+  "risks": [
+   "Gas boiler from 2004 will need replacing",
+   "Merging the flats costs extra; €40k assumed for that and the boiler",
+   "High price per m²"
+  ],
+  "checks": [
+   "Boiler and hot water",
+   "Can the flats be merged or extended?",
+   "Bathroom upstairs: age and condition",
+   "Energy certificate dates look swapped in the ad"
+  ],
+  "verdict": "Very good for long family visits and in good condition, but priced high.",
+  "price_history": [],
+  "first_seen": "2026-11-29",
+  "lat": 50.7123,
+  "lon": 7.1085,
+  "short": "Kessenich two-flat house",
+  "features": {
+   "guests": {
+    "s": 5,
+    "why": "Second complete flat with its own kitchen and bath"
+   },
+   "office": {
+    "s": 5,
+    "why": "7 rooms in two flats"
+   },
+   "garden": {
+    "s": 5,
+    "why": "517 m² plot, terrace and balcony"
+   },
+   "stepfree": {
+    "s": 4,
+    "why": "Ground-floor flat has everything on one level"
+   },
+   "condition": {
+    "s": 3.5,
+    "why": "1963; roof 2017, windows 1999–2002, gas boiler 2004, one bathroom 2010"
+   },
+   "quiet": {
+    "s": 3,
+    "why": "Street not described"
+   },
+   "location": {
+    "s": 3,
+    "why": "Kessenich: close to the city, not one of the preferred areas"
+   },
+   "risk": {
+    "s": 4,
+    "why": "Works are foreseeable: boiler, one bathroom, joining the flats"
+   }
+  }
+ },
+ {
+  "id": "lengsdorf-annex-house",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Family house with 2005 annex and winter garden",
+  "district": "Lengsdorf",
+  "area_note": "Bus stop close by; supermarket about 3 minutes on foot",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegig-familienhaus-mit-besonderem-charm-terrasse-und-garten/3580969994-208-23718",
+  "asking": 659000,
+  "extras": "Garage",
+  "broker_pct": 0,
+  "private_sale": true,
+  "size_m2": 154,
+  "plot_m2": 355,
+  "rooms": 7,
+  "bedrooms": 5,
+  "baths": "3",
+  "built": "1946, annex 2005",
+  "heating": "Gas + solar (2018)",
+  "energy": "Class D",
+  "service_charge": null,
+  "availability": "From February 2027",
+  "highlights": [
+   "Upper annex floor with two rooms, shower and small kitchen can become a separate guest unit",
+   "Heating from 2018 with solar support",
+   "No buyer commission; price negotiable"
+  ],
+  "risks": [
+   "Winding layout, connected through the winter garden",
+   "Garden on a slope",
+   "Priced well above the Lengsdorf average"
+  ],
+  "checks": [
+   "Old part from 1946: walls, damp, wiring",
+   "Building permit for annex and winter garden",
+   "Room for negotiation"
+  ],
+  "verdict": "Recent heating and good guest space; the layout decides it, so see it in person.",
+  "price_history": [],
+  "first_seen": "2026-12-22",
+  "lat": 50.7111,
+  "lon": 7.0695,
+  "short": "Lengsdorf annex house",
+  "features": {
+   "guests": {
+    "s": 4.5,
+    "why": "Upper annex floor with two rooms, shower and kitchen; needs one more door to be separate"
+   },
+   "office": {
+    "s": 5,
+    "why": "7 rooms plus a heated basement room"
+   },
+   "garden": {
+    "s": 4.5,
+    "why": "355 m² plot with terrace; garden on a slope"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "Two buildings over several floors"
+   },
+   "condition": {
+    "s": 4,
+    "why": "Annex 2005, heating 2018, old part insulated and re-roofed; class D"
+   },
+   "quiet": {
+    "s": 2.5,
+    "why": "Annex faces the street; bus stop close by"
+   },
+   "location": {
+    "s": 4,
+    "why": "Lengsdorf: fine"
+   },
+   "risk": {
+    "s": 3,
+    "why": "Old part from 1946; unusual layout may be harder to resell"
+   }
+  }
+ },
+ {
+  "id": "brueser-berg-185",
+  "category": "shortlist",
+  "type": "house",
+  "title": "185 m² terraced house with separate living area",
+  "district": "Brüser Berg",
+  "area_note": "Close to Hardtberg and Kottenforst",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/185-m-familienglueck-grosszuegiges-reihenhaus-mit-sonnigem-garten-sauna/3540555854-208-1051",
+  "asking": 539000,
+  "extras": "Two parking spaces with carport",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 185,
+  "plot_m2": 219,
+  "rooms": 6,
+  "bedrooms": 3,
+  "baths": "3",
+  "built": "1985",
+  "heating": "not stated",
+  "energy": "not stated",
+  "service_charge": null,
+  "availability": "Since October 2026",
+  "highlights": [
+   "185 m² for about €2,900 per m²",
+   "Separate living area for family stays",
+   "Three bathrooms, south-west garden, sauna",
+   "Price negotiable"
+  ],
+  "risks": [
+   "Ad gives neither energy class nor heating",
+   "€30k assumed for overdue works",
+   "Mid-terrace with a small plot"
+  ],
+  "checks": [
+   "Energy certificate, heating type and age",
+   "Is the separate living area permitted as such?",
+   "Roof and windows from 1985?"
+  ],
+  "verdict": "Most space for the money among the better houses; ask for the energy certificate first.",
+  "price_history": [],
+  "first_seen": "2026-11-15",
+  "lat": 50.6983,
+  "lon": 7.0549,
+  "short": "Brüser Berg 185 m² house",
+  "features": {
+   "guests": {
+    "s": 4.5,
+    "why": "Separate living area; three bathrooms"
+   },
+   "office": {
+    "s": 4,
+    "why": "6 rooms on 185 m²"
+   },
+   "garden": {
+    "s": 4,
+    "why": "South-west garden on a 219 m² plot, covered terrace"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "Terraced house over several floors"
+   },
+   "condition": {
+    "s": 3,
+    "why": "1985; heating and energy class not stated"
+   },
+   "quiet": {
+    "s": 4,
+    "why": "Ad describes a quiet, green setting"
+   },
+   "location": {
+    "s": 3,
+    "why": "Brüser Berg: not one of the preferred areas, but near the Kottenforst"
+   },
+   "risk": {
+    "s": 3,
+    "why": "Energy facts are missing from the ad"
+   }
+  }
+ },
+ {
+  "id": "brueser-berg-courtyard",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Courtyard house with everything on one level (private)",
+  "district": "Brüser Berg",
+  "area_note": "",
+  "portal": "ohne-makler.net",
+  "url": "https://www.ohne-makler.net/immobilie/464198/",
+  "asking": 540000,
+  "extras": "Double garage",
+  "broker_pct": 0,
+  "private_sale": true,
+  "size_m2": 124,
+  "plot_m2": 306,
+  "rooms": 4,
+  "bedrooms": "2 + small study",
+  "baths": "3 (one in the basement)",
+  "built": "c. 1989",
+  "heating": "Gas, underfloor heating",
+  "energy": "not stated",
+  "service_charge": null,
+  "availability": "By arrangement",
+  "highlights": [
+   "Bedrooms, two bathrooms and living room on one floor",
+   "Private sale, no broker fee",
+   "Finished basement with shower room, usable for guests"
+  ],
+  "risks": [
+   "Interior worn since 1989",
+   "Terrace and one basement wall need repair; €50k assumed"
+  ],
+  "checks": [
+   "Damp in the basement wall",
+   "Boiler age",
+   "Energy certificate",
+   "May the basement rooms be used for sleeping?"
+  ],
+  "verdict": "Rare one-level living without a broker fee; needs refreshing.",
+  "price_history": [],
+  "first_seen": "2026-11-15",
+  "lat": 50.6983,
+  "lon": 7.0549,
+  "short": "Brüser Berg courtyard house",
+  "features": {
+   "guests": {
+    "s": 3.5,
+    "why": "Basement guest room with its own shower room"
+   },
+   "office": {
+    "s": 3.5,
+    "why": "Small study plus basement rooms"
+   },
+   "garden": {
+    "s": 4,
+    "why": "Planted courtyard with terrace on a 306 m² plot"
+   },
+   "stepfree": {
+    "s": 4.5,
+    "why": "Whole living area on one floor; ad says barrier-free"
+   },
+   "condition": {
+    "s": 2.5,
+    "why": "c. 1989, worn inside; terrace and one basement wall need repair"
+   },
+   "quiet": {
+    "s": 4,
+    "why": "Ad says quiet"
+   },
+   "location": {
+    "s": 3,
+    "why": "Brüser Berg: not one of the preferred areas"
+   },
+   "risk": {
+    "s": 3,
+    "why": "Cause of the basement wall damage is unknown"
+   }
+  }
+ },
+ {
+  "id": "pennenfeld-modernised",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Detached 1955 house, extensively modernised",
+  "district": "Pennenfeld",
+  "area_note": "About 600 m to the centre of Bad Godesberg",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/umfangreich-modernisiertes-einfamilienhaus-gehobene-ausstattung-zentrale-lage-bonn-bad-godesberg/2699005763-208-23742",
+  "asking": 590000,
+  "extras": "Garage",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 120,
+  "plot_m2": 330,
+  "rooms": 5,
+  "bedrooms": 3,
+  "baths": "1 + guest WC",
+  "built": "1955 (modernised from 2002, last 2015)",
+  "heating": "Oil central (about 12 years old)",
+  "energy": "158 kWh/m²·yr (demand, E)",
+  "service_charge": null,
+  "availability": "By arrangement",
+  "highlights": [
+   "Detached; walls and roof insulated, wiring and pipes renewed",
+   "Modern bathroom and kitchen",
+   "Close to the centre of Bad Godesberg"
+  ],
+  "risks": [
+   "Oil heating; €25k assumed towards replacing it",
+   "Only one bathroom",
+   "High price per m²"
+  ],
+  "checks": [
+   "Replacement options for the oil heating",
+   "Year of each modernisation step",
+   "Traffic noise"
+  ],
+  "verdict": "Little to do except the heating, but only one bathroom and not much space for the price.",
+  "price_history": [],
+  "first_seen": "2026-12-22",
+  "lat": 50.6751,
+  "lon": 7.1674,
+  "short": "Pennenfeld modernised house",
+  "features": {
+   "guests": {
+    "s": 2.5,
+    "why": "One bathroom plus guest WC; finished attic is not living space"
+   },
+   "office": {
+    "s": 3.5,
+    "why": "5 rooms, 3 bedrooms"
+   },
+   "garden": {
+    "s": 5,
+    "why": "330 m² plot with garden, terrace and two balconies"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "House over several floors"
+   },
+   "condition": {
+    "s": 4,
+    "why": "Insulated, wiring, pipes, windows and bathroom renewed; oil heating, class E"
+   },
+   "quiet": {
+    "s": 3,
+    "why": "Central; street not described"
+   },
+   "location": {
+    "s": 3,
+    "why": "Pennenfeld, near central Bad Godesberg"
+   },
+   "risk": {
+    "s": 3.5,
+    "why": "Oil heating has to be replaced at some point"
+   }
+  }
+ },
+ {
+  "id": "muffendorf-1956-semi",
+  "category": "screened",
+  "type": "house",
+  "title": "1956 semi-detached house with Siebengebirge view",
+  "district": "Muffendorf",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/siebengebirgsromantik-wunderschoene-dhh-3-schlafzimmer-herrlicher-ausblick-auf-das-siebengebirge/3433849470-208-23739",
+  "asking": 495000,
+  "size_m2": 111,
+  "plot_m2": 351,
+  "rooms": 5,
+  "reason": "Oil heating and 290 kWh/m²·yr: energy renovation due despite \"ready to move in\".",
+  "first_seen": "2026-12-11",
+  "lat": 50.6704,
+  "lon": 7.1603,
+  "price_history": []
+ },
+ {
+  "id": "muffendorf-1980-multigen",
+  "category": "screened",
+  "type": "house",
+  "title": "1980 house with separate flat",
+  "district": "Muffendorf",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mehrgenerationenhaus-mit-einliegerwohnung-in-bonn-muffendorf/3512533114-208-23739",
+  "asking": 559000,
+  "size_m2": 193,
+  "plot_m2": 359,
+  "rooms": 6,
+  "reason": "Ad says it needs renovation; class F, last modernised 1998. Great layout for guests.",
+  "first_seen": "2026-12-09",
+  "lat": 50.6704,
+  "lon": 7.1603,
+  "price_history": []
+ },
+ {
+  "id": "lengsdorf-1905-terrace",
+  "category": "screened",
+  "type": "house",
+  "title": "1905 terraced house with winter garden",
+  "district": "Lengsdorf",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/gepflegtes-reihenmittelhaus-mit-wintergarten-und-grosszuegigem-garten-in-bonn-lengsdorf/3552294538-208-1049",
+  "asking": 409000,
+  "size_m2": 144,
+  "plot_m2": 404,
+  "rooms": 5,
+  "reason": "Ad warns that some extensions probably have no building permit; right to use the garage unclear.",
+  "first_seen": "2026-12-22",
+  "lat": 50.7111,
+  "lon": 7.0695,
+  "price_history": []
  }
 ]
