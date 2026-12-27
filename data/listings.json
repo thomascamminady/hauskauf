@@ -3000,5 +3000,709 @@
   "lat": 50.7111,
   "lon": 7.0695,
   "price_history": []
+ },
+ {
+  "id": "wachtberg-split-level",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Modernised split-level semi (private)",
+  "district": "Wachtberg",
+  "area_note": "About 2 km to Mehlem; doctors, school and bakery on foot",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/modernisiertes-haus-in-wachtberg/3598625579-208-1662",
+  "asking": 470000,
+  "extras": null,
+  "broker_pct": 0,
+  "private_sale": true,
+  "size_m2": 135,
+  "plot_m2": 218,
+  "rooms": 5,
+  "bedrooms": "2 + office and child's room",
+  "baths": "3",
+  "built": "1979",
+  "heating": "Gas (2013)",
+  "energy": "Class D",
+  "service_charge": null,
+  "availability": "From July 2027",
+  "highlights": [
+   "Three bathrooms, one completely new in 2026",
+   "No broker fee",
+   "Terrace 2023, guest bathroom 2024, office 2025; fibre connection"
+  ],
+  "risks": [
+   "Small 218 m² plot",
+   "Split levels mean stairs everywhere",
+   "Only free from July 2027"
+  ],
+  "checks": [
+   "Energy certificate",
+   "Windows, roof and wiring: age?",
+   "Floor plan: which rooms suit guests?"
+  ],
+  "verdict": "Best on money among the houses in good condition; small garden.",
+  "price_history": [],
+  "first_seen": "2026-12-16",
+  "lat": 50.64,
+  "lon": 7.135,
+  "short": "Wachtberg split-level",
+  "features": {
+   "guests": {
+    "s": 3.5,
+    "why": "Three bathrooms including a guest bathroom; 5 rooms"
+   },
+   "office": {
+    "s": 4,
+    "why": "Renovated office plus further rooms"
+   },
+   "garden": {
+    "s": 3.5,
+    "why": "218 m² plot with a large terrace"
+   },
+   "stepfree": {
+    "s": 1.5,
+    "why": "Split-level layout with stairs between areas"
+   },
+   "condition": {
+    "s": 4,
+    "why": "1979, regularly renovated; gas 2013, class D"
+   },
+   "quiet": {
+    "s": 3,
+    "why": "Street not described"
+   },
+   "location": {
+    "s": 2.5,
+    "why": "Wachtberg: a bit further out, still nice"
+   },
+   "risk": {
+    "s": 4,
+    "why": "Recent works are listed; roof and windows not mentioned"
+   }
+  }
+ },
+ {
+  "id": "pech-kottenforst",
+  "category": "shortlist",
+  "type": "house",
+  "title": "House in a cul-de-sac by the Kottenforst",
+  "district": "Wachtberg-Pech",
+  "area_note": "Cul-de-sac directly at the Kottenforst",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/efh-in-ruhiger-lage-in-wachtberg-pech/3513878875-208-1662",
+  "asking": 479000,
+  "extras": "1–2 parking spaces",
+  "broker_pct": 0,
+  "private_sale": false,
+  "size_m2": 124,
+  "plot_m2": 400,
+  "rooms": 4,
+  "bedrooms": "2 + garden-level room",
+  "baths": "2 (one is a guest bathroom)",
+  "built": "1985",
+  "heating": "Oil central",
+  "energy": "Class E",
+  "service_charge": null,
+  "availability": "Immediately",
+  "highlights": [
+   "Directly at the Kottenforst, view into the woods",
+   "Ready to move in",
+   "No buyer commission",
+   "Large garden-level room for guests or work"
+  ],
+  "risks": [
+   "Oil heating; €25k assumed towards replacing it",
+   "Ad itself recommends it for two to three people"
+  ],
+  "checks": [
+   "Age of the oil boiler and replacement options",
+   "May the garden-level room be used for sleeping?",
+   "What the guest bathroom contains"
+  ],
+  "verdict": "The setting we were looking for at a fair price; the oil heating is the main cost ahead.",
+  "price_history": [],
+  "first_seen": "2026-11-15",
+  "lat": 50.64,
+  "lon": 7.135,
+  "short": "Pech house by the forest",
+  "features": {
+   "guests": {
+    "s": 3.5,
+    "why": "Large garden-level room with its own garden access; guest bathroom on the ground floor"
+   },
+   "office": {
+    "s": 3.5,
+    "why": "Garden-level room can be office or guest room"
+   },
+   "garden": {
+    "s": 5,
+    "why": "400 m² plot with garden, balcony and forest view"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "Three levels on a slope"
+   },
+   "condition": {
+    "s": 3.5,
+    "why": "1985, modern and well kept; oil heating, class E"
+   },
+   "quiet": {
+    "s": 5,
+    "why": "Cul-de-sac at the edge of the forest"
+   },
+   "location": {
+    "s": 3.5,
+    "why": "Pech: Wachtberg, but directly at the Kottenforst"
+   },
+   "risk": {
+    "s": 3.5,
+    "why": "Oil heating has to be replaced at some point"
+   }
+  }
+ },
+ {
+  "id": "villip-two-family",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Two-family house with two equal flats",
+  "district": "Wachtberg-Villip",
+  "area_note": "",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-ruhiges-zwei-oder-einfamilienhaus-bezugsfrei-ab-01-02-2027-/3532842768-208-1662",
+  "asking": 445000,
+  "extras": null,
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 192,
+  "plot_m2": 325,
+  "rooms": 5,
+  "bedrooms": "3",
+  "baths": "2 + WC",
+  "built": "1980",
+  "heating": "Gas",
+  "energy": "121 kWh/m²·yr (consumption, D)",
+  "service_charge": null,
+  "availability": "From 1 February 2027",
+  "highlights": [
+   "Two full flats of about 96 m² each",
+   "Ground-floor flat with terrace and garden",
+   "About €2,300 per m²"
+  ],
+  "risks": [
+   "Boiler age and renovations not stated; €40k assumed",
+   "More space than needed, more to heat and maintain"
+  ],
+  "checks": [
+   "Boiler, windows and roof: age?",
+   "Vacancy date fixed in the contract",
+   "Bathrooms: condition",
+   "Detached or semi-detached? The ad says both"
+  ],
+  "verdict": "Best for long family stays at this price; condition decides it.",
+  "price_history": [],
+  "first_seen": "2026-11-15",
+  "lat": 50.64,
+  "lon": 7.135,
+  "short": "Villip two-family house",
+  "features": {
+   "guests": {
+    "s": 5,
+    "why": "Second complete flat with its own kitchen and bath"
+   },
+   "office": {
+    "s": 5,
+    "why": "Two flats plus a finished basement room"
+   },
+   "garden": {
+    "s": 4.5,
+    "why": "Terrace and garden on a 325 m² plot, loggia upstairs"
+   },
+   "stepfree": {
+    "s": 4,
+    "why": "Ground-floor flat has everything on one level"
+   },
+   "condition": {
+    "s": 3,
+    "why": "1980, class D; no renovations mentioned"
+   },
+   "quiet": {
+    "s": 3.5,
+    "why": "Ad title says quiet"
+   },
+   "location": {
+    "s": 2.5,
+    "why": "Wachtberg: a bit further out, still nice"
+   },
+   "risk": {
+    "s": 3,
+    "why": "Renovation state not described"
+   }
+  }
+ },
+ {
+  "id": "niederbachem-renovated",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Fully renovated end-of-terrace house (2026)",
+  "district": "Wachtberg-Niederbachem",
+  "area_note": "",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/kernsaniertes-einfamilienhaus-mit-6-zimmern-in-niederbachem/3424425708-208-1662",
+  "asking": 649000,
+  "extras": "2 parking spaces",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 143,
+  "plot_m2": 401,
+  "rooms": 6,
+  "bedrooms": "not stated",
+  "baths": "2 + guest WC",
+  "built": "1966 (gutted and renovated 2026)",
+  "heating": "Heat pump + solar panels",
+  "energy": "39 kWh/m²·yr (demand, A)",
+  "service_charge": null,
+  "availability": "Not stated",
+  "highlights": [
+   "Everything renewed in 2026; energy class A",
+   "Heat pump and solar panels: low running costs",
+   "Six rooms, two bathrooms"
+  ],
+  "risks": [
+   "High price per m² for Wachtberg",
+   "Living space on two levels of a slope, lower level partly in the hillside",
+   "Quality of a renovation for resale"
+  ],
+  "checks": [
+   "Invoices, permits and warranties for the renovation",
+   "Surveyor before signing",
+   "Daylight in the lower level"
+  ],
+  "verdict": "Closest to a new house: nothing to do, low running costs, but you pay for it.",
+  "price_history": [],
+  "first_seen": "2026-11-29",
+  "lat": 50.64,
+  "lon": 7.135,
+  "short": "Niederbachem renovated house",
+  "features": {
+   "guests": {
+    "s": 4,
+    "why": "6 rooms, two bathrooms and a guest WC"
+   },
+   "office": {
+    "s": 5,
+    "why": "6 rooms"
+   },
+   "garden": {
+    "s": 4.5,
+    "why": "401 m² plot"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "Two levels on a slope"
+   },
+   "condition": {
+    "s": 5,
+    "why": "Gutted and renovated in 2026; heat pump, class A"
+   },
+   "quiet": {
+    "s": 3,
+    "why": "Street not described"
+   },
+   "location": {
+    "s": 3,
+    "why": "Niederbachem: next to Mehlem"
+   },
+   "risk": {
+    "s": 3.5,
+    "why": "Renovated for sale: check workmanship and warranties"
+   }
+  }
+ },
+ {
+  "id": "niederbachem-1992",
+  "category": "shortlist",
+  "type": "house",
+  "title": "1992 semi-detached house at the Rodderberg",
+  "district": "Wachtberg-Niederbachem",
+  "area_note": "At the foot of the Rodderberg",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/geraeumiges-zuhause-am-fusse-des-rodderberges/3539118483-208-1662",
+  "asking": 570000,
+  "extras": "Garage",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 155,
+  "plot_m2": 410,
+  "rooms": 4,
+  "bedrooms": "not stated",
+  "baths": "1 + guest WC",
+  "built": "1992",
+  "heating": "Gas (2020)",
+  "energy": "131 kWh/m²·yr (demand, E)",
+  "service_charge": null,
+  "availability": "Not stated",
+  "highlights": [
+   "Gas heating from 2020",
+   "155 m² plus about 100 m² of usable space",
+   "Fireplace, terrace, fitted kitchen"
+  ],
+  "risks": [
+   "Only one bathroom",
+   "Only four rooms on 155 m²"
+  ],
+  "checks": [
+   "Could a room be divided and a second bathroom added?",
+   "Roof and windows from 1992"
+  ],
+  "verdict": "Solid and well placed, but only four rooms and one bathroom.",
+  "price_history": [],
+  "first_seen": "2026-11-15",
+  "lat": 50.64,
+  "lon": 7.135,
+  "short": "Niederbachem 1992 house",
+  "features": {
+   "guests": {
+    "s": 2.5,
+    "why": "One bathroom plus guest WC"
+   },
+   "office": {
+    "s": 3,
+    "why": "Four rooms: office or guest room, hardly both"
+   },
+   "garden": {
+    "s": 5,
+    "why": "410 m² plot with terrace"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "Two storeys"
+   },
+   "condition": {
+    "s": 4,
+    "why": "1992, gas 2020; class E"
+   },
+   "quiet": {
+    "s": 3.5,
+    "why": "Established residential area"
+   },
+   "location": {
+    "s": 3,
+    "why": "Niederbachem: next to Mehlem"
+   },
+   "risk": {
+    "s": 4,
+    "why": "No major works mentioned"
+   }
+  }
+ },
+ {
+  "id": "wachtberg-three-units",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Multi-generation house with up to three units",
+  "district": "Wachtberg",
+  "area_note": "",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/reduziert-grosszuegiges-mehrgenerationenhaus-in-wachtberg-3-wohneinheiten-garten-5-stellplaetze/3581281475-208-1662",
+  "asking": 599000,
+  "extras": "Garage + 3 parking spaces",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 200,
+  "plot_m2": 648,
+  "rooms": 9,
+  "bedrooms": 8,
+  "baths": "3",
+  "built": "1961 (energy renovation 2013)",
+  "heating": "Gas condensing + solar thermal",
+  "energy": "134 kWh/m²·yr (demand, E)",
+  "service_charge": null,
+  "availability": "By arrangement",
+  "highlights": [
+   "Two mirrored halves, each with garden access",
+   "Facade and heating renewed in 2013",
+   "Third unit partly finished in the basement",
+   "Price already reduced"
+  ],
+  "risks": [
+   "Far more space than needed",
+   "Only one of the bathrooms was fully renewed"
+  ],
+  "checks": [
+   "Is the basement unit permitted?",
+   "Price history and reason for selling"
+  ],
+  "verdict": "Great for several generations, too big for two people plus guests.",
+  "price_history": [],
+  "first_seen": "2026-11-29",
+  "lat": 50.64,
+  "lon": 7.135,
+  "short": "Wachtberg 3-unit house",
+  "features": {
+   "guests": {
+    "s": 5,
+    "why": "Two separate halves, each with its own kitchen and bath"
+   },
+   "office": {
+    "s": 5,
+    "why": "9 rooms"
+   },
+   "garden": {
+    "s": 5,
+    "why": "648 m² plot"
+   },
+   "stepfree": {
+    "s": 3,
+    "why": "Living rooms at ground level, bedrooms partly upstairs"
+   },
+   "condition": {
+    "s": 3.5,
+    "why": "1961; facade and gas heating renewed 2013, class E"
+   },
+   "quiet": {
+    "s": 3,
+    "why": "Street not described"
+   },
+   "location": {
+    "s": 2.5,
+    "why": "Wachtberg: a bit further out, still nice"
+   },
+   "risk": {
+    "s": 3,
+    "why": "Basement unit only partly finished; permit unclear"
+   }
+  }
+ },
+ {
+  "id": "wachtberg-heat-pump",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Renovated detached house on a 927 m² plot",
+  "district": "Wachtberg",
+  "area_note": "",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/einfamilienhaus-auf-927-m-grundstueck-modernisiert-energieeffizient-und-familienfreundlich/3329842789-208-1662",
+  "asking": 629000,
+  "extras": null,
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 189,
+  "plot_m2": 927,
+  "rooms": 6,
+  "bedrooms": "3 on the first floor",
+  "baths": "2 + guest WC",
+  "built": "1958 (extensively renovated)",
+  "heating": "Air-source heat pump",
+  "energy": "not stated",
+  "service_charge": null,
+  "availability": "By arrangement",
+  "highlights": [
+   "Heat pump, new external insulation and new windows",
+   "927 m² garden",
+   "Extra finished attic and basement space"
+  ],
+  "risks": [
+   "Energy figure missing despite the \"energy-efficient\" title",
+   "More space than needed"
+  ],
+  "checks": [
+   "Energy certificate",
+   "Year of insulation, windows and heat pump",
+   "Electricity use of the heat pump"
+  ],
+  "verdict": "The big-garden alternative to the old Niederbachem house, already renovated.",
+  "price_history": [],
+  "first_seen": "2026-11-15",
+  "lat": 50.64,
+  "lon": 7.135,
+  "short": "Wachtberg heat-pump house",
+  "features": {
+   "guests": {
+    "s": 4,
+    "why": "6 rooms, two bathrooms, finished attic"
+   },
+   "office": {
+    "s": 5,
+    "why": "6 rooms plus finished attic"
+   },
+   "garden": {
+    "s": 5,
+    "why": "927 m² plot"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "House over several floors"
+   },
+   "condition": {
+    "s": 4.5,
+    "why": "Renovated: insulation, windows, heat pump"
+   },
+   "quiet": {
+    "s": 3.5,
+    "why": "Ad describes an idyllic setting"
+   },
+   "location": {
+    "s": 2.5,
+    "why": "Wachtberg: a bit further out, still nice"
+   },
+   "risk": {
+    "s": 3.5,
+    "why": "Energy certificate missing from the ad"
+   }
+  }
+ },
+ {
+  "id": "wachtberg-2009-semi",
+  "category": "shortlist",
+  "type": "house",
+  "title": "2009 semi-detached house (private)",
+  "district": "Wachtberg",
+  "area_note": "Schools, shops and doctors on foot",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-in-wachtberg/3456343440-208-1662",
+  "asking": 590000,
+  "extras": null,
+  "broker_pct": 0,
+  "private_sale": true,
+  "size_m2": 150,
+  "plot_m2": 294,
+  "rooms": 5,
+  "bedrooms": 4,
+  "baths": "1",
+  "built": "2009",
+  "heating": "not stated",
+  "energy": "Certificate exists, figure not stated",
+  "service_charge": null,
+  "availability": "Not stated",
+  "highlights": [
+   "Youngest of the houses apart from full renovations",
+   "No broker fee; price negotiable"
+  ],
+  "risks": [
+   "Only one bathroom",
+   "Ad has almost no details"
+  ],
+  "checks": [
+   "Heating type and energy class",
+   "Floor plan and room for a second bathroom"
+  ],
+  "verdict": "Little to repair, but one bathroom; ask for details first.",
+  "price_history": [],
+  "first_seen": "2026-11-15",
+  "lat": 50.64,
+  "lon": 7.135,
+  "short": "Wachtberg 2009 semi",
+  "features": {
+   "guests": {
+    "s": 2.5,
+    "why": "One bathroom for everyone"
+   },
+   "office": {
+    "s": 4,
+    "why": "5 rooms, 4 bedrooms"
+   },
+   "garden": {
+    "s": 4,
+    "why": "294 m² plot"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "Two storeys"
+   },
+   "condition": {
+    "s": 4.5,
+    "why": "Built 2009"
+   },
+   "quiet": {
+    "s": 3,
+    "why": "Street not described"
+   },
+   "location": {
+    "s": 2.5,
+    "why": "Wachtberg: a bit further out, still nice"
+   },
+   "risk": {
+    "s": 4,
+    "why": "Young building; few details in the ad"
+   }
+  }
+ },
+ {
+  "id": "kuerrighoven-two-family",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Two-family house with sauna house by the stream",
+  "district": "Wachtberg-Kürrighoven",
+  "area_note": "By a stream",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-gepflegtes-zweifamilienhaus-mit-garage-und-saunahaus-am-bach-in-wachtberg-kuerrighoven/3522695557-208-1662",
+  "asking": 469000,
+  "extras": "Garage + 2 parking spaces",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 183,
+  "plot_m2": 491,
+  "rooms": 5,
+  "bedrooms": "2 + flat upstairs",
+  "baths": "2 + guest WC",
+  "built": "1982 (modernised 2010)",
+  "heating": "Oil condensing (2010)",
+  "energy": "155 kWh/m²·yr (demand, E)",
+  "service_charge": null,
+  "availability": "Lower flat vacant; upper flat free after 28 February 2027",
+  "highlights": [
+   "Main flat of 107 m² plus separate 76 m² flat",
+   "Facade insulated and bathrooms renewed in 2010",
+   "Garden with sauna house"
+  ],
+  "risks": [
+   "By a stream: flood and heavy-rain risk",
+   "Oil heating and windows from 1982; €40k assumed",
+   "Upper flat still let until the end of February 2027"
+  ],
+  "checks": [
+   "Flood and heavy-rain maps; damage in 2021?",
+   "Tenant's notice in writing",
+   "Insurance against natural hazards"
+  ],
+  "verdict": "Good layout for family visits; check the stream first.",
+  "price_history": [],
+  "first_seen": "2026-11-15",
+  "lat": 50.64,
+  "lon": 7.135,
+  "short": "Kürrighoven two-family house",
+  "features": {
+   "guests": {
+    "s": 5,
+    "why": "Separate 76 m² flat with its own entrance, kitchen and bath"
+   },
+   "office": {
+    "s": 4,
+    "why": "Spare rooms in the second flat"
+   },
+   "garden": {
+    "s": 5,
+    "why": "491 m² plot with sauna house"
+   },
+   "stepfree": {
+    "s": 2.5,
+    "why": "Ground floor with living room and WC; bedrooms one level down"
+   },
+   "condition": {
+    "s": 3.5,
+    "why": "1982, modernised 2010; oil heating, class E"
+   },
+   "quiet": {
+    "s": 4,
+    "why": "Small village setting by a stream"
+   },
+   "location": {
+    "s": 2,
+    "why": "Kürrighoven: a small village, further out"
+   },
+   "risk": {
+    "s": 2.5,
+    "why": "Stream next to the plot; oil heating; tenant until February 2027"
+   }
+  }
  }
 ]

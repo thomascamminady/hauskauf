@@ -669,5 +669,139 @@
   "keys": [
    "kleinanzeigen:3552294538"
   ]
+ },
+ "wachtberg-split-level": {
+  "status": "listed",
+  "price": 470000,
+  "price_since": "2026-12-16",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/modernisiertes-haus-in-wachtberg/3598625579-208-1662",
+  "keys": [
+   "kleinanzeigen:3598625579"
+  ]
+ },
+ "pech-kottenforst": {
+  "status": "listed",
+  "price": 479000,
+  "price_since": "2026-11-15",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/efh-in-ruhiger-lage-in-wachtberg-pech/3513878875-208-1662",
+  "keys": [
+   "kleinanzeigen:3513878875"
+  ]
+ },
+ "villip-two-family": {
+  "status": "listed",
+  "price": 445000,
+  "price_since": "2026-11-15",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-ruhiges-zwei-oder-einfamilienhaus-bezugsfrei-ab-01-02-2027-/3532842768-208-1662",
+  "keys": [
+   "kleinanzeigen:3532842768"
+  ]
+ },
+ "niederbachem-renovated": {
+  "status": "listed",
+  "price": 649000,
+  "price_since": "2026-11-29",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/kernsaniertes-einfamilienhaus-mit-6-zimmern-in-niederbachem/3424425708-208-1662",
+  "keys": [
+   "kleinanzeigen:3424425708"
+  ]
+ },
+ "niederbachem-1992": {
+  "status": "listed",
+  "price": 570000,
+  "price_since": "2026-11-29",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/geraeumiges-zuhause-am-fusse-des-rodderberges/3539118483-208-1662",
+  "keys": [
+   "kleinanzeigen:3539118483"
+  ]
+ },
+ "wachtberg-three-units": {
+  "status": "listed",
+  "price": 599000,
+  "price_since": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "source": "sz",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
+  ],
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/reduziert-grosszuegiges-mehrgenerationenhaus-in-wachtberg-3-wohneinheiten-garten-5-stellplaetze-H8W33H",
+  "keys": [
+   "immowelt:42893506-c627-457f-bfa7-9d3b21846379",
+   "kleinanzeigen:3581281475",
+   "sz:H8W33H"
+  ]
+ },
+ "wachtberg-heat-pump": {
+  "status": "listed",
+  "price": 629000,
+  "price_since": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "source": "sz",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
+  ],
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/einfamilienhaus-auf-927-m2-grundstueck-modernisiert-energieeffizient-und-familienfreundlich-GR8LMK",
+  "keys": [
+   "immowelt:4b782dee-0e1f-4dc9-bca9-f7020a976bbb",
+   "kleinanzeigen:3329842789",
+   "sz:GR8LMK"
+  ]
+ },
+ "wachtberg-2009-semi": {
+  "status": "listed",
+  "price": 590000,
+  "price_since": "2026-11-15",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/doppelhaushaelfte-in-wachtberg/3456343440-208-1662",
+  "keys": [
+   "kleinanzeigen:3456343440"
+  ]
+ },
+ "kuerrighoven-two-family": {
+  "status": "listed",
+  "price": 469000,
+  "price_since": "2026-11-15",
+  "last_seen": "2026-12-27",
+  "source": "kleinanzeigen",
+  "sources": [
+   "kleinanzeigen"
+  ],
+  "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-gepflegtes-zweifamilienhaus-mit-garage-und-saunahaus-am-bach-in-wachtberg-kuerrighoven/3522695557-208-1662",
+  "keys": [
+   "kleinanzeigen:3522695557"
+  ]
  }
 }

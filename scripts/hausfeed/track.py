@@ -4,6 +4,7 @@ The hand-picked homes mostly link to ImmoScout24, which can't be fetched, but ma
 A feed offer counts as the same home when kind, living area (±1 m²) and rooms (±1) fit and it either
 - is in the same district with an asking price within 3 % of one the home is known to have had, or
 - is in the district's postcode with exactly such a price (portals disagree about district names).
+While the linked ad is online, other live ads on the same portal are different homes.
 Matches are likely, not certain, and a home that's offline here may still be on ImmoScout24.
 """
 
@@ -43,8 +44,12 @@ def match(home: Record, offers: dict[str, Record], known: list[str] | None = Non
     """Feed keys of the same home, including re-posts under a new id. ``known`` are matches from earlier runs."""
     if not home.get("size_m2") or not home.get("asking"):
         return []
-    found = {k for k in known or [] if k in offers} | {k for k, o in offers.items() if o["url"] == home.get("url")}
-    candidates = {k: o for k, o in offers.items() if _fits(home, o)}
+    own = {k for k, o in offers.items() if o["url"] == home.get("url")}
+    live_portals = {offers[k]["source"] for k in own if offers[k].get("active")}
+    # While a home's own ad is online, another live ad on the same portal is a different home.
+    others = {k for k, o in offers.items() if k not in own and o.get("active") and o["source"] in live_portals}
+    found = own | {k for k in known or [] if k in offers and k not in others}
+    candidates = {k: o for k, o in offers.items() if k not in others and _fits(home, o)}
     zip_code = _district_zip(home.get("district"), offers)
     while True:
         prices = {home["asking"]}.union(*(_prices(offers[k]) for k in found))

@@ -655,3 +655,12 @@ def test_leasehold_and_beuel_borough() -> None:
     assert clean_location("Beuel, Bonn (53225)") == ("53225", "Beuel-Mitte")
     assert clean_location("53229 Beuel") == ("53229", None)
     assert clean_location("53229 Pützchen/Bechlinghoven") == ("53229", "Pützchen")
+
+
+def test_track_ignores_a_lookalike_on_the_same_portal() -> None:
+    own = _feed_offer(source="kleinanzeigen", url="https://k/own")
+    twin = _feed_offer(source="kleinanzeigen", url="https://k/twin")
+    home = _home(url="https://k/own")
+    assert track.match(home, {"own": own, "twin": twin}, ["own", "twin"]) == ["own"]
+    own["active"] = False  # a re-post under a new id still counts
+    assert track.match(home, {"own": own, "twin": twin}) == ["own", "twin"]
