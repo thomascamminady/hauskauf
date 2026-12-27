@@ -2,30 +2,6 @@
  "updated": "2026-12-27",
  "runs": [
   {
-   "date": "2026-11-25",
-   "source": "ohnemakler",
-   "ok": true,
-   "requests": 16,
-   "offers": 13,
-   "errors": []
-  },
-  {
-   "date": "2026-11-27",
-   "source": "immowelt",
-   "ok": true,
-   "requests": 87,
-   "offers": 394,
-   "errors": []
-  },
-  {
-   "date": "2026-11-27",
-   "source": "ohnemakler",
-   "ok": true,
-   "requests": 16,
-   "offers": 10,
-   "errors": []
-  },
-  {
    "date": "2026-11-29",
    "source": "immowelt",
    "ok": true,
@@ -485,6 +461,30 @@
    "ok": true,
    "requests": 29,
    "offers": 10,
+   "errors": []
+  },
+  {
+   "date": "2026-12-27",
+   "source": "ohnemakler",
+   "ok": true,
+   "requests": 29,
+   "offers": 10,
+   "errors": []
+  },
+  {
+   "date": "2026-12-27",
+   "source": "sz",
+   "ok": true,
+   "requests": 54,
+   "offers": 450,
+   "errors": []
+  },
+  {
+   "date": "2026-12-27",
+   "source": "immowelt",
+   "ok": true,
+   "requests": 121,
+   "offers": 433,
    "errors": []
   }
  ],
@@ -21757,32 +21757,6 @@
     "sz:GFYXPQ"
    ]
   },
-  "immowelt:eaeab398-62b2-4530-8a0e-3b7e39d19086": {
-   "source": "immowelt",
-   "source_id": "eaeab398-62b2-4530-8a0e-3b7e39d19086",
-   "url": "https://www.immowelt.de/expose/eaeab398-62b2-4530-8a0e-3b7e39d19086",
-   "kind": "house",
-   "title": "Einfamilienhaus",
-   "price": 506500,
-   "size_m2": 181.8,
-   "rooms": 6.0,
-   "zip": "53340",
-   "district": "Meckenheim",
-   "plot_m2": 487.0,
-   "energy_class": null,
-   "image": "https://mms.immowelt.de/a/1/1/d/a11d3b50-7790-46e8-b37f-678019acdbea.jpg?w=480&h=360",
-   "seller": null,
-   "new_build": false,
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
-   "active": true,
-   "price_history": [
-    [
-     "2026-12-27",
-     506500
-    ]
-   ]
-  },
   "immowelt:ebfb07a8-9e87-4578-b07c-ff210feb0603": {
    "source": "immowelt",
    "source_id": "ebfb07a8-9e87-4578-b07c-ff210feb0603",
@@ -40911,6 +40885,30 @@
     [
      "2026-12-09",
      968000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
     ]
    ],
    "reposts": 1,
@@ -40948,6 +40946,30 @@
     [
      "2026-11-15",
      918000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
     ],
     [
      "2026-12-09",
@@ -41092,7 +41114,7 @@
    "district": "Röttgen",
    "plot_m2": null,
    "energy_class": "G",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzYzMDYyL20waWJyeXdp?sig=ot7hiHYukN4D7y3O7MJKSXitQDGXQ2fbIy4OXpoFkPk&exp=1798406109",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzYzMDYyL20waWJyeXdp?sig=_CIxgsWA_TfEagLTE6lvBtBAhAtS0Fn64kqUgHXzUf8&exp=1798406224",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41121,7 +41143,7 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": "C",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzkzODM2LzB2MTdvNXBv?sig=VYYpiTH7SzHCPaFZCCeY84aS6BchRIVZnSRB_OEdg8k&exp=1798406109",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzkzODM2LzB2MTdvNXBv?sig=qmSITKQHc-Uj4nBi5t8fTn_7d2bDklWWHvRyzU9F6-k&exp=1798406224",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41183,7 +41205,7 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": "G",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDI4MTk4L2Jzb25nYjVx?sig=x2P6gbHOs7VxOFOfjk_C2MF_vDr2j8qMoSJol4UDEOE&exp=1798406109",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDI4MTk4L2Jzb25nYjVx?sig=5EOP2iwDoj-yUQH095mWIvpr7oeVc6F14dpzqMljwIA&exp=1798406224",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41214,7 +41236,7 @@
    "district": "Lengsdorf",
    "plot_m2": null,
    "energy_class": "E",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDQxOTczL2xibWd4djR6?sig=dDo2XOECBrPU1YaKBcE0xAgdZH9MFopV91EFt_kwDrM&exp=1798406099",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDQxOTczL2xibWd4djR6?sig=zMzUByBfDHVrhMMZkzTXoz-Ol7YM-RXUlnWatT-DtuM&exp=1798406213",
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
@@ -41245,7 +41267,7 @@
    "district": null,
    "plot_m2": null,
    "energy_class": "D",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDU4ODY2L2tkYW9td2dt?sig=5SX6FvUzRcCNaT6Ahfk_s03fOZzeZFONP4SvuqJsZdE&exp=1798406109",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDU4ODY2L2tkYW9td2dt?sig=jnz_ycNdwHdz9eJYCsrlv5JiM8Lu1dchx5VFz9pyejQ&exp=1798406224",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41276,7 +41298,7 @@
    "district": "Brüser Berg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDY0MTk4L3V2czcyZ3R4?sig=fVZLRYw51otYg_Ppn-ET139K0afSlr8SCWBP9RU2clQ&exp=1798406109",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDY0MTk4L3V2czcyZ3R4?sig=5kDUM-QEX3DNsk0l7Cnl6Y4MkSKbUJU9CRrAq7mBxKo&exp=1798406224",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41305,7 +41327,7 @@
    "district": "Muffendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTEyNS9jMzBhMHU0ZA?sig=WSXAWUkas4a4G_wHjqS2eZoWecgaZYkTdmd5MTm9PRo&exp=1798406099",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTEyNS9jMzBhMHU0ZA?sig=VdsL0eRKs0KYcpc-4NpFR98gOjFXgvGH7onQFukEJJw&exp=1798406213",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41335,7 +41357,7 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTcwMC9xdWphZnkwZQ?sig=9ZCIP-_v69mm1dbdJqkuil9SQlaQm1cnrrsk9aVRKMs&exp=1798406099",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTcwMC9xdWphZnkwZQ?sig=u5x7EewckvCVPa18ZHqIbv6EUtWNj6E_2f2wn89gY7c&exp=1798406213",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41451,7 +41473,7 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": "F",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDk3ODg4L2I0cXYwaTZj?sig=36tUZOhhblX9DFnzW8aAj4uKlerYn1tbJF3adJeu3OM&exp=1798406109",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDk3ODg4L2I0cXYwaTZj?sig=wKKQ1OFT4L-g7GPhV_tovWWwjYoNIraKwO_7JyXgRGU&exp=1798406224",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41484,7 +41506,7 @@
    "district": "Alfter",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzUwMDIwNy80dTdpdXNybg?sig=zAnVTWR6Ex9X36CUrO0U5apfOpry0n73ydsyA2R2YGs&exp=1798406109",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzUwMDIwNy80dTdpdXNybg?sig=pMW9yurMGVdh1Q0Ur_NbW76QTCXUoH5R77YFqGN7zq0&exp=1798406224",
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
