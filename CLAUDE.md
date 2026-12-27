@@ -61,6 +61,10 @@ from `private/` into tracked files, commit messages, issues or PR descriptions.
   `location_score` in `feed_config.json`, a centre in `data/market.json`, then `uv run scripts/amenities.py`.
 - **SZ Immobilienmarkt** republishes other portals' ads (mostly Immowelt): foreclosures and prefab catalogues are dropped,
   copies whose original is gone are hidden (`store.hide_stale_copies`).
+- **Let and investment property** is hidden by default (`hausfeed/purpose.py`, judged from the ad titles; two-family houses
+  stay). Leasehold (Erbpacht) gets a badge.
+- **District centres** in `data/market.json` are OpenStreetMap place nodes; never estimate them, all neighbourhood scores
+  depend on them.
 - **Refusing portals, leave alone:** ImmoScout24, immobilien.de, Engel & Völkers, meinestadt, Neubaukompass; von Poll's
   robots.txt forbids its search.
 - **Kleinanzeigen paging:** the pager only links five pages, so the adapter computes pages from the result total. A crawl

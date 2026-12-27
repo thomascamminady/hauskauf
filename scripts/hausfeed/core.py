@@ -149,6 +149,41 @@ DISTRICT_ALIASES: dict[str, str] = {
     "Beuel": "Beuel-Mitte",
     "Beuel-Mitte": "Beuel-Mitte",
     "Holzlar": "Holzlar",
+    # North and Beuel
+    "Auerberg": "Auerberg",
+    "Beuel-Ost": "Beuel-Ost",
+    "Buschdorf": "Buschdorf",
+    "Castell": "Castell",
+    "Dransdorf": "Dransdorf",
+    "Geislar": "Geislar",
+    "Graurheindorf": "Graurheindorf",
+    "Hochkreuz": "Hochkreuz",
+    "Hoholz": "Hoholz",
+    "Küdinghoven": "Küdinghoven",
+    "Lessenich": "Lessenich",
+    "Limperich": "Limperich",
+    "Medinghoven": "Medinghoven",
+    "Holtorf": "Holtorf",
+    "Nordstadt": "Nordstadt",
+    "Oberkassel": "Oberkassel",
+    "Pützchen": "Pützchen",
+    "Ramersdorf": "Ramersdorf",
+    "Schwarzrheindorf": "Schwarzrheindorf",
+    "Tannenbusch": "Tannenbusch",
+    "Vilich": "Vilich",
+    "Vilich-Müldorf": "Vilich-Müldorf",
+    "Bonn-Castell": "Castell",
+    "Messdorf": "Lessenich",
+    "Meßdorf": "Lessenich",
+    "Lessenich/Meßdorf": "Lessenich",
+    "Bechlinghoven": "Pützchen",
+    "Niederholtorf": "Holtorf",
+    "Oberholtorf": "Holtorf",
+    "Roleber": "Holzlar",
+    "Kohlkaul": "Holzlar",
+    "Vilich-Rheindorf": "Schwarzrheindorf",
+    "Alt-Tannenbusch": "Tannenbusch",
+    "Neu-Tannenbusch": "Tannenbusch",
     "Wachtberg": "Wachtberg",
     "Alfter": "Alfter",
     # Wachtberg villages
@@ -215,7 +250,10 @@ def clean_location(raw: str) -> tuple[str | None, str | None]:
     parts = [p.strip() for p in re.split(r"[,()]", raw) if p.strip()]
     # Drop parts that look like a street or a house number (but keep the bare zip code).
     safe = [p for p in parts if not _STREET.search(re.sub(r"\b5\d{4}\b", "", p))]
-    return zip_code, match_district(" ".join(safe))
+    district = match_district(" ".join(safe))
+    if district == "Beuel-Mitte" and zip_code != "53225" and "Mitte" not in raw:
+        district = None  # plain "Beuel" also names the whole borough; only 53225 is its centre
+    return zip_code, district
 
 
 _SCRUB = [

@@ -26,6 +26,7 @@ from hausfeed.core import (
     squash,
 )
 from hausfeed.fetch import CrawlResult, crawl, http_getter
+from hausfeed.purpose import is_leasehold, purpose
 from hausfeed.repost import full_history
 from hausfeed.sources.immowelt import Immowelt
 from hausfeed.sources.kleinanzeigen import Kleinanzeigen, search_url
@@ -624,3 +625,33 @@ def test_homes_without_a_price_are_merged_across_portals() -> None:
 )
 def test_catalogue_prices(kind: str, price: int | None, title: str, expected: bool) -> None:
     assert is_catalogue_price(kind, price, title) is expected
+
+
+@pytest.mark.parametrize(
+    ("titles", "size", "rooms", "expected"),
+    [
+        (["Mehrfamilienhaus"], 369.0, 12.0, "multi"),
+        (["Mehrfamilienhaus", "Großzügiges Zweifamilienhaus"], 260.0, 8.0, None),
+        (["Mehrfamilienhaus"], 180.0, 7.0, None),
+        (["Einfamilienhaus · als Kapitalanlage geeignet"], 140.0, 5.0, None),
+        (["Wohnung", "Solide vermietete 4-Zimmer-Wohnung"], 100.0, 4.0, "let"),
+        (["Unvermietet: schöne Wohnung"], 100.0, 4.0, None),
+        (["Für Kapitalanleger oder Selbstnutzer"], 100.0, 4.0, None),
+        (["Gewerbeobjekt · als Kapitalanlage geeignet"], 710.0, None, "commercial"),
+        (["Mehrfamilienhaus", "Wohnen & Kapitalanlage: Modernisiertes Zweifamilienhaus"], 173.0, 6.0, None),
+        (["Mehrfamilienhaus", "Zwei Wohnungen, eine Familie / Rendite-Upgrade"], 183.0, 9.0, None),
+        (["Attraktives Mehrfamilienhaus als solide Kapitalanlage"], 210.0, None, "let"),
+        (["Vermietetes Zweifamilienhaus"], 173.0, 6.0, "let"),
+        (["Haus mit Nießbrauchrecht"], 120.0, 5.0, "rights"),
+        (["Familienhaus mit Garten"], 140.0, 5.0, None),
+    ],
+)
+def test_purpose(titles: list[str], size: float, rooms: float | None, expected: str | None) -> None:
+    assert purpose(titles, size, rooms) == expected
+
+
+def test_leasehold_and_beuel_borough() -> None:
+    assert is_leasehold(["Reihenhaus auf Erbpachtgrundstück"]) and not is_leasehold(["Reihenhaus"])
+    assert clean_location("Beuel, Bonn (53225)") == ("53225", "Beuel-Mitte")
+    assert clean_location("53229 Beuel") == ("53229", None)
+    assert clean_location("53229 Pützchen/Bechlinghoven") == ("53229", "Pützchen")

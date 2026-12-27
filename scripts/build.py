@@ -23,6 +23,7 @@ import fire
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from hausfeed import store, track
 from hausfeed.core import zip_area
+from hausfeed.purpose import is_leasehold, purpose
 from hausfeed.repost import full_history
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -126,14 +127,19 @@ def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict
             out["image"] = next(
                 (feed["offers"][k].get("image") for k in group if feed["offers"].get(k, {}).get("image")), None
             )
-        price, size, district = rec.get("price"), rec.get("size_m2"), rec.get("district")
+        mates = [feed["offers"][k] for k in group if k in feed["offers"]]
+        titles = [str(r.get("title") or "") for r in mates]
+        out["purpose"] = purpose(titles, rec.get("size_m2"), rec.get("rooms"))
+        out["leasehold"] = is_leasehold(titles)
+        # One portal may name the district where another only gives the postcode.
+        out["district"] = next((r["district"] for r in mates if r.get("district")), None)
+        price, size, district = rec.get("price"), rec.get("size_m2"), out["district"]
         out["eur_m2"] = round(price / size) if price and size else None
         avg = (market["districts"].get(district or "", {}).get(rec["kind"]) or {}).get("eur")
         out["district_eur"] = avg
         out["vs_district"] = round(100 * (out["eur_m2"] / avg - 1)) if out["eur_m2"] and avg else None
         out["fit"] = scores.get(district or "")
         out["area"] = district or zip_area(rec.get("zip"))
-        mates = [feed["offers"][k] for k in group if k in feed["offers"]]
         out["listed_since"] = min(r.get("listed_since", r["first_seen"]) for r in mates)
         out["also_on"] = [{"source": r["source"], "url": r["url"]} for r in mates if r["source"] != rec["source"]]
         out["reposts"] = max(r.get("reposts", 0) for r in mates)
@@ -157,7 +163,9 @@ def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict
     }
 
 
-CHANGE_FIELDS = "key same_as price price_history listed_since area district size_m2 rooms plot_m2 kind title fit image"
+CHANGE_FIELDS = (
+    "key same_as price price_history listed_since area district size_m2 rooms plot_m2 kind title fit image purpose"
+)
 
 
 def change_payload(feed: dict[str, Any], listings: list[dict[str, Any]]) -> dict[str, Any]:

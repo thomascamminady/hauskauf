@@ -2,245 +2,239 @@
  "districts": {
   "Ippendorf": {
    "supermarket": {
-    "m": 524,
-    "name": "EDEKA Kipping"
+    "m": 150,
+    "name": "EDEKA Schüren"
    },
-   "supermarkets_1km": 4,
+   "supermarkets_1km": 1,
    "primary_school": {
-    "m": 1311,
-    "name": "Finkenhofschule"
+    "m": 787,
+    "name": "Engelsbachschule"
    },
    "secondary_school": {
-    "m": 886,
-    "name": "Helmholtz-Gymnasium"
+    "m": 1549,
+    "name": "Carl-von-Ossietzky-Gymnasium"
    },
    "kindergarten": {
-    "m": 464,
-    "name": "Kita Zauberkiste"
+    "m": 142,
+    "name": "Kita Sankt Barbara"
    },
-   "kindergartens_1km": 7,
+   "kindergartens_1km": 3,
    "pharmacy": {
-    "m": 500,
-    "name": "Mühlenhof-Apotheke"
+    "m": 350,
+    "name": "Barbara Apotheke"
    },
-   "doctors_1km": 10,
-   "cafes_restaurants_1km": 12,
+   "doctors_1km": 7,
+   "cafes_restaurants_1km": 2,
    "rail": {
-    "m": 1096,
-    "name": "Bonn Helmholtzstraße"
+    "m": 2131,
+    "name": "Loki-Schmidt-Platz"
    },
-   "bus_stops_500m": 8,
+   "bus_stops_500m": 11,
    "forest": {
-    "m": 771,
-    "name": "Wald"
+    "m": 318,
+    "name": "Stadtwald"
    },
    "park": {
-    "m": 350,
-    "name": ""
+    "m": 410,
+    "name": "Bernhard-Berzheim-Platz"
    },
-   "hbf_km": 2.9,
-   "godesberg_km": 7.5
+   "hbf_km": 3.6,
+   "godesberg_km": 5.8
   },
   "Venusberg": {
    "supermarket": {
-    "m": 822,
+    "m": 292,
     "name": "Netto City"
    },
    "supermarkets_1km": 1,
    "primary_school": {
-    "m": 1339,
+    "m": 312,
     "name": "Gemeinschaftsgrundschule Waldschule Bonn-Venusberg"
    },
    "secondary_school": {
-    "m": 967,
+    "m": 1845,
     "name": "Emilie-Heyermann-Realschule"
    },
    "kindergarten": {
-    "m": 551,
-    "name": "Gemeinnützige Kindertagesstätte Mini-Mäuse GmbH - Venusberg"
+    "m": 304,
+    "name": "Katholische Kindertageseinrichtung Heilig Geist"
    },
-   "kindergartens_1km": 2,
+   "kindergartens_1km": 4,
    "pharmacy": {
-    "m": 903,
+    "m": 195,
     "name": "Venusberg-Apotheke"
    },
    "doctors_1km": 3,
-   "cafes_restaurants_1km": 5,
+   "cafes_restaurants_1km": 13,
    "rail": {
-    "m": 1511,
-    "name": "Bergstraße"
+    "m": 937,
+    "name": "Quirinusplatz"
    },
-   "bus_stops_500m": 4,
+   "bus_stops_500m": 15,
    "forest": {
-    "m": 36,
+    "m": 178,
     "name": "Stadtwald"
    },
    "park": {
-    "m": 867,
-    "name": "Kreuzbergpark"
+    "m": 87,
+    "name": ""
    },
-   "hbf_km": 2.7,
-   "godesberg_km": 5.6
+   "hbf_km": 3.4,
+   "godesberg_km": 4.6
   },
   "Röttgen": {
    "supermarket": {
-    "m": 832,
-    "name": "REWE City"
+    "m": 147,
+    "name": "EDEKA Schüren"
    },
-   "supermarkets_1km": 1,
+   "supermarkets_1km": 2,
    "primary_school": {
-    "m": 1804,
-    "name": "Finkenhofschule"
+    "m": 2303,
+    "name": "Engelsbachschule"
    },
    "secondary_school": {
-    "m": 1264,
-    "name": "Realschule Hardtberg (RSH)"
+    "m": 1265,
+    "name": "Carl-von-Ossietzky-Gymnasium"
    },
    "kindergarten": {
-    "m": 920,
-    "name": "Kindergarten Brüser Zwerge e.V."
+    "m": 318,
+    "name": "Städt. Kindergarten Pusteblume"
    },
-   "kindergartens_1km": 3,
+   "kindergartens_1km": 4,
    "pharmacy": {
-    "m": 854,
-    "name": "Max & Moritz Apotheke"
+    "m": 62,
+    "name": "Apotheke am Schlossplatz"
    },
-   "doctors_1km": 2,
-   "cafes_restaurants_1km": 0,
-   "rail": {
-    "m": 1719,
-    "name": "Alfter-Witterschlick"
-   },
-   "bus_stops_500m": 2,
+   "doctors_1km": 3,
+   "cafes_restaurants_1km": 2,
+   "rail": null,
+   "bus_stops_500m": 6,
    "forest": {
-    "m": 0,
-    "name": "Kottenforst"
-   },
-   "park": {
-    "m": 963,
-    "name": ""
-   },
-   "hbf_km": 5.7,
-   "godesberg_km": 7.6
-  },
-  "Ückesdorf": {
-   "supermarket": {
-    "m": 812,
-    "name": "REWE City"
-   },
-   "supermarkets_1km": 1,
-   "primary_school": {
-    "m": 991,
-    "name": "Finkenhofschule"
-   },
-   "secondary_school": {
-    "m": 692,
-    "name": "Realschule Hardtberg (RSH)"
-   },
-   "kindergarten": {
-    "m": 522,
-    "name": "Katholische Kindertagesstätte St. Rochus"
-   },
-   "kindergartens_1km": 3,
-   "pharmacy": {
-    "m": 793,
-    "name": "Max & Moritz Apotheke"
-   },
-   "doctors_1km": 2,
-   "cafes_restaurants_1km": 4,
-   "rail": {
-    "m": 1685,
-    "name": "Alfter-Witterschlick"
-   },
-   "bus_stops_500m": 4,
-   "forest": {
-    "m": 362,
+    "m": 325,
     "name": "Wald"
    },
    "park": {
-    "m": 464,
-    "name": "Derletal"
+    "m": 34,
+    "name": "Schloßplatz"
    },
-   "hbf_km": 5.2,
-   "godesberg_km": 8.1
+   "hbf_km": 6.2,
+   "godesberg_km": 6.1
+  },
+  "Ückesdorf": {
+   "supermarket": {
+    "m": 929,
+    "name": "REWE City"
+   },
+   "supermarkets_1km": 1,
+   "primary_school": {
+    "m": 1464,
+    "name": "Engelsbachschule"
+   },
+   "secondary_school": {
+    "m": 427,
+    "name": "Carl-von-Ossietzky-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 159,
+    "name": "Kindertageseinrichtung Ü-Dötzchen e.V."
+   },
+   "kindergartens_1km": 2,
+   "pharmacy": {
+    "m": 276,
+    "name": "German-Apotheke"
+   },
+   "doctors_1km": 2,
+   "cafes_restaurants_1km": 3,
+   "rail": null,
+   "bus_stops_500m": 11,
+   "forest": {
+    "m": 328,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 930,
+    "name": ""
+   },
+   "hbf_km": 4.8,
+   "godesberg_km": 6.4
   },
   "Poppelsdorf": {
    "supermarket": {
-    "m": 176,
-    "name": "Netto Marken-Discount"
+    "m": 15,
+    "name": "EDEKA Bachem"
    },
    "supermarkets_1km": 4,
    "primary_school": {
-    "m": 819,
+    "m": 1081,
     "name": "Michaelschule"
    },
    "secondary_school": {
-    "m": 606,
-    "name": "Felix-Hausdorff-Gymnasium"
+    "m": 512,
+    "name": "Emilie-Heyermann-Realschule"
    },
    "kindergarten": {
-    "m": 445,
+    "m": 184,
     "name": "Kath. Kindergarten St. Sebastian"
    },
-   "kindergartens_1km": 8,
+   "kindergartens_1km": 7,
    "pharmacy": {
-    "m": 144,
-    "name": "Flora-Apotheke"
+    "m": 64,
+    "name": "Sebastian-Apotheke"
    },
-   "doctors_1km": 17,
-   "cafes_restaurants_1km": 56,
+   "doctors_1km": 14,
+   "cafes_restaurants_1km": 44,
    "rail": {
-    "m": 1012,
+    "m": 1028,
     "name": "Weberstraße"
    },
    "bus_stops_500m": 17,
    "forest": {
-    "m": 626,
+    "m": 394,
     "name": "Stadtwald"
    },
    "park": {
-    "m": 189,
+    "m": 128,
     "name": ""
    },
-   "hbf_km": 1.1,
-   "godesberg_km": 6.6
+   "hbf_km": 1.3,
+   "godesberg_km": 6.4
   },
   "Kessenich": {
    "supermarket": {
-    "m": 165,
+    "m": 75,
     "name": "REWE"
    },
    "supermarkets_1km": 4,
    "primary_school": {
-    "m": 1816,
+    "m": 1621,
     "name": "Gemeinschaftsgrundschule Waldschule Bonn-Venusberg"
    },
    "secondary_school": {
-    "m": 569,
+    "m": 619,
     "name": "Gesamtschule Bonns Fünfte"
    },
    "kindergarten": {
-    "m": 267,
-    "name": "Kindertageseinrichtung Kindertreff Rübezahl"
+    "m": 394,
+    "name": "Kita Rübezahl"
    },
-   "kindergartens_1km": 11,
+   "kindergartens_1km": 10,
    "pharmacy": {
-    "m": 74,
-    "name": "Zedern Apotheke"
+    "m": 37,
+    "name": "Hausdorff-Apotheke"
    },
-   "doctors_1km": 14,
-   "cafes_restaurants_1km": 21,
+   "doctors_1km": 13,
+   "cafes_restaurants_1km": 23,
    "rail": {
-    "m": 186,
+    "m": 27,
     "name": "Pützstraße"
    },
-   "bus_stops_500m": 13,
+   "bus_stops_500m": 11,
    "forest": {
-    "m": 397,
+    "m": 206,
     "name": "Stadtwald"
    },
    "park": {
-    "m": 693,
+    "m": 765,
     "name": "Reuterpark"
    },
    "hbf_km": 2.3,
@@ -248,245 +242,245 @@
   },
   "Südstadt": {
    "supermarket": {
-    "m": 169,
+    "m": 318,
     "name": "REWE City"
    },
-   "supermarkets_1km": 8,
+   "supermarkets_1km": 11,
    "primary_school": {
-    "m": 627,
+    "m": 455,
     "name": "Münsterschule"
    },
    "secondary_school": {
-    "m": 233,
+    "m": 170,
     "name": "Clara-Schumann-Gymnasium"
    },
    "kindergarten": {
-    "m": 156,
-    "name": "Hexenkessel"
+    "m": 45,
+    "name": "Kita Villa W.i.E"
    },
-   "kindergartens_1km": 14,
+   "kindergartens_1km": 11,
    "pharmacy": {
-    "m": 128,
-    "name": "Adler-Apotheke"
+    "m": 117,
+    "name": "Königs-Apotheke"
    },
-   "doctors_1km": 48,
-   "cafes_restaurants_1km": 90,
+   "doctors_1km": 73,
+   "cafes_restaurants_1km": 166,
    "rail": {
-    "m": 92,
-    "name": "Weberstraße"
-   },
-   "bus_stops_500m": 16,
-   "forest": {
-    "m": 889,
-    "name": "Stadtwald"
-   },
-   "park": {
-    "m": 402,
-    "name": ""
-   },
-   "hbf_km": 0.9,
-   "godesberg_km": 6.0
-  },
-  "Zentrum": {
-   "supermarket": {
-    "m": 186,
-    "name": "Bonn oriental"
-   },
-   "supermarkets_1km": 20,
-   "primary_school": {
-    "m": 724,
-    "name": "Münsterschule"
-   },
-   "secondary_school": {
-    "m": 870,
-    "name": "Beethoven-Gymnasium"
-   },
-   "kindergarten": {
-    "m": 413,
-    "name": "Stadthaus-Kita"
-   },
-   "kindergartens_1km": 12,
-   "pharmacy": {
-    "m": 102,
-    "name": "Löwen-Apotheke"
-   },
-   "doctors_1km": 67,
-   "cafes_restaurants_1km": 189,
-   "rail": {
-    "m": 243,
-    "name": "Bertha-von-Suttner-Platz / Beethovenhaus"
+    "m": 72,
+    "name": "Königstraße"
    },
    "bus_stops_500m": 37,
    "forest": {
-    "m": 1911,
+    "m": 1129,
     "name": "Stadtwald"
    },
    "park": {
-    "m": 223,
-    "name": "Budafok-Park"
+    "m": 204,
+    "name": ""
    },
    "hbf_km": 0.5,
-   "godesberg_km": 7.1
+   "godesberg_km": 6.4
+  },
+  "Zentrum": {
+   "supermarket": {
+    "m": 133,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 21,
+   "primary_school": {
+    "m": 649,
+    "name": "Münsterschule"
+   },
+   "secondary_school": {
+    "m": 816,
+    "name": "Beethoven-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 428,
+    "name": "Stadthaus-Kita"
+   },
+   "kindergartens_1km": 15,
+   "pharmacy": {
+    "m": 13,
+    "name": "Münster-Apotheke"
+   },
+   "doctors_1km": 70,
+   "cafes_restaurants_1km": 200,
+   "rail": {
+    "m": 313,
+    "name": "Hauptbahnhof"
+   },
+   "bus_stops_500m": 40,
+   "forest": {
+    "m": 1773,
+    "name": "Stadtwald"
+   },
+   "park": {
+    "m": 186,
+    "name": "Budafok-Park"
+   },
+   "hbf_km": 0.4,
+   "godesberg_km": 7.0
   },
   "Weststadt": {
    "supermarket": {
-    "m": 15,
+    "m": 312,
     "name": "EDEKA Vogl"
    },
-   "supermarkets_1km": 10,
+   "supermarkets_1km": 14,
    "primary_school": {
-    "m": 255,
+    "m": 64,
     "name": "Michaelschule"
    },
    "secondary_school": {
-    "m": 610,
+    "m": 306,
     "name": "Felix-Hausdorff-Gymnasium"
    },
    "kindergarten": {
-    "m": 362,
-    "name": "Kindertageseinrichtung Rasselbande e. V."
+    "m": 290,
+    "name": "Wittelsbacher Pänz"
    },
    "kindergartens_1km": 10,
    "pharmacy": {
-    "m": 268,
+    "m": 308,
     "name": "Beethoven-Apotheke"
    },
-   "doctors_1km": 22,
-   "cafes_restaurants_1km": 50,
+   "doctors_1km": 31,
+   "cafes_restaurants_1km": 79,
    "rail": {
-    "m": 404,
+    "m": 709,
     "name": "Bonn West"
    },
-   "bus_stops_500m": 11,
+   "bus_stops_500m": 13,
    "forest": {
-    "m": 1675,
+    "m": 1365,
     "name": "Stadtwald"
    },
    "park": {
-    "m": 225,
+    "m": 130,
     "name": ""
    },
-   "hbf_km": 1.0,
-   "godesberg_km": 7.6
+   "hbf_km": 0.8,
+   "godesberg_km": 7.3
   },
   "Endenich": {
    "supermarket": {
-    "m": 97,
-    "name": "Norma"
+    "m": 167,
+    "name": "Netto Marken-Discount"
    },
-   "supermarkets_1km": 7,
+   "supermarkets_1km": 10,
    "primary_school": {
-    "m": 987,
+    "m": 747,
     "name": "Michaelschule"
    },
    "secondary_school": {
-    "m": 1109,
-    "name": "Helmholtz-Gymnasium"
+    "m": 1129,
+    "name": "Felix-Hausdorff-Gymnasium"
    },
    "kindergarten": {
-    "m": 159,
-    "name": ""
+    "m": 121,
+    "name": "Ev. Kindergarten Trinitatis-Kirchengemeinde"
    },
    "kindergartens_1km": 9,
    "pharmacy": {
-    "m": 133,
-    "name": "Burg-Apotheke Endenich"
+    "m": 81,
+    "name": "St. Hubertus-Apotheke"
    },
-   "doctors_1km": 5,
-   "cafes_restaurants_1km": 18,
+   "doctors_1km": 8,
+   "cafes_restaurants_1km": 19,
    "rail": {
-    "m": 1111,
-    "name": "Bonn-Endenich Nord"
+    "m": 1189,
+    "name": "Bonn West"
    },
-   "bus_stops_500m": 17,
+   "bus_stops_500m": 19,
    "forest": {
-    "m": 1234,
+    "m": 1111,
     "name": "Wald"
    },
    "park": {
-    "m": 215,
+    "m": 83,
     "name": ""
    },
-   "hbf_km": 2.0,
-   "godesberg_km": 7.8
+   "hbf_km": 1.7,
+   "godesberg_km": 7.6
   },
   "Dottendorf": {
    "supermarket": {
-    "m": 279,
-    "name": "EDEKA"
+    "m": 328,
+    "name": "REWE City"
    },
-   "supermarkets_1km": 4,
+   "supermarkets_1km": 3,
    "primary_school": {
-    "m": 1766,
+    "m": 1155,
     "name": "Gemeinschaftsgrundschule Waldschule Bonn-Venusberg"
    },
    "secondary_school": {
-    "m": 406,
+    "m": 1003,
     "name": "Friedrich-Ebert-Gymnasium"
    },
    "kindergarten": {
-    "m": 302,
-    "name": "Kleine Wolkenstürmer"
+    "m": 179,
+    "name": "Katholische Kindertageseinrichtung Sankt Quirin"
    },
-   "kindergartens_1km": 14,
+   "kindergartens_1km": 11,
    "pharmacy": {
-    "m": 637,
+    "m": 130,
     "name": "Phönix-Apotheke"
    },
-   "doctors_1km": 13,
-   "cafes_restaurants_1km": 24,
+   "doctors_1km": 5,
+   "cafes_restaurants_1km": 12,
    "rail": {
-    "m": 595,
-    "name": "Ollenhauerstraße"
+    "m": 205,
+    "name": "Quirinusplatz"
    },
-   "bus_stops_500m": 8,
+   "bus_stops_500m": 11,
    "forest": {
-    "m": 882,
+    "m": 343,
     "name": "Stadtwald"
    },
    "park": {
-    "m": 283,
+    "m": 197,
     "name": ""
    },
-   "hbf_km": 3.1,
+   "hbf_km": 3.4,
    "godesberg_km": 3.8
   },
   "Gronau": {
    "supermarket": {
-    "m": 1214,
-    "name": "REWE"
+    "m": 1117,
+    "name": "EDEKA"
    },
    "supermarkets_1km": 0,
    "primary_school": {
-    "m": 1962,
+    "m": 1999,
     "name": "Münsterschule"
    },
    "secondary_school": {
-    "m": 952,
+    "m": 869,
     "name": "Friedrich-Ebert-Gymnasium"
    },
    "kindergarten": {
-    "m": 75,
+    "m": 96,
     "name": "Internationale Kindertageseinrichtung Bonn"
    },
-   "kindergartens_1km": 10,
+   "kindergartens_1km": 12,
    "pharmacy": {
-    "m": 1112,
+    "m": 1030,
     "name": "Zedern Apotheke"
    },
    "doctors_1km": 5,
-   "cafes_restaurants_1km": 22,
+   "cafes_restaurants_1km": 21,
    "rail": {
-    "m": 295,
+    "m": 236,
     "name": "Heussallee/Museumsmeile"
    },
-   "bus_stops_500m": 13,
+   "bus_stops_500m": 16,
    "forest": {
-    "m": 1439,
+    "m": 1362,
     "name": "Stadtwald"
    },
    "park": {
-    "m": 261,
+    "m": 335,
     "name": ""
    },
    "hbf_km": 2.5,
@@ -494,488 +488,491 @@
   },
   "Lengsdorf": {
    "supermarket": {
-    "m": 156,
+    "m": 388,
+    "name": "EDEKA Kipping"
+   },
+   "supermarkets_1km": 4,
+   "primary_school": {
+    "m": 1319,
+    "name": "Finkenhofschule"
+   },
+   "secondary_school": {
+    "m": 1417,
+    "name": "Hardtberg-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 152,
+    "name": "Kath. Kindergarten St. Peter"
+   },
+   "kindergartens_1km": 5,
+   "pharmacy": {
+    "m": 350,
+    "name": "Mühlenhof-Apotheke"
+   },
+   "doctors_1km": 9,
+   "cafes_restaurants_1km": 7,
+   "rail": {
+    "m": 1688,
+    "name": "Bonn Helmholtzstraße"
+   },
+   "bus_stops_500m": 15,
+   "forest": {
+    "m": 528,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 53,
+    "name": ""
+   },
+   "hbf_km": 3.0,
+   "godesberg_km": 6.9
+  },
+  "Duisdorf": {
+   "supermarket": {
+    "m": 45,
     "name": "Ümit"
    },
    "supermarkets_1km": 5,
    "primary_school": {
-    "m": 811,
+    "m": 920,
     "name": "Finkenhofschule"
    },
    "secondary_school": {
-    "m": 763,
+    "m": 748,
     "name": "Margot-Barnard-Realschule"
    },
    "kindergarten": {
-    "m": 210,
+    "m": 276,
     "name": "Städt. Kindergarten Flemingstraße"
    },
    "kindergartens_1km": 8,
    "pharmacy": {
-    "m": 232,
-    "name": "Engel-Apotheke"
+    "m": 135,
+    "name": "Apotheke am Burgweiher"
    },
-   "doctors_1km": 26,
-   "cafes_restaurants_1km": 24,
+   "doctors_1km": 27,
+   "cafes_restaurants_1km": 23,
    "rail": {
-    "m": 561,
+    "m": 493,
+    "name": "Bonn-Duisdorf"
+   },
+   "bus_stops_500m": 18,
+   "forest": {
+    "m": 843,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 217,
+    "name": "Rochusplatz"
+   },
+   "hbf_km": 4.0,
+   "godesberg_km": 8.5
+  },
+  "Brüser Berg": {
+   "supermarket": {
+    "m": 161,
+    "name": "REWE City"
+   },
+   "supermarkets_1km": 3,
+   "primary_school": {
+    "m": 953,
+    "name": "Finkenhofschule"
+   },
+   "secondary_school": {
+    "m": 380,
+    "name": "Realschule Hardtberg (RSH)"
+   },
+   "kindergarten": {
+    "m": 104,
+    "name": "Kindergarten Brüser Zwerge e.V."
+   },
+   "kindergartens_1km": 5,
+   "pharmacy": {
+    "m": 128,
+    "name": "Max & Moritz Apotheke"
+   },
+   "doctors_1km": 2,
+   "cafes_restaurants_1km": 3,
+   "rail": {
+    "m": 2222,
     "name": "Bonn-Duisdorf"
    },
    "bus_stops_500m": 16,
    "forest": {
-    "m": 758,
+    "m": 418,
     "name": "Wald"
    },
    "park": {
-    "m": 265,
+    "m": 145,
     "name": ""
    },
-   "hbf_km": 4.0,
-   "godesberg_km": 8.4
-  },
-  "Duisdorf": {
-   "supermarket": {
-    "m": 324,
-    "name": "Aldi Süd"
-   },
-   "supermarkets_1km": 3,
-   "primary_school": {
-    "m": 492,
-    "name": "FCSB Grundschule im Schöntalweg"
-   },
-   "secondary_school": {
-    "m": 552,
-    "name": "Gymnasium Alfter"
-   },
-   "kindergarten": {
-    "m": 419,
-    "name": "Heilpädagogischer Kindergarten Die Burgkinder"
-   },
-   "kindergartens_1km": 10,
-   "pharmacy": {
-    "m": 427,
-    "name": "Quellen-Apotheke"
-   },
-   "doctors_1km": 5,
-   "cafes_restaurants_1km": 5,
-   "rail": {
-    "m": 758,
-    "name": "Bonn-Duisdorf"
-   },
-   "bus_stops_500m": 11,
-   "forest": {
-    "m": 484,
-    "name": "Wald"
-   },
-   "park": {
-    "m": 449,
-    "name": ""
-   },
-   "hbf_km": 4.9,
-   "godesberg_km": 9.7
-  },
-  "Brüser Berg": {
-   "supermarket": {
-    "m": 1283,
-    "name": "REWE City"
-   },
-   "supermarkets_1km": 0,
-   "primary_school": {
-    "m": 1120,
-    "name": "Finkenhofschule"
-   },
-   "secondary_school": {
-    "m": 1051,
-    "name": "Realschule Hardtberg (RSH)"
-   },
-   "kindergarten": {
-    "m": 681,
-    "name": "Kindertagesstätte Regenbogenhaus"
-   },
-   "kindergartens_1km": 3,
-   "pharmacy": {
-    "m": 1205,
-    "name": "Hardt-Apotheke"
-   },
-   "doctors_1km": 0,
-   "cafes_restaurants_1km": 3,
-   "rail": {
-    "m": 1550,
-    "name": "Alfter-Witterschlick"
-   },
-   "bus_stops_500m": 0,
-   "forest": {
-    "m": 6,
-    "name": "Wald"
-   },
-   "park": {
-    "m": 10,
-    "name": "Derletal"
-   },
-   "hbf_km": 5.3,
-   "godesberg_km": 8.6
+   "hbf_km": 4.8,
+   "godesberg_km": 7.4
   },
   "Schweinheim": {
    "supermarket": {
-    "m": 1380,
-    "name": "Netto Marken-Discount"
+    "m": 845,
+    "name": "REWE"
    },
-   "supermarkets_1km": 0,
+   "supermarkets_1km": 8,
    "primary_school": {
-    "m": 2046,
-    "name": "Gemeinschaftsgrundschule Heiderhof"
+    "m": 1892,
+    "name": "Gotenschule"
    },
    "secondary_school": {
-    "m": 1014,
+    "m": 895,
     "name": "Aloisiuskolleg"
    },
    "kindergarten": {
-    "m": 443,
-    "name": "Kindergarten Elterninitiative Waldkiga Laubfrösche"
+    "m": 400,
+    "name": "Kindergarten am Leuchtturm"
    },
-   "kindergartens_1km": 3,
+   "kindergartens_1km": 5,
    "pharmacy": {
-    "m": 1399,
-    "name": "Kurpark-Apotheke"
+    "m": 860,
+    "name": "easy Apotheke"
    },
-   "doctors_1km": 0,
-   "cafes_restaurants_1km": 1,
+   "doctors_1km": 11,
+   "cafes_restaurants_1km": 20,
    "rail": {
-    "m": 1697,
-    "name": "Stadthalle"
+    "m": 1101,
+    "name": "Plittersdorfer Straße"
    },
-   "bus_stops_500m": 2,
+   "bus_stops_500m": 14,
    "forest": {
-    "m": 86,
+    "m": 195,
     "name": "Stadtwald"
    },
    "park": {
-    "m": 638,
+    "m": 163,
     "name": "Schweinheimer Platz"
    },
-   "hbf_km": 6.6,
-   "godesberg_km": 1.8
+   "hbf_km": 6.3,
+   "godesberg_km": 1.2
   },
   "Friesdorf": {
    "supermarket": {
-    "m": 198,
-    "name": "SES Market"
+    "m": 112,
+    "name": "EDEKA"
    },
-   "supermarkets_1km": 7,
+   "supermarkets_1km": 4,
    "primary_school": {
-    "m": 1297,
-    "name": "Gotenschule"
+    "m": 1839,
+    "name": "Gemeinschaftsgrundschule Waldschule Bonn-Venusberg"
    },
    "secondary_school": {
-    "m": 787,
-    "name": "Elisabeth-Selbert-Gesamtschule"
+    "m": 1330,
+    "name": "Friedrich-Ebert-Gymnasium"
    },
    "kindergarten": {
-    "m": 558,
-    "name": "Kindergarten Godeszwerge"
+    "m": 82,
+    "name": "KiTa Rasselbande"
    },
-   "kindergartens_1km": 7,
+   "kindergartens_1km": 10,
    "pharmacy": {
-    "m": 698,
-    "name": "Stern-Apotheke"
+    "m": 138,
+    "name": "Friesdorf Apotheke"
    },
-   "doctors_1km": 6,
-   "cafes_restaurants_1km": 15,
+   "doctors_1km": 3,
+   "cafes_restaurants_1km": 7,
    "rail": {
-    "m": 401,
-    "name": "Hochkreuz / Deutsches Museum Bonn"
+    "m": 945,
+    "name": "Max-Löbner-Straße"
    },
-   "bus_stops_500m": 15,
+   "bus_stops_500m": 12,
    "forest": {
-    "m": 579,
+    "m": 372,
     "name": "Stadtwald"
    },
    "park": {
-    "m": 320,
+    "m": 375,
     "name": ""
    },
-   "hbf_km": 5.0,
-   "godesberg_km": 1.9
+   "hbf_km": 4.4,
+   "godesberg_km": 2.7
   },
   "Alt-Godesberg": {
    "supermarket": {
-    "m": 66,
-    "name": "Aleppo Markt"
+    "m": 65,
+    "name": "REWE"
    },
    "supermarkets_1km": 9,
    "primary_school": {
-    "m": 1310,
+    "m": 1365,
     "name": "Gotenschule"
    },
    "secondary_school": {
-    "m": 294,
+    "m": 342,
     "name": "Clara-Fey-Gymnasium"
    },
    "kindergarten": {
-    "m": 204,
+    "m": 255,
     "name": "Kindertageseinrichtung Kinderhaus Bonn e.V."
    },
    "kindergartens_1km": 12,
    "pharmacy": {
-    "m": 57,
-    "name": "Burg Apotheke"
+    "m": 46,
+    "name": "Alte Apotheke"
    },
    "doctors_1km": 21,
-   "cafes_restaurants_1km": 49,
+   "cafes_restaurants_1km": 48,
    "rail": {
-    "m": 224,
+    "m": 234,
     "name": "Bad Godesberg Bahnhof"
    },
-   "bus_stops_500m": 19,
+   "bus_stops_500m": 20,
    "forest": {
-    "m": 184,
+    "m": 182,
     "name": "Stadtwald"
    },
    "park": {
-    "m": 197,
+    "m": 236,
     "name": ""
    },
-   "hbf_km": 6.6,
+   "hbf_km": 6.7,
    "godesberg_km": 0.2
   },
   "Godesberg-Villenviertel": {
    "supermarket": {
-    "m": 353,
+    "m": 525,
+    "name": "EDEKA"
+   },
+   "supermarkets_1km": 11,
+   "primary_school": {
+    "m": 612,
+    "name": "Gotenschule"
+   },
+   "secondary_school": {
+    "m": 533,
+    "name": "Nicolaus-Cusanus-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 244,
+    "name": "Montessori Kinderhaus"
+   },
+   "kindergartens_1km": 11,
+   "pharmacy": {
+    "m": 444,
+    "name": "Robert-Koch-Apotheke"
+   },
+   "doctors_1km": 16,
+   "cafes_restaurants_1km": 48,
+   "rail": {
+    "m": 540,
+    "name": "Plittersdorfer Straße"
+   },
+   "bus_stops_500m": 16,
+   "forest": {
+    "m": 800,
+    "name": "Stadtwald"
+   },
+   "park": {
+    "m": 170,
+    "name": "Arndtplatz"
+   },
+   "hbf_km": 6.2,
+   "godesberg_km": 0.9
+  },
+  "Plittersdorf": {
+   "supermarket": {
+    "m": 360,
     "name": "EDEKA"
    },
    "supermarkets_1km": 7,
    "primary_school": {
-    "m": 545,
+    "m": 748,
     "name": "Gotenschule"
    },
    "secondary_school": {
-    "m": 471,
+    "m": 731,
     "name": "Nicolaus-Cusanus-Gymnasium"
    },
    "kindergarten": {
-    "m": 298,
-    "name": "Kindertagesstätte bumble bees I"
-   },
-   "kindergartens_1km": 12,
-   "pharmacy": {
-    "m": 318,
-    "name": "Donatus-Apotheke"
-   },
-   "doctors_1km": 7,
-   "cafes_restaurants_1km": 38,
-   "rail": {
-    "m": 724,
-    "name": "Plittersdorfer Straße"
-   },
-   "bus_stops_500m": 19,
-   "forest": {
-    "m": 983,
-    "name": "Stadtwald"
-   },
-   "park": {
-    "m": 60,
-    "name": "Arndtplatz"
-   },
-   "hbf_km": 6.2,
-   "godesberg_km": 1.0
-  },
-  "Plittersdorf": {
-   "supermarket": {
-    "m": 265,
-    "name": "REWE City"
-   },
-   "supermarkets_1km": 3,
-   "primary_school": {
-    "m": 460,
-    "name": "Gotenschule"
-   },
-   "secondary_school": {
-    "m": 470,
-    "name": "Nicolaus-Cusanus-Gymnasium"
-   },
-   "kindergarten": {
-    "m": 114,
+    "m": 450,
     "name": "Kath. Kindergarten St. Evergislus"
    },
    "kindergartens_1km": 6,
    "pharmacy": {
-    "m": 313,
-    "name": "Donatus-Apotheke"
+    "m": 55,
+    "name": "Turm-Apotheke"
    },
-   "doctors_1km": 3,
-   "cafes_restaurants_1km": 11,
+   "doctors_1km": 4,
+   "cafes_restaurants_1km": 13,
    "rail": {
-    "m": 1200,
-    "name": "Wurzerstraße"
+    "m": 1106,
+    "name": "Niederdollendorf"
    },
-   "bus_stops_500m": 16,
+   "bus_stops_500m": 11,
    "forest": {
-    "m": 1433,
-    "name": "Wald"
+    "m": 1630,
+    "name": "Stadtwald"
    },
    "park": {
-    "m": 171,
+    "m": 229,
     "name": ""
    },
-   "hbf_km": 5.8,
+   "hbf_km": 6.2,
    "godesberg_km": 1.6
   },
   "Mehlem": {
    "supermarket": {
-    "m": 184,
-    "name": "EDEKA"
+    "m": 153,
+    "name": "Frischmarkt Mehlem"
    },
-   "supermarkets_1km": 7,
+   "supermarkets_1km": 4,
    "primary_school": {
-    "m": 264,
-    "name": "KGS Am Domhof"
+    "m": 341,
+    "name": "École de Gaulle-Adenauer"
    },
    "secondary_school": {
-    "m": 1687,
+    "m": 1876,
     "name": "Konrad-Adenauer-Gymnasium"
    },
    "kindergarten": {
-    "m": 115,
+    "m": 266,
     "name": "Monti-Haus"
    },
-   "kindergartens_1km": 11,
+   "kindergartens_1km": 9,
    "pharmacy": {
-    "m": 209,
+    "m": 88,
     "name": "Alte Apotheke"
    },
-   "doctors_1km": 10,
-   "cafes_restaurants_1km": 10,
+   "doctors_1km": 11,
+   "cafes_restaurants_1km": 8,
    "rail": {
-    "m": 913,
-    "name": "Bonn-Mehlem"
+    "m": 881,
+    "name": "Königswinter Denkmal"
    },
-   "bus_stops_500m": 11,
+   "bus_stops_500m": 9,
    "forest": {
-    "m": 208,
+    "m": 400,
     "name": "Wald"
    },
    "park": {
-    "m": 63,
+    "m": 7,
     "name": "Mehlemer Dorfplatz"
    },
-   "hbf_km": 10.1,
-   "godesberg_km": 3.2
+   "hbf_km": 10.2,
+   "godesberg_km": 3.4
   },
   "Heiderhof": {
    "supermarket": {
-    "m": 2358,
+    "m": 83,
     "name": "EDEKA Bock"
-   },
-   "supermarkets_1km": 0,
-   "primary_school": {
-    "m": 1853,
-    "name": "Katholische Grundschule Pech"
-   },
-   "secondary_school": {
-    "m": 2095,
-    "name": "Aloisiuskolleg"
-   },
-   "kindergarten": {
-    "m": 1653,
-    "name": "Kindergarten Elterninitiative Waldkiga Laubfrösche"
-   },
-   "kindergartens_1km": 0,
-   "pharmacy": {
-    "m": 2398,
-    "name": "Akazien-Apotheke"
-   },
-   "doctors_1km": 0,
-   "cafes_restaurants_1km": 0,
-   "rail": null,
-   "bus_stops_500m": 0,
-   "forest": {
-    "m": 35,
-    "name": "Kottenforst"
-   },
-   "park": {
-    "m": 1953,
-    "name": "Schweinheimer Platz"
-   },
-   "hbf_km": 7.2,
-   "godesberg_km": 3.0
-  },
-  "Muffendorf": {
-   "supermarket": {
-    "m": 687,
-    "name": "Netto Marken-Discount"
    },
    "supermarkets_1km": 1,
    "primary_school": {
-    "m": 799,
+    "m": 120,
+    "name": "Gemeinschaftsgrundschule Heiderhof"
+   },
+   "secondary_school": {
+    "m": 1382,
+    "name": "Konrad-Adenauer-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 108,
+    "name": "Kindertagesstätte Frieden Christi"
+   },
+   "kindergartens_1km": 4,
+   "pharmacy": {
+    "m": 124,
+    "name": "Akazien-Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 4,
+   "rail": {
+    "m": 1997,
+    "name": "Stadthalle"
+   },
+   "bus_stops_500m": 10,
+   "forest": {
+    "m": 250,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 154,
+    "name": ""
+   },
+   "hbf_km": 8.6,
+   "godesberg_km": 2.4
+  },
+  "Muffendorf": {
+   "supermarket": {
+    "m": 634,
+    "name": "Netto Marken-Discount"
+   },
+   "supermarkets_1km": 3,
+   "primary_school": {
+    "m": 710,
     "name": "Robert-Koch-Schule"
    },
    "secondary_school": {
     "m": 576,
-    "name": "Amos-Comenius-Gymnasium"
+    "name": "Konrad-Adenauer-Gymnasium"
    },
    "kindergarten": {
-    "m": 243,
+    "m": 40,
     "name": "Kita St. Martin"
    },
    "kindergartens_1km": 10,
    "pharmacy": {
-    "m": 191,
+    "m": 429,
     "name": "Martin-Apotheke"
    },
-   "doctors_1km": 7,
-   "cafes_restaurants_1km": 8,
+   "doctors_1km": 6,
+   "cafes_restaurants_1km": 9,
    "rail": {
-    "m": 970,
+    "m": 1153,
     "name": "Stadthalle"
    },
-   "bus_stops_500m": 15,
+   "bus_stops_500m": 14,
    "forest": {
-    "m": 425,
+    "m": 379,
     "name": "Wald"
    },
    "park": {
-    "m": 235,
-    "name": "Parkanlage der ehemaligen Kommende Muffendorf"
+    "m": 31,
+    "name": "Remi-Baert-Platz"
    },
-   "hbf_km": 7.9,
-   "godesberg_km": 1.3
+   "hbf_km": 8.2,
+   "godesberg_km": 1.5
   },
   "Lannesdorf": {
    "supermarket": {
-    "m": 105,
+    "m": 99,
     "name": "Netto City"
    },
-   "supermarkets_1km": 7,
+   "supermarkets_1km": 6,
    "primary_school": {
-    "m": 177,
+    "m": 163,
     "name": "Lyngsbergschule"
    },
    "secondary_school": {
-    "m": 792,
+    "m": 809,
     "name": "Konrad-Adenauer-Gymnasium"
    },
    "kindergarten": {
-    "m": 137,
+    "m": 84,
     "name": "Kath. Kindergarten Herz Jesu"
    },
-   "kindergartens_1km": 11,
+   "kindergartens_1km": 10,
    "pharmacy": {
-    "m": 95,
+    "m": 89,
     "name": "St. Anna-Apotheke"
    },
    "doctors_1km": 0,
    "cafes_restaurants_1km": 7,
    "rail": {
-    "m": 871,
+    "m": 936,
     "name": "Bonn-Mehlem"
    },
-   "bus_stops_500m": 9,
+   "bus_stops_500m": 8,
    "forest": {
-    "m": 462,
+    "m": 422,
     "name": "Wald"
    },
    "park": {
-    "m": 874,
+    "m": 864,
     "name": "Parkanlage der ehemaligen Kommende Muffendorf"
    },
    "hbf_km": 9.2,
@@ -983,167 +980,167 @@
   },
   "Rüngsdorf": {
    "supermarket": {
-    "m": 38,
-    "name": "Aldi Süd"
+    "m": 159,
+    "name": "Feinkost Schüller (Edeka)"
    },
-   "supermarkets_1km": 3,
+   "supermarkets_1km": 2,
    "primary_school": {
-    "m": 54,
+    "m": 817,
     "name": "Andreasschule"
    },
    "secondary_school": {
-    "m": 294,
-    "name": "Johannes-Rau-Schule"
+    "m": 809,
+    "name": "Gertrud-Bäumer-Realschule"
    },
    "kindergarten": {
-    "m": 282,
-    "name": "Kindertageseinrichtung Sozialdienst Kath. Frauen e.V."
+    "m": 142,
+    "name": "Kath. Kindergarten Margarete-Winkler-Kindergarten St. Andreas"
    },
-   "kindergartens_1km": 6,
+   "kindergartens_1km": 9,
    "pharmacy": {
-    "m": 433,
+    "m": 532,
+    "name": "Linden-Apotheke"
+   },
+   "doctors_1km": 6,
+   "cafes_restaurants_1km": 20,
+   "rail": {
+    "m": 825,
+    "name": "Bonn-Bad Godesberg"
+   },
+   "bus_stops_500m": 3,
+   "forest": {
+    "m": 1153,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 314,
+    "name": ""
+   },
+   "hbf_km": 7.4,
+   "godesberg_km": 0.9
+  },
+  "Pennenfeld": {
+   "supermarket": {
+    "m": 116,
+    "name": "Netto Marken-Discount"
+   },
+   "supermarkets_1km": 3,
+   "primary_school": {
+    "m": 208,
+    "name": "Robert-Koch-Schule"
+   },
+   "secondary_school": {
+    "m": 128,
+    "name": "Gerdrud-Bäumer-Schule"
+   },
+   "kindergarten": {
+    "m": 57,
+    "name": "Kindertagesstätte Wolkenburg"
+   },
+   "kindergartens_1km": 8,
+   "pharmacy": {
+    "m": 111,
     "name": "Deutschherren-Apotheke"
    },
-   "doctors_1km": 8,
-   "cafes_restaurants_1km": 10,
+   "doctors_1km": 9,
+   "cafes_restaurants_1km": 8,
    "rail": {
-    "m": 1034,
+    "m": 883,
     "name": "Stadthalle"
    },
    "bus_stops_500m": 16,
    "forest": {
-    "m": 549,
+    "m": 858,
     "name": "Wald"
    },
    "park": {
-    "m": 31,
+    "m": 390,
     "name": ""
    },
-   "hbf_km": 8.1,
-   "godesberg_km": 1.3
-  },
-  "Pennenfeld": {
-   "supermarket": {
-    "m": 740,
-    "name": "REWE"
-   },
-   "supermarkets_1km": 5,
-   "primary_school": {
-    "m": 1564,
-    "name": "Robert-Koch-Schule"
-   },
-   "secondary_school": {
-    "m": 193,
-    "name": "Aloisiuskolleg"
-   },
-   "kindergarten": {
-    "m": 310,
-    "name": "Kindergarten am Leuchtturm"
-   },
-   "kindergartens_1km": 7,
-   "pharmacy": {
-    "m": 650,
-    "name": "Kurpark-Apotheke"
-   },
-   "doctors_1km": 18,
-   "cafes_restaurants_1km": 34,
-   "rail": {
-    "m": 802,
-    "name": "Stadthalle"
-   },
-   "bus_stops_500m": 6,
-   "forest": {
-    "m": 216,
-    "name": "Wald"
-   },
-   "park": {
-    "m": 52,
-    "name": ""
-   },
-   "hbf_km": 7.0,
-   "godesberg_km": 1.0
+   "hbf_km": 8.0,
+   "godesberg_km": 1.2
   },
   "Beuel-Mitte": {
    "supermarket": {
-    "m": 179,
-    "name": "Alnatura Super Natur Markt"
+    "m": 46,
+    "name": "EDEKA"
    },
-   "supermarkets_1km": 10,
+   "supermarkets_1km": 9,
    "primary_school": {
-    "m": 353,
-    "name": "Gemeinschaftsgrundschule Paul-Gerhardt"
+    "m": 248,
+    "name": "Josefschule"
    },
    "secondary_school": {
-    "m": 1214,
+    "m": 1153,
     "name": "Beethoven-Gymnasium"
    },
    "kindergarten": {
-    "m": 164,
-    "name": "Kindergarten Elterninitiative Aktion Regenbogen e.V."
+    "m": 355,
+    "name": "Beueler Pänz"
    },
-   "kindergartens_1km": 15,
+   "kindergartens_1km": 14,
    "pharmacy": {
-    "m": 185,
-    "name": "Apotheke zur Alten Post"
+    "m": 12,
+    "name": "Apotheke am KAP"
    },
-   "doctors_1km": 27,
-   "cafes_restaurants_1km": 38,
+   "doctors_1km": 28,
+   "cafes_restaurants_1km": 52,
    "rail": {
-    "m": 185,
-    "name": "Beuel Rathaus"
+    "m": 33,
+    "name": "Konrad-Adenauer-Platz"
    },
-   "bus_stops_500m": 23,
+   "bus_stops_500m": 19,
    "forest": {
-    "m": 975,
+    "m": 1228,
     "name": "Wald"
    },
    "park": {
-    "m": 75,
+    "m": 157,
     "name": "Synagogenplatz"
    },
-   "hbf_km": 1.9,
-   "godesberg_km": 6.5
+   "hbf_km": 1.7,
+   "godesberg_km": 6.7
   },
   "Holzlar": {
    "supermarket": {
-    "m": 174,
-    "name": "Lidl"
+    "m": 153,
+    "name": "PENNY"
    },
    "supermarkets_1km": 3,
    "primary_school": {
-    "m": 721,
-    "name": "Marktschule"
+    "m": 593,
+    "name": "Katholische Grundschule Holzlar, OGS"
    },
    "secondary_school": {
-    "m": 1162,
+    "m": 1678,
     "name": "Integrierte Gesamtschule Bonn-Beuel"
    },
    "kindergarten": {
-    "m": 151,
-    "name": ""
+    "m": 216,
+    "name": "Städtische KiTa Ennertzwerge"
    },
    "kindergartens_1km": 5,
    "pharmacy": {
-    "m": 685,
-    "name": "Guten Tag Apotheke Bonn Pützchen"
+    "m": 338,
+    "name": "Holzlarer Apotheke"
    },
    "doctors_1km": 2,
-   "cafes_restaurants_1km": 4,
+   "cafes_restaurants_1km": 3,
    "rail": {
-    "m": 1177,
+    "m": 1674,
     "name": "Hangelar West"
    },
    "bus_stops_500m": 9,
    "forest": {
-    "m": 25,
+    "m": 218,
     "name": "Wald"
    },
    "park": {
-    "m": 208,
-    "name": ""
+    "m": 120,
+    "name": "Siebenwegekreuzplatz"
    },
-   "hbf_km": 5.0,
-   "godesberg_km": 7.1
+   "hbf_km": 5.3,
+   "godesberg_km": 6.8
   },
   "Wachtberg": {
    "supermarket": {
@@ -1182,86 +1179,976 @@
   },
   "Alfter": {
    "supermarket": {
-    "m": 441,
+    "m": 66,
     "name": "EDEKA Mohr"
    },
    "supermarkets_1km": 1,
    "primary_school": {
-    "m": 610,
+    "m": 241,
     "name": "Anna-Schule"
    },
    "secondary_school": {
-    "m": 2091,
+    "m": 2099,
     "name": "Gymnasium Alfter"
    },
    "kindergarten": {
-    "m": 411,
+    "m": 67,
     "name": ""
    },
-   "kindergartens_1km": 12,
+   "kindergartens_1km": 11,
    "pharmacy": {
-    "m": 490,
+    "m": 103,
     "name": "Bären-Apotheke"
    },
    "doctors_1km": 2,
-   "cafes_restaurants_1km": 9,
+   "cafes_restaurants_1km": 10,
    "rail": {
-    "m": 1280,
+    "m": 905,
     "name": "Alfter/Alanus Hochschule"
    },
-   "bus_stops_500m": 8,
+   "bus_stops_500m": 14,
    "forest": {
-    "m": 516,
-    "name": "Wald"
+    "m": 615,
+    "name": "Kottenforst"
    },
    "park": {
-    "m": 53,
+    "m": 114,
     "name": ""
    },
-   "hbf_km": 6.5,
-   "godesberg_km": 12.2
+   "hbf_km": 6.2,
+   "godesberg_km": 12.0
   },
   "Meckenheim": {
    "supermarket": {
-    "m": 392,
-    "name": "durra Markt"
+    "m": 237,
+    "name": "PENNY"
    },
-   "supermarkets_1km": 8,
+   "supermarkets_1km": 4,
    "primary_school": {
-    "m": 379,
+    "m": 491,
     "name": "Katholische Grundschule Meckenheim (Geb. 3)"
    },
    "secondary_school": {
-    "m": 1005,
+    "m": 1369,
     "name": "Geschwister-Scholl-Hauptschule"
    },
    "kindergarten": {
-    "m": 165,
+    "m": 229,
     "name": "Kindergarten Villa Regenbogen"
    },
-   "kindergartens_1km": 8,
+   "kindergartens_1km": 6,
    "pharmacy": {
-    "m": 359,
+    "m": 199,
     "name": "Christophorus Apotheke"
    },
-   "doctors_1km": 15,
-   "cafes_restaurants_1km": 27,
+   "doctors_1km": 2,
+   "cafes_restaurants_1km": 16,
    "rail": {
-    "m": 895,
+    "m": 524,
     "name": "Meckenheim"
    },
-   "bus_stops_500m": 4,
+   "bus_stops_500m": 6,
    "forest": {
-    "m": 1437,
+    "m": 1798,
     "name": "Wald"
    },
    "park": {
-    "m": 61,
+    "m": 176,
     "name": ""
    },
-   "hbf_km": 12.9,
-   "godesberg_km": 11.4
+   "hbf_km": 13.0,
+   "godesberg_km": 11.6
+  },
+  "Auerberg": {
+   "supermarket": {
+    "m": 207,
+    "name": "Hozain"
+   },
+   "supermarkets_1km": 5,
+   "primary_school": {
+    "m": 1776,
+    "name": "Katholische Grundschule Buschdorf"
+   },
+   "secondary_school": {
+    "m": 555,
+    "name": "Kath. Hauptschule St.Hedwig"
+   },
+   "kindergarten": {
+    "m": 53,
+    "name": "Kinderbetreuung Bonn Auerberg"
+   },
+   "kindergartens_1km": 10,
+   "pharmacy": {
+    "m": 231,
+    "name": "Auerberg-Apotheke"
+   },
+   "doctors_1km": 6,
+   "cafes_restaurants_1km": 8,
+   "rail": {
+    "m": 172,
+    "name": "Kopenhagener Straße"
+   },
+   "bus_stops_500m": 18,
+   "forest": {
+    "m": 1251,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 116,
+    "name": ""
+   },
+   "hbf_km": 3.2,
+   "godesberg_km": 10.0
+  },
+  "Beuel-Ost": {
+   "supermarket": {
+    "m": 313,
+    "name": "PENNY"
+   },
+   "supermarkets_1km": 7,
+   "primary_school": {
+    "m": 707,
+    "name": "Gemeinschaftsgrundschule Paul-Gerhardt"
+   },
+   "secondary_school": {
+    "m": 819,
+    "name": "Sankt-Adelheid-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 355,
+    "name": "Kita Sankt Paulus"
+   },
+   "kindergartens_1km": 9,
+   "pharmacy": {
+    "m": 1017,
+    "name": "Adelheidis-Apotheke"
+   },
+   "doctors_1km": 4,
+   "cafes_restaurants_1km": 23,
+   "rail": {
+    "m": 611,
+    "name": "Bonn-Beuel"
+   },
+   "bus_stops_500m": 17,
+   "forest": {
+    "m": 434,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 691,
+    "name": ""
+   },
+   "hbf_km": 2.9,
+   "godesberg_km": 6.4
+  },
+  "Castell": {
+   "supermarket": {
+    "m": 339,
+    "name": "Edeka Fuchs"
+   },
+   "supermarkets_1km": 9,
+   "primary_school": {
+    "m": 1949,
+    "name": "Josefschule"
+   },
+   "secondary_school": {
+    "m": 409,
+    "name": "Marie-Kahle-Gesamtschule"
+   },
+   "kindergarten": {
+    "m": 58,
+    "name": "Bafin-Kindergarten"
+   },
+   "kindergartens_1km": 12,
+   "pharmacy": {
+    "m": 200,
+    "name": "Hummel-Apotheke"
+   },
+   "doctors_1km": 11,
+   "cafes_restaurants_1km": 27,
+   "rail": {
+    "m": 172,
+    "name": "Husarenstraße"
+   },
+   "bus_stops_500m": 12,
+   "forest": {
+    "m": 1149,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 263,
+    "name": "Garten der Erinnerung"
+   },
+   "hbf_km": 2.0,
+   "godesberg_km": 8.5
+  },
+  "Buschdorf": {
+   "supermarket": {
+    "m": 457,
+    "name": "PENNY"
+   },
+   "supermarkets_1km": 2,
+   "primary_school": {
+    "m": 177,
+    "name": "Katholische Grundschule Buschdorf"
+   },
+   "secondary_school": {
+    "m": 1086,
+    "name": "Freiherr-vom-Stein-Realschule"
+   },
+   "kindergarten": {
+    "m": 111,
+    "name": "Städtischer Kindergarten Von-den-Driesch-Straße"
+   },
+   "kindergartens_1km": 7,
+   "pharmacy": {
+    "m": 53,
+    "name": "Buschdorfer Apotheke"
+   },
+   "doctors_1km": 2,
+   "cafes_restaurants_1km": 2,
+   "rail": {
+    "m": 381,
+    "name": "Buschdorf"
+   },
+   "bus_stops_500m": 18,
+   "forest": {
+    "m": 1561,
+    "name": "NSG Herseler Werth"
+   },
+   "park": {
+    "m": 207,
+    "name": ""
+   },
+   "hbf_km": 4.5,
+   "godesberg_km": 11.3
+  },
+  "Dransdorf": {
+   "supermarket": {
+    "m": 200,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 5,
+   "primary_school": {
+    "m": 91,
+    "name": "Kettelerschule - Inklusive Gemeinschaftsgrundschule"
+   },
+   "secondary_school": {
+    "m": 1134,
+    "name": "Bertolt-Brecht-Gesamtschule"
+   },
+   "kindergarten": {
+    "m": 93,
+    "name": "Kath. Kindergarten St. Antonius"
+   },
+   "kindergartens_1km": 6,
+   "pharmacy": {
+    "m": 301,
+    "name": "Antonius-Apotheke"
+   },
+   "doctors_1km": 2,
+   "cafes_restaurants_1km": 8,
+   "rail": {
+    "m": 137,
+    "name": "Dransdorf"
+   },
+   "bus_stops_500m": 10,
+   "forest": null,
+   "park": {
+    "m": 142,
+    "name": "Kettelerplatz"
+   },
+   "hbf_km": 3.5,
+   "godesberg_km": 9.7
+  },
+  "Geislar": {
+   "supermarket": {
+    "m": 1266,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": {
+    "m": 1647,
+    "name": "Reserviert für Aussenstelle Adelheidis Grundschule"
+   },
+   "secondary_school": {
+    "m": 1286,
+    "name": "Realschule Beuel"
+   },
+   "kindergarten": {
+    "m": 170,
+    "name": "Kath. Kindergarten St. Joseph"
+   },
+   "kindergartens_1km": 2,
+   "pharmacy": {
+    "m": 1174,
+    "name": "Lintel's Stifts-Apotheke"
+   },
+   "doctors_1km": 0,
+   "cafes_restaurants_1km": 1,
+   "rail": {
+    "m": 1176,
+    "name": "Bonn-Vilich"
+   },
+   "bus_stops_500m": 5,
+   "forest": {
+    "m": 510,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 1254,
+    "name": ""
+   },
+   "hbf_km": 3.9,
+   "godesberg_km": 8.9
+  },
+  "Graurheindorf": {
+   "supermarket": {
+    "m": 730,
+    "name": "REWE"
+   },
+   "supermarkets_1km": 3,
+   "primary_school": {
+    "m": 1948,
+    "name": "Gemeinschaftsgrundschule Siegauenschule"
+   },
+   "secondary_school": {
+    "m": 1020,
+    "name": "Kath. Hauptschule St.Hedwig"
+   },
+   "kindergarten": {
+    "m": 450,
+    "name": "Städt. Kindergarten An der Rheindorfer Burg"
+   },
+   "kindergartens_1km": 11,
+   "pharmacy": {
+    "m": 713,
+    "name": "Apotheke Neue Mitte"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 8,
+   "rail": {
+    "m": 449,
+    "name": "Heinrich-Hertz-Europakolleg"
+   },
+   "bus_stops_500m": 11,
+   "forest": {
+    "m": 541,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 231,
+    "name": ""
+   },
+   "hbf_km": 3.1,
+   "godesberg_km": 9.7
+  },
+  "Hochkreuz": {
+   "supermarket": {
+    "m": 736,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 1,
+   "primary_school": {
+    "m": 1004,
+    "name": "Gotenschule"
+   },
+   "secondary_school": {
+    "m": 904,
+    "name": "Elisabeth-Selbert-Gesamtschule"
+   },
+   "kindergarten": {
+    "m": 471,
+    "name": "Kindertageseinrichtung der Bundesministerien"
+   },
+   "kindergartens_1km": 4,
+   "pharmacy": {
+    "m": 752,
+    "name": "Stern-Apotheke"
+   },
+   "doctors_1km": 3,
+   "cafes_restaurants_1km": 11,
+   "rail": {
+    "m": 638,
+    "name": "Max-Löbner-Straße"
+   },
+   "bus_stops_500m": 19,
+   "forest": {
+    "m": 668,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 189,
+    "name": "Friesdorfer Park"
+   },
+   "hbf_km": 4.7,
+   "godesberg_km": 2.3
+  },
+  "Hoholz": {
+   "supermarket": {
+    "m": 1742,
+    "name": "EDEKA"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": {
+    "m": 343,
+    "name": "Gemeinschaftsgrundschule Om Berg"
+   },
+   "secondary_school": null,
+   "kindergarten": {
+    "m": 367,
+    "name": "Kindertageseinrichtung Veilchenweg"
+   },
+   "kindergartens_1km": 2,
+   "pharmacy": {
+    "m": 1836,
+    "name": "Holzlarer Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 1,
+   "rail": null,
+   "bus_stops_500m": 9,
+   "forest": {
+    "m": 253,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 459,
+    "name": ""
+   },
+   "hbf_km": 7.3,
+   "godesberg_km": 7.0
+  },
+  "Küdinghoven": {
+   "supermarket": {
+    "m": 1301,
+    "name": "REWE"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": {
+    "m": 1791,
+    "name": "Gemeinschaftsgrundschule Paul-Gerhardt"
+   },
+   "secondary_school": {
+    "m": 1525,
+    "name": "Ernst-Kalkuhl-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 167,
+    "name": "Kath. Kindergarten St. Adelheidis"
+   },
+   "kindergartens_1km": 2,
+   "pharmacy": {
+    "m": 276,
+    "name": "Sonnen-Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 4,
+   "rail": {
+    "m": 457,
+    "name": "Schießbergweg"
+   },
+   "bus_stops_500m": 5,
+   "forest": {
+    "m": 211,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 889,
+    "name": "Freizeitpark Rheinaue (Beueler Seite)"
+   },
+   "hbf_km": 3.7,
+   "godesberg_km": 5.1
+  },
+  "Lessenich": {
+   "supermarket": {
+    "m": 871,
+    "name": "PENNY"
+   },
+   "supermarkets_1km": 3,
+   "primary_school": {
+    "m": 1412,
+    "name": "Offene Ganztagsschule Oedekoven"
+   },
+   "secondary_school": {
+    "m": 1025,
+    "name": "Helmholtz-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 69,
+    "name": "Kath. Kindergarten St. Laurentius"
+   },
+   "kindergartens_1km": 5,
+   "pharmacy": {
+    "m": 112,
+    "name": "Roncalli-Apotheke"
+   },
+   "doctors_1km": 21,
+   "cafes_restaurants_1km": 6,
+   "rail": {
+    "m": 749,
+    "name": "Bonn Helmholtzstraße"
+   },
+   "bus_stops_500m": 12,
+   "forest": {
+    "m": 1445,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 21,
+    "name": ""
+   },
+   "hbf_km": 4.0,
+   "godesberg_km": 9.2
+  },
+  "Limperich": {
+   "supermarket": {
+    "m": 407,
+    "name": "REWE"
+   },
+   "supermarkets_1km": 3,
+   "primary_school": {
+    "m": 1120,
+    "name": "Gemeinschaftsgrundschule Paul-Gerhardt"
+   },
+   "secondary_school": {
+    "m": 720,
+    "name": "Kardinal-Frings-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 446,
+    "name": "Kita Rheinpiraten"
+   },
+   "kindergartens_1km": 6,
+   "pharmacy": {
+    "m": 315,
+    "name": "Aesculap-Apotheke"
+   },
+   "doctors_1km": 2,
+   "cafes_restaurants_1km": 6,
+   "rail": {
+    "m": 32,
+    "name": "Limperich"
+   },
+   "bus_stops_500m": 1,
+   "forest": {
+    "m": 185,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 620,
+    "name": ""
+   },
+   "hbf_km": 2.8,
+   "godesberg_km": 5.3
+  },
+  "Medinghoven": {
+   "supermarket": {
+    "m": 686,
+    "name": "REWE"
+   },
+   "supermarkets_1km": 5,
+   "primary_school": {
+    "m": 457,
+    "name": "FCSB Grundschule im Schöntalweg"
+   },
+   "secondary_school": {
+    "m": 441,
+    "name": "Margot-Barnard-Realschule"
+   },
+   "kindergarten": {
+    "m": 95,
+    "name": "Wunderland"
+   },
+   "kindergartens_1km": 6,
+   "pharmacy": {
+    "m": 44,
+    "name": "Hardt-Apotheke"
+   },
+   "doctors_1km": 4,
+   "cafes_restaurants_1km": 13,
+   "rail": {
+    "m": 834,
+    "name": "Bonn-Duisdorf"
+   },
+   "bus_stops_500m": 14,
+   "forest": {
+    "m": 180,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 167,
+    "name": ""
+   },
+   "hbf_km": 5.1,
+   "godesberg_km": 9.3
+  },
+  "Holtorf": {
+   "supermarket": {
+    "m": 1516,
+    "name": "PENNY"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": {
+    "m": 885,
+    "name": "Grundschule Holzlar"
+   },
+   "secondary_school": {
+    "m": 2380,
+    "name": "Ernst-Kalkuhl-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 527,
+    "name": "Städt. Kindergarten Waldzwerge"
+   },
+   "kindergartens_1km": 2,
+   "pharmacy": {
+    "m": 1192,
+    "name": "Holzlarer Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 1,
+   "rail": {
+    "m": 2154,
+    "name": "Ramersdorf"
+   },
+   "bus_stops_500m": 6,
+   "forest": {
+    "m": 147,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 1004,
+    "name": ""
+   },
+   "hbf_km": 5.8,
+   "godesberg_km": 5.8
+  },
+  "Nordstadt": {
+   "supermarket": {
+    "m": 157,
+    "name": "EDEKA Center Mohr"
+   },
+   "supermarkets_1km": 19,
+   "primary_school": {
+    "m": 855,
+    "name": "Michaelschule"
+   },
+   "secondary_school": {
+    "m": 396,
+    "name": "Abendrealschule"
+   },
+   "kindergarten": {
+    "m": 103,
+    "name": "Kath. Kindertagesstätte St. Helena"
+   },
+   "kindergartens_1km": 9,
+   "pharmacy": {
+    "m": 109,
+    "name": "Ellerhof Apotheke"
+   },
+   "doctors_1km": 20,
+   "cafes_restaurants_1km": 65,
+   "rail": {
+    "m": 319,
+    "name": "Bonn West"
+   },
+   "bus_stops_500m": 16,
+   "forest": {
+    "m": 2266,
+    "name": "Stadtwald"
+   },
+   "park": {
+    "m": 345,
+    "name": ""
+   },
+   "hbf_km": 1.2,
+   "godesberg_km": 8.0
+  },
+  "Oberkassel": {
+   "supermarket": {
+    "m": 397,
+    "name": "Rewe"
+   },
+   "supermarkets_1km": 2,
+   "primary_school": {
+    "m": 270,
+    "name": "Gottfried-Kinkel-Grundschule"
+   },
+   "secondary_school": {
+    "m": 843,
+    "name": "Ernst-Kalkuhl-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 76,
+    "name": "Ev. Kindergarten Oberkassel"
+   },
+   "kindergartens_1km": 5,
+   "pharmacy": {
+    "m": 228,
+    "name": "Kreuz-Apotheke"
+   },
+   "doctors_1km": 2,
+   "cafes_restaurants_1km": 12,
+   "rail": {
+    "m": 238,
+    "name": "Oberkassel Mitte"
+   },
+   "bus_stops_500m": 3,
+   "forest": {
+    "m": 400,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 9,
+    "name": ""
+   },
+   "hbf_km": 5.4,
+   "godesberg_km": 3.2
+  },
+  "Pützchen": {
+   "supermarket": {
+    "m": 703,
+    "name": "REWE"
+   },
+   "supermarkets_1km": 3,
+   "primary_school": {
+    "m": 453,
+    "name": "Marktschule"
+   },
+   "secondary_school": {
+    "m": 305,
+    "name": "Sankt-Adelheid-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 295,
+    "name": "Kath. Kindertagesstätte St. Adelheid"
+   },
+   "kindergartens_1km": 2,
+   "pharmacy": {
+    "m": 120,
+    "name": "Adelheidis-Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 8,
+   "rail": {
+    "m": 1261,
+    "name": "Vilich-Müldorf"
+   },
+   "bus_stops_500m": 13,
+   "forest": {
+    "m": 1,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 1,
+    "name": "St. Adelheid Park"
+   },
+   "hbf_km": 3.9,
+   "godesberg_km": 6.6
+  },
+  "Ramersdorf": {
+   "supermarket": {
+    "m": 1167,
+    "name": "Netto City"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": {
+    "m": 1583,
+    "name": "Gottfried-Kinkel-Grundschule"
+   },
+   "secondary_school": {
+    "m": 921,
+    "name": "Ernst-Kalkuhl-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 395,
+    "name": "Städtische Kindertagesstätte Weidenweg 10"
+   },
+   "kindergartens_1km": 3,
+   "pharmacy": {
+    "m": 597,
+    "name": "Sonnen-Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 9,
+   "rail": {
+    "m": 308,
+    "name": "Ramersdorf"
+   },
+   "bus_stops_500m": 7,
+   "forest": {
+    "m": 274,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 642,
+    "name": ""
+   },
+   "hbf_km": 4.1,
+   "godesberg_km": 4.6
+  },
+  "Schwarzrheindorf": {
+   "supermarket": {
+    "m": 499,
+    "name": "Edeka Kipping"
+   },
+   "supermarkets_1km": 1,
+   "primary_school": {
+    "m": 1498,
+    "name": "Josefschule"
+   },
+   "secondary_school": {
+    "m": 650,
+    "name": "Realschule Beuel"
+   },
+   "kindergarten": {
+    "m": 129,
+    "name": "Kath. Kindergarten Montessorikinderhaus"
+   },
+   "kindergartens_1km": 9,
+   "pharmacy": {
+    "m": 776,
+    "name": "Lintel's Stifts-Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 9,
+   "rail": {
+    "m": 778,
+    "name": "Adelheidisstraße"
+   },
+   "bus_stops_500m": 7,
+   "forest": {
+    "m": 309,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 69,
+    "name": ""
+   },
+   "hbf_km": 2.6,
+   "godesberg_km": 8.0
+  },
+  "Tannenbusch": {
+   "supermarket": {
+    "m": 432,
+    "name": "Spar-Paradies XXL"
+   },
+   "supermarkets_1km": 11,
+   "primary_school": {
+    "m": 928,
+    "name": "Carl-Schurz-Schule Gemeinschaftsgrundschule der Stadt Bonn"
+   },
+   "secondary_school": {
+    "m": 129,
+    "name": "Bertolt-Brecht-Gesamtschule"
+   },
+   "kindergarten": {
+    "m": 80,
+    "name": "Kindertageseinrichtung An der Düne"
+   },
+   "kindergartens_1km": 11,
+   "pharmacy": {
+    "m": 98,
+    "name": "Charlotten-Apotheke"
+   },
+   "doctors_1km": 8,
+   "cafes_restaurants_1km": 13,
+   "rail": {
+    "m": 577,
+    "name": "Tannenbusch Süd"
+   },
+   "bus_stops_500m": 16,
+   "forest": null,
+   "park": {
+    "m": 991,
+    "name": "Kettelerplatz"
+   },
+   "hbf_km": 3.6,
+   "godesberg_km": 10.2
+  },
+  "Vilich": {
+   "supermarket": {
+    "m": 322,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 2,
+   "primary_school": {
+    "m": 1498,
+    "name": "Reserviert für Aussenstelle Adelheidis Grundschule"
+   },
+   "secondary_school": {
+    "m": 406,
+    "name": "Realschule Beuel"
+   },
+   "kindergarten": {
+    "m": 218,
+    "name": "Kath. Kindergarten St. Peter"
+   },
+   "kindergartens_1km": 6,
+   "pharmacy": {
+    "m": 238,
+    "name": "Lintel's Stifts-Apotheke"
+   },
+   "doctors_1km": 0,
+   "cafes_restaurants_1km": 8,
+   "rail": {
+    "m": 330,
+    "name": "Vilich"
+   },
+   "bus_stops_500m": 5,
+   "forest": {
+    "m": 133,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 409,
+    "name": ""
+   },
+   "hbf_km": 3.2,
+   "godesberg_km": 7.9
+  },
+  "Vilich-Müldorf": {
+   "supermarket": {
+    "m": 1163,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": {
+    "m": 321,
+    "name": "Reserviert für Aussenstelle Adelheidis Grundschule"
+   },
+   "secondary_school": {
+    "m": 772,
+    "name": "Integrierte Gesamtschule Bonn-Beuel"
+   },
+   "kindergarten": {
+    "m": 19,
+    "name": "Kath. Kindergarten St. Maria Königin"
+   },
+   "kindergartens_1km": 4,
+   "pharmacy": {
+    "m": 1342,
+    "name": "Lintel's Stifts-Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 1,
+   "rail": {
+    "m": 357,
+    "name": "Vilich-Müldorf"
+   },
+   "bus_stops_500m": 4,
+   "forest": {
+    "m": 341,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 292,
+    "name": "Müldorfer Anger"
+   },
+   "hbf_km": 4.3,
+   "godesberg_km": 8.1
   }
  },
- "source": "OpenStreetMap via Overpass API (© OpenStreetMap contributors, ODbL). Distances are straight-line from the approximate district centre, read 2026-12-02."
+ "source": "OpenStreetMap via Overpass API (© OpenStreetMap contributors, ODbL). Distances are straight-line from the approximate district centre, read 2026-12-27."
 }

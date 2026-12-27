@@ -130,6 +130,7 @@ tr.hl td:first-child { font-weight: 600; }
 .badge.new { background: var(--accent); color: #fff; }
 .badge.down { background: color-mix(in srgb, var(--good) 18%, transparent); color: var(--good); }
 .badge.up { background: color-mix(in srgb, var(--bad) 15%, transparent); color: var(--bad); }
+.badge.off { background: color-mix(in srgb, var(--warn) 18%, transparent); color: var(--warn); }
 .badge.on { background: none; color: var(--good); padding-inline: 0; }
 a.badge { text-decoration: none; }
 .badge.fit { background: color-mix(in srgb, var(--renovation) 16%, transparent); color: var(--renovation); }
