@@ -167,14 +167,17 @@ DISTRICT_ALIASES: dict[str, str] = {
     "Züllighoven": "Wachtberg",
 }
 
+# Neighbouring towns covered as a whole (their villages aren't told apart).
+TOWNS: dict[str, str] = {"53343": "Wachtberg", "53347": "Alfter", "53340": "Meckenheim"}
+
 _STREET = re.compile(r"(stra(ß|ss)e|str\.|weg\b|allee|platz|gasse|ring\b|ufer|chaussee|\d)", re.IGNORECASE)
 
 
 def in_area(zip_code: str | None) -> bool:
-    """Bonn (531xx, 532xx) and Wachtberg (53343)."""
+    """Bonn (531xx, 532xx) and the neighbours in ``TOWNS``."""
     if not zip_code:
         return False
-    return zip_code.startswith(("531", "532")) or zip_code == "53343"
+    return zip_code.startswith(("531", "532")) or zip_code in TOWNS
 
 
 def zip_area(zip_code: str | None) -> str:
@@ -186,8 +189,9 @@ def zip_area(zip_code: str | None) -> str:
         ("53225", "53227", "53229"): "Beuel",
         ("53123", "53125"): "Hardtberg",
         ("53117", "53119"): "Bonn-Nord",
-        ("53343",): "Wachtberg",
     }
+    if zip_code in TOWNS:
+        return TOWNS[zip_code]
     return next((name for zips, name in areas.items() if zip_code in zips), "Bonn")
 
 
@@ -206,6 +210,8 @@ def clean_location(raw: str) -> tuple[str | None, str | None]:
     raw = raw.replace("\xa0", " ").strip()
     zm = re.search(r"\b(5\d{4})\b", raw)
     zip_code = zm.group(1) if zm else None
+    if zip_code in TOWNS:
+        return zip_code, TOWNS[zip_code]
     parts = [p.strip() for p in re.split(r"[,()]", raw) if p.strip()]
     # Drop parts that look like a street or a house number (but keep the bare zip code).
     safe = [p for p in parts if not _STREET.search(re.sub(r"\b5\d{4}\b", "", p))]
@@ -239,6 +245,7 @@ _NEW_BUILD = re.compile(
     r"|noch zu (?:errichten|bauen)|wird (?:neu )?errichtet|hausbau|bauen sie|ihr (?:neues )?traumhaus|livinghaus"
     r"|\berstbezug\b(?! nach)"
     r"|doppelhauspartner|partner gesucht|bereits reserviert|individuell geplant|maßgeschneidert|hanse ?haus|designhaus"
+    r"|hauspreis|baunebenkosten|erdarbeiten|allkauf|bodenplatte"
     r"|schwörer|kampa|okal|streif|viebrockhaus|town ?& ?country|massa ?haus|fertighaus",
     re.IGNORECASE,
 )
@@ -247,6 +254,16 @@ _NEW_BUILD = re.compile(
 def is_new_build(text: str) -> bool:
     """Off-plan or still-to-be-built offers (a renovated 'Erstbezug nach Sanierung' is not one)."""
     return bool(_NEW_BUILD.search(text))
+
+
+_EXISTING = re.compile(r"moderni|sanier|renov|gepflegt|baujahr|\bbj\b", re.IGNORECASE)
+
+
+def is_catalogue_price(kind: str, price: int | None, title: str) -> bool:
+    """Builders add up house + plot, so catalogue houses cost 684.724 €; owners ask for round sums (or …999 €)."""
+    if kind != "house" or not price or _EXISTING.search(title):
+        return False
+    return price % 50 != 0 and price % 100 != 99
 
 
 def squash(text: str, limit: int = 140) -> str:

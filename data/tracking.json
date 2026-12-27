@@ -8,17 +8,19 @@
  "roettgen-two-family": {
   "status": "listed",
   "price": 620000,
-  "price_since": "2026-12-09",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "kleinanzeigen",
+  "source": "sz",
   "sources": [
    "immowelt",
-   "kleinanzeigen"
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.kleinanzeigen.de/s-anzeige/freistehendes-ein-zweifamilienhaus-mit-schoenem-garten-in-ruhiglage-bonn-roettgen/3593650215-208-23726",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/freistehendes-ein-zweifamilienhaus-mit-schoenem-garten-in-ruhiglage-bonn-roettgen-GX9DYD",
   "keys": [
    "immowelt:f8dbd91c-ad79-4f73-83dd-634a464ed4b7",
-   "kleinanzeigen:3593650215"
+   "kleinanzeigen:3593650215",
+   "sz:GX9DYD"
   ]
  },
  "roettgener-maisonette": {
@@ -38,17 +40,19 @@
  "roettgen-1950-fixer": {
   "status": "listed",
   "price": 399000,
-  "price_since": "2026-11-29",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "kleinanzeigen",
+  "source": "sz",
   "sources": [
    "immowelt",
-   "kleinanzeigen"
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.kleinanzeigen.de/s-anzeige/familienidyll-in-ruhiger-lage-von-bonn-roettgen/3341436789-208-23726",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/familienidyll-in-ruhiger-lage-von-bonn-roettgen-GRWTR8",
   "keys": [
    "immowelt:94c79fc0-70af-438e-83ac-7ded9bc8c903",
-   "kleinanzeigen:3341436789"
+   "kleinanzeigen:3341436789",
+   "sz:GRWTR8"
   ]
  },
  "ippendorf-1900-fixer": {
@@ -114,17 +118,19 @@
  "lengsdorf-house": {
   "status": "listed",
   "price": 478000,
-  "price_since": "2026-11-15",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "immowelt",
+  "source": "sz",
   "sources": [
    "immowelt",
-   "kleinanzeigen"
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.immowelt.de/expose/e8f2220b-4565-4cd3-bd6b-a190258b08bf",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/familienleben-mit-freiraum-in-bonn-lengsdorf-H84GN4",
   "keys": [
    "immowelt:e8f2220b-4565-4cd3-bd6b-a190258b08bf",
-   "kleinanzeigen:3569266146"
+   "kleinanzeigen:3569266146",
+   "sz:H84GN4"
   ]
  },
  "heiderhof-whole-floor": {
@@ -172,17 +178,19 @@
  "schweinheim-studio": {
   "status": "listed",
   "price": 575000,
-  "price_since": "2026-11-29",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "kleinanzeigen",
+  "source": "sz",
   "sources": [
    "immowelt",
-   "kleinanzeigen"
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.kleinanzeigen.de/s-anzeige/top-preis-einzigartiges-ensemble-grosszuegige-etagenwohnung-mit-separatem-appartement-/3522245212-196-23755",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/top-preis-einzigartiges-ensemble-grosszuegige-etagenwohnung-mit-separatem-appartement-GTNKSP",
   "keys": [
    "immowelt:a8d2ac30-d398-4c0f-8dff-8fa15fab6320",
-   "kleinanzeigen:3522245212"
+   "kleinanzeigen:3522245212",
+   "sz:GTNKSP"
   ]
  },
  "lengsdorf-flat": {
@@ -299,18 +307,21 @@
  "mehlem-200": {
   "status": "listed",
   "price": 475000,
-  "price_since": "2026-12-07",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "immowelt",
+  "source": "sz",
   "sources": [
    "immowelt",
-   "kleinanzeigen"
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.immowelt.de/expose/08fba197-3666-460b-beff-00ce599407f7",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/6-zimmer-wohnung-mit-panoramablick-modernisierungspotenzial-option-auf-2-wohneinheiten-H7SWPP",
   "keys": [
    "immowelt:08fba197-3666-460b-beff-00ce599407f7",
    "immowelt:15f762e6-f11d-4124-8d96-6a7e5da9baa1",
-   "kleinanzeigen:3568048601"
+   "kleinanzeigen:3568048601",
+   "sz:H7SWPP",
+   "sz:H9PMDB"
   ]
  },
  "venusberg-house": {
@@ -319,15 +330,17 @@
  "ippendorf-fixer-598": {
   "status": "listed",
   "price": 598000,
-  "price_since": "2026-11-15",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "immowelt",
+  "source": "sz",
   "sources": [
-   "immowelt"
+   "immowelt",
+   "sz"
   ],
-  "url": "https://www.immowelt.de/expose/3492a64a-7fef-4020-a5bb-e3ce8c85832d",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/bonn-ippendorf-freistehendes-familienhaus-mit-garten-und-viel-gestaltungspotenzial-H4TL2Z",
   "keys": [
-   "immowelt:3492a64a-7fef-4020-a5bb-e3ce8c85832d"
+   "immowelt:3492a64a-7fef-4020-a5bb-e3ce8c85832d",
+   "sz:H4TL2Z"
   ]
  },
  "ippendorf-midterrace": {
@@ -364,17 +377,19 @@
  "ueckesdorf-wintergarden": {
   "status": "listed",
   "price": 659000,
-  "price_since": "2026-12-22",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "kleinanzeigen",
+  "source": "sz",
   "sources": [
    "immowelt",
-   "kleinanzeigen"
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.kleinanzeigen.de/s-anzeige/top-angebot-wohnen-mit-wintergarten-sonnengarten/3528640036-208-23728",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/top-angebot-wohnen-mit-wintergarten-sonnengarten-H5QDGL",
   "keys": [
    "immowelt:4c45510d-4cc3-40ad-8b24-f6c35cd37443",
-   "kleinanzeigen:3528640036"
+   "kleinanzeigen:3528640036",
+   "sz:H5QDGL"
   ]
  },
  "roettgen-leasehold": {
@@ -416,15 +431,17 @@
  "brueser-berg-4units": {
   "status": "listed",
   "price": 498000,
-  "price_since": "2026-11-15",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "immowelt",
+  "source": "sz",
   "sources": [
-   "immowelt"
+   "immowelt",
+   "sz"
   ],
-  "url": "https://www.immowelt.de/expose/e4734cd9-d416-476f-bacb-ead07ee2be56",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/bonn-brueser-berg-4-einheiten-4-tg-kapitalanlage-mit-aufteilungs-ertragspotenzial-H4F7XZ",
   "keys": [
-   "immowelt:e4734cd9-d416-476f-bacb-ead07ee2be56"
+   "immowelt:e4734cd9-d416-476f-bacb-ead07ee2be56",
+   "sz:H4F7XZ"
   ]
  },
  "rosenburg-apartments": {
@@ -447,61 +464,69 @@
  "ippendorf-186-house": {
   "status": "listed",
   "price": 679000,
-  "price_since": "2026-12-01",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "immowelt",
+  "source": "sz",
   "sources": [
-   "immowelt"
+   "immowelt",
+   "sz"
   ],
-  "url": "https://www.immowelt.de/expose/7f78d136-b552-4fad-81a9-5619e36aa307",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/bonn-ippendorf-freistehendes-einfamilienhaus-mit-architektonischem-charakter-und-grosszuegigem-garten-H9DVYQ",
   "keys": [
-   "immowelt:7f78d136-b552-4fad-81a9-5619e36aa307"
+   "immowelt:7f78d136-b552-4fad-81a9-5619e36aa307",
+   "sz:H9DVYQ"
   ]
  },
  "roettgen-164-house": {
   "status": "listed",
   "price": 629000,
-  "price_since": "2026-12-16",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "immowelt",
+  "source": "sz",
   "sources": [
    "immowelt",
-   "kleinanzeigen"
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.immowelt.de/expose/52faa38e-4eef-445a-9b45-d7def11365da",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/architektur-mit-geschichte-ein-besonderes-projekt-in-bonn-roettgen-HB6X89",
   "keys": [
    "immowelt:52faa38e-4eef-445a-9b45-d7def11365da",
-   "kleinanzeigen:3598957712"
+   "kleinanzeigen:3598957712",
+   "sz:HB6X89"
   ]
  },
  "ippendorf-dh-107": {
   "status": "listed",
   "price": 430000,
-  "price_since": "2026-12-07",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "immowelt",
+  "source": "sz",
   "sources": [
-   "immowelt"
+   "immowelt",
+   "sz"
   ],
-  "url": "https://www.immowelt.de/expose/8a1a9051-d559-496f-a653-19ce0447fce6",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/doppelhaushaelfte-am-hang-mit-eigener-hofeinfahrt-und-ausblick-am-naturpark-kottenforst-HB2YFM",
   "keys": [
-   "immowelt:8a1a9051-d559-496f-a653-19ce0447fce6"
+   "immowelt:8a1a9051-d559-496f-a653-19ce0447fce6",
+   "sz:HB2YFM"
   ]
  },
  "schweinheim-maisonette-121": {
   "status": "listed",
   "price": 349000,
-  "price_since": "2026-12-22",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-27",
-  "source": "kleinanzeigen",
+  "source": "sz",
   "sources": [
    "immowelt",
-   "kleinanzeigen"
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.kleinanzeigen.de/s-anzeige/maisonette-traum-mit-drachenfelsblick-gestalten-sie-ihr-neues-zuhause-in-bonn-bad-godesberg/3464431097-196-23742",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/maisonette-traum-mit-drachenfelsblick-gestalten-sie-ihr-neues-zuhause-in-bonn-bad-godesberg-GZRWY6",
   "keys": [
    "immowelt:e46dc131-ce2d-4def-8fba-ef368f487687",
-   "kleinanzeigen:3464431097"
+   "kleinanzeigen:3464431097",
+   "sz:GZRWY6"
   ]
  },
  "friesdorf-200-house": {

@@ -18,6 +18,7 @@ from hausfeed.core import (
     clean_location,
     de_number,
     in_area,
+    is_catalogue_price,
     is_new_build,
     parse_area,
     parse_price,
@@ -29,6 +30,7 @@ from hausfeed.repost import full_history
 from hausfeed.sources.immowelt import Immowelt
 from hausfeed.sources.kleinanzeigen import Kleinanzeigen, search_url
 from hausfeed.sources.ohnemakler import OhneMakler
+from hausfeed.sources.sz import SzImmobilien
 
 # --- helpers -------------------------------------------------------------------------------------
 
@@ -538,3 +540,87 @@ def test_getter_retries_dropped_connections_but_not_refusals() -> None:
     with pytest.raises(httpx.HTTPStatusError):
         get("https://example.test/blocked")
     assert calls.count("/blocked") == 1
+
+
+def _sz_card(ad: str, title: str, price: str, address: str, extra: str = "") -> str:
+    return f"""<div class="js-serp-item"><a class="js-item-title-link" href="/immobilien/x-{ad}?t=1">{title}</a>
+      <button data-id="{ad}" data-title="{title}" data-price="{price}&nbsp;€ : ''" data-rooms="5" data-space="130,5"
+       data-address="{address}" data-image="https://cmcdn.de/a;safescale=130x100,crop=130x100"></button>{extra}</div>"""
+
+
+def test_sz_parses_ads_and_skips_auctions_and_catalogue_houses() -> None:
+    url = "https://immobilienmarkt.sueddeutsche.de/suche/kaufen-haus-in-bonn"
+    cards = [
+        _sz_card("HAAAAA", "Bonn-Ippendorf: Familienhaus", "598.000,00", "53127 Bonn"),
+        _sz_card("HBBBBB", "Haus in ruhiger Lage", "480.000,00", "53340 Meckenheim, Merl"),
+        _sz_card("HCCCCC", "Einfamilienhaus", "650.000,00", "53119 Bonn", '<a href="/anbieter/argetra-gmbh-1"></a>'),
+        _sz_card("HDDDDD", "Familienhaus", "650.000,00", "53229 Bonn", "zzgl. Baunebenkosten"),
+        _sz_card("HEEEEE", "Haus", "500.000,00", "50667 Köln"),
+    ]
+    html = (
+        "".join(cards)
+        + '<a href="/suche/kaufen-haus-in-bonn?page=2">2</a><a href="/suche/kaufen-haus-in-bonn?page=3">3</a>'
+    )
+    page = SzImmobilien().parse(html, url)
+    by_id = {o.source_id: o for o in page.offers}
+    assert set(by_id) == {"HAAAAA", "HBBBBB", "HDDDDD"}
+    first = by_id["HAAAAA"]
+    assert (first.price, first.size_m2, first.rooms, first.district) == (598000, 130.5, 5.0, "Ippendorf")
+    assert first.url == "https://immobilienmarkt.sueddeutsche.de/immobilien/x-HAAAAA"
+    assert by_id["HBBBBB"].district == "Meckenheim"
+    assert by_id["HDDDDD"].new_build and not first.new_build
+    assert page.follow == [f"{url}?page=2", f"{url}?page=3"]
+
+
+def test_republished_copy_is_hidden_once_the_original_is_gone() -> None:
+    def rec(source: str, active: bool, size: float = 130.0) -> dict[str, object]:
+        return {
+            "source": source, "kind": "house", "zip": "53127", "size_m2": size, "price": 598000,
+            "active": active, "gone": None if active else "2026-12-20",
+        }  # fmt: skip
+
+    offers = {"immowelt:1": rec("immowelt", False), "sz:1": rec("sz", True), "sz:2": rec("sz", True, 150.0)}
+    store.hide_stale_copies(offers, "2026-12-27")
+    assert (offers["sz:1"]["active"], offers["sz:1"]["gone"]) == (False, "2026-12-20")
+    assert offers["sz:2"]["active"]  # no known original: nothing speaks against it
+    offers = {
+        "immowelt:1": rec("immowelt", False),
+        "kleinanzeigen:1": rec("kleinanzeigen", True),
+        "sz:1": rec("sz", True),
+    }
+    store.hide_stale_copies(offers, "2026-12-27")
+    assert offers["sz:1"]["active"]
+
+
+def test_homes_without_a_price_are_merged_across_portals() -> None:
+    def rec(source: str, rooms: float, size: float = 119.1) -> dict[str, object]:
+        return {
+            "source": source, "kind": "house", "zip": "53177", "size_m2": size, "rooms": rooms, "price": None,
+            "title": source, "active": True,
+        }  # fmt: skip
+
+    offers = {
+        "immowelt:1": rec("immowelt", 4.5),
+        "sz:1": rec("sz", 5.0),
+        "sz:2": rec("sz", 8.0),
+        "sz:3": rec("sz", 5.0, 99),
+    }
+    store.link_duplicates(offers)
+    assert offers["immowelt:1"]["same_as"] == ["sz:1"]
+    assert "same_as" not in offers["sz:2"] and "same_as" not in offers["sz:3"]
+
+
+@pytest.mark.parametrize(
+    ("kind", "price", "title", "expected"),
+    [
+        ("house", 684724, "Doppelhaushälfte mit Keller", True),
+        ("house", 664990, "Wo Familie auf Eleganz trifft!", True),
+        ("house", 447676, "Modernisiertes Einfamilienhaus", False),
+        ("house", 299999, "Haus", False),
+        ("house", 288750, "Reihenhaus", False),
+        ("house", None, "Haus", False),
+        ("flat", 243210, "Wohnung", False),
+    ],
+)
+def test_catalogue_prices(kind: str, price: int | None, title: str, expected: bool) -> None:
+    assert is_catalogue_price(kind, price, title) is expected

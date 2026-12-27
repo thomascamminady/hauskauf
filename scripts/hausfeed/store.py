@@ -8,13 +8,14 @@ import re
 from pathlib import Path
 from typing import Any
 
-from hausfeed.core import Offer, is_new_build
+from hausfeed.core import Offer, is_catalogue_price, is_new_build
 from hausfeed.fetch import CrawlResult
 from hausfeed.repost import link_reposts
 
 FeedDict = dict[str, Any]
 KEEP_GONE_DAYS = 60
 MAX_RUNS = 60
+COPY_SOURCES = {"sz"}  # portals that republish other portals' ads
 
 
 def load(path: Path) -> FeedDict:
@@ -43,7 +44,8 @@ def keep(offer: Offer, config: dict[str, Any]) -> bool:
         return False
     if offer.price is not None and offer.price < config.get("min_price", 0):
         return False
-    if offer.new_build and config.get("exclude_new_build", True):
+    catalogue = is_catalogue_price(offer.kind, offer.price, offer.title)
+    if (offer.new_build or catalogue) and config.get("exclude_new_build", True):
         return False
     pattern = config.get("exclude_title_regex")
     return not (pattern and re.search(pattern, offer.title, re.IGNORECASE))
@@ -51,7 +53,9 @@ def keep(offer: Offer, config: dict[str, Any]) -> bool:
 
 def keep_record(rec: FeedDict, config: dict[str, Any]) -> bool:
     """`keep` for a stored record (title-based new-build check, since the card text isn't stored)."""
-    if config.get("exclude_new_build", True) and is_new_build(rec.get("title", "")):
+    title = rec.get("title", "")
+    catalogue = is_catalogue_price(rec.get("kind", ""), rec.get("price"), title)
+    if config.get("exclude_new_build", True) and (is_new_build(title) or catalogue):
         return False
     pattern = config.get("exclude_title_regex")
     return not (pattern and re.search(pattern, rec.get("title", ""), re.IGNORECASE))
@@ -127,12 +131,36 @@ def merge(feed: FeedDict, results: list[CrawlResult], today: str, config: dict[s
         del offers[key]
     feed["runs"] = feed["runs"][-MAX_RUNS:]
     feed["updated"] = today
+    hide_stale_copies(offers, today)
     continues = link_reposts(offers)
     link_duplicates(offers, continues)
     stats["reposted"] = len(added & continues.keys())
     stats["new"] = len(added) - stats["reposted"]
     stats["gone"] = len(dropped - {k for key in added for k in continues.get(key, ())})
     return stats
+
+
+def hide_stale_copies(offers: dict[str, FeedDict], today: str) -> None:
+    """SZ republishes ads from other portals and keeps some after the original is gone: treat those as gone too."""
+
+    def twins(r: FeedDict) -> list[FeedDict]:
+        return [
+            o
+            for o in by_sig.get(_sig(r) or ("", "", 0), [])
+            if o["source"] not in COPY_SOURCES and abs(o["price"] - r["price"]) <= 0.03 * r["price"]
+        ]
+
+    by_sig: dict[tuple[str, str, int], list[FeedDict]] = {}
+    for r in offers.values():
+        sig = _sig(r)
+        if sig:
+            by_sig.setdefault(sig, []).append(r)
+    for r in offers.values():
+        if r["source"] in COPY_SOURCES and r.get("active"):
+            originals = twins(r)
+            if originals and not any(o.get("active") for o in originals):
+                r["active"] = False
+                r["gone"] = max((o.get("gone") or today for o in originals), default=today)
 
 
 def _sig(r: FeedDict) -> tuple[str, str, int] | None:
@@ -161,6 +189,18 @@ def link_duplicates(offers: dict[str, FeedDict], continues: dict[str, set[str]] 
                 if m != k
                 and (offers[m]["source"] != offers[k]["source"] or offers[m]["title"] == offers[k]["title"])
                 and abs(offers[m]["price"] - offers[k]["price"]) <= 0.03 * offers[k]["price"]
+            )
+    # "Price on request": the same home if size and rooms agree exactly enough on another portal.
+    unpriced: dict[tuple[str, str, float], list[str]] = {}
+    for key, r in offers.items():
+        if r.get("active") and not r.get("price") and r.get("zip") and r.get("size_m2") and r.get("rooms"):
+            unpriced.setdefault((r["kind"], r["zip"], round(r["size_m2"])), []).append(key)
+    for keys in unpriced.values():
+        for k in keys:
+            mates.setdefault(k, set()).update(
+                m
+                for m in keys
+                if offers[m]["source"] != offers[k]["source"] and abs(offers[m]["rooms"] - offers[k]["rooms"]) <= 0.5
             )
     live = [k for k in continues or {} if offers[k].get("active")]
     for k in live:

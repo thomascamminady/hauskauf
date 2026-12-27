@@ -30,6 +30,8 @@ BASE = "https://www.immowelt.de"
 PLACES = {
     "bonn": "nordrhein-westfalen/bonn-53111/ad08de2178",
     "wachtberg": "nordrhein-westfalen/wachtberg-53343/ad08de2275",
+    "alfter": "nordrhein-westfalen/alfter-53347/ad08de2258",
+    "meckenheim": "nordrhein-westfalen/meckenheim-53340/ad08de2265",
 }
 KINDS: dict[str, Kind] = {"wohnung": "flat", "haus": "house"}
 

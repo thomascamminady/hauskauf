@@ -73,7 +73,12 @@ def load(name: str) -> Any:
     return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
 
 
-SOURCE_LABELS = {"immowelt": "Immowelt", "kleinanzeigen": "Kleinanzeigen", "ohnemakler": "ohne-makler"}
+SOURCE_LABELS = {
+    "immowelt": "Immowelt",
+    "kleinanzeigen": "Kleinanzeigen",
+    "ohnemakler": "ohne-makler",
+    "sz": "SZ Immobilienmarkt",
+}
 FEED_FIELDS = [
     "source",
     "url",
@@ -245,8 +250,8 @@ def main(out: str = "overview.html", private_model: str | None = None, updated: 
     data = payload(pm, updated)
     target = ROOT / out
     target.parent.mkdir(parents=True, exist_ok=True)
-    # Homes that are offline or sold aren't sent to the page at all; the CSV export keeps every row.
-    shown = [r for r in data["listings"] if r["category"] != "sold" and r.get("now", {}).get("status") != "gone"]
+    # Only homes confirmed online are sent to the page; the CSV export keeps every row.
+    shown = [r for r in data["listings"] if r["category"] != "sold" and r.get("now", {}).get("status") == "listed"]
     target.write_text(render("template.html", {**data, "listings": shown}), encoding="utf-8")
     feed = feed_payload(data["listings"], data["market"])
     if feed is not None:

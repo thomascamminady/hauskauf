@@ -10,7 +10,7 @@ from selectolax.lexbor import LexborHTMLParser, LexborNode
 from hausfeed.core import Kind, Offer, Page, clean_location, in_area, is_new_build, parse_area, parse_price, squash
 
 BASE = "https://www.ohne-makler.net"
-PLACES = ["bonn", "wachtberg"]
+PLACES = ["bonn", "wachtberg", "alfter", "meckenheim"]
 SLUGS: dict[Kind, str] = {"flat": "wohnung-kaufen", "house": "haus-kaufen"}
 MAX_PAGES = 15
 

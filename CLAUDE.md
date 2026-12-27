@@ -48,14 +48,21 @@ from `private/` into tracked files, commit messages, issues or PR descriptions.
   `uv run --with numpy --with matplotlib --with fire python private/compute.py`, then `uv run scripts/build.py`.
   The page only shows shortlist entries that have model results.
 - **Offer feed:** `uv run scripts/scrape.py` (all portals, ~5 min) or `--sources=immowelt --max_requests=5 --dry_run`.
-  Runs every other day on GitHub Actions for Immowelt and ohne-makler (Kleinanzeigen blocks GitHub's servers, so the owner's Mac refreshes it daily via `scripts/refresh_local.sh install`, or on request via `/refresh-data`) (`refresh-data.yml`; neighbourhood facts on the 1st of the month) and commits `data/feed.json` + rebuilt pages. To refresh on demand use the project skill `/refresh-data` (`.claude/skills/refresh-data/SKILL.md`). Add a portal by writing a `Source`
+  Runs every other day on GitHub Actions for Immowelt, ohne-makler and SZ Immobilienmarkt (Kleinanzeigen blocks GitHub's servers, so the owner's Mac refreshes it daily via `scripts/refresh_local.sh install`, or on request via `/refresh-data`) (`refresh-data.yml`; neighbourhood facts on the 1st of the month) and commits `data/feed.json` + rebuilt pages. To refresh on demand use the project skill `/refresh-data` (`.claude/skills/refresh-data/SKILL.md`). Add a portal by writing a `Source`
   (`seeds()` + pure `parse(html, url) -> Page`) in `scripts/hausfeed/sources/`, registering it in `sources/__init__.py`,
   and adding a synthetic fixture test. Never store street addresses or contact names; `clean_location` reduces
   locations to postcode + district. ImmoScout24 blocks automated access – don't try to get around it.
-  Off-plan / unfinished new builds are dropped (`core.is_new_build`, config `exclude_new_build`).
+  Off-plan / unfinished new builds are dropped (`core.is_new_build`, config `exclude_new_build`); so are
+  prefab catalogue houses, recognised by calculated prices (`core.is_catalogue_price`).
 - **Only available homes are shown** (owner's rule). Offline and sold homes aren't sent to the pages. The feed decides this
   automatically; for homes it can't see (ImmoScout24, broker sites) set `"offline"` or `"online": "YYYY-MM-DD"` in
-  `listings.json` (`online` counts for 14 days). Unconfirmed homes only appear in the folded list under the ranking.
+  `listings.json` (`online` counts for 14 days). Homes that can't be confirmed aren't shown at all.
+- **Area:** Bonn, Wachtberg, Alfter, Meckenheim. To add a town: `core.TOWNS` (postcode), the place lists in all adapters,
+  `location_score` in `feed_config.json`, a centre in `data/market.json`, then `uv run scripts/amenities.py`.
+- **SZ Immobilienmarkt** republishes other portals' ads (mostly Immowelt): foreclosures and prefab catalogues are dropped,
+  copies whose original is gone are hidden (`store.hide_stale_copies`).
+- **Refusing portals, leave alone:** ImmoScout24, immobilien.de, Engel & Völkers, meinestadt, Neubaukompass; von Poll's
+  robots.txt forbids its search.
 - **Kleinanzeigen paging:** the pager only links five pages, so the adapter computes pages from the result total. A crawl
   with any failed page never marks offers gone. Deleted ads redirect to a category page.
 - **Photos:** offers carry the portal's photo URL (hotlinked, never copied). Shortlist homes get `image` by hand

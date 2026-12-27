@@ -3,7 +3,7 @@
  "min_size_m2": 70,
  "min_price": 100000,
  "max_price": 1500000,
- "exclude_title_regex": "fertighaus|massa ?haus|livinghaus|town ?& ?country|projektiert|bauträger|hausbau|ihr traumhaus|baupartner|bauplatz|grundstück (gesucht|für)|tiny ?house|zwangsversteigerung|ferienwohnung|mobilheim",
+ "exclude_title_regex": "fertighaus|massa ?haus|livinghaus|town ?& ?country|projektiert|bauträger|hausbau|ihr traumhaus|baupartner|bauplatz|grundstück (gesucht|für)|tiny ?house|zwangsversteigerung|ferienwohnung|mobilheim|haus-projekt|ihre chance auf (den immobilienkauf|eine (attraktive immobilie|besondere gelegenheit))|immobilienchance|individuell\\w* .{0,60}(nach ihren|geplant)|eh-?40 und sonderw|mehrfamilienhaus .{0,30}nach ihren",
  "location_score": {
   "Ippendorf": 5,
   "Venusberg": 5,
@@ -34,6 +34,7 @@
   "Beuel-Mitte": 2,
   "Holzlar": 2,
   "Alfter": 2,
+  "Meckenheim": 2,
   "Heiderhof": 1.5
  },
  "location_score_about": "Area fit 0–5 per district, same rubric as the shortlist scores (CLAUDE.md)."

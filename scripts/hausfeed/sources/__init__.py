@@ -6,8 +6,9 @@ from hausfeed.core import Source
 from hausfeed.sources.immowelt import Immowelt
 from hausfeed.sources.kleinanzeigen import Kleinanzeigen
 from hausfeed.sources.ohnemakler import OhneMakler
+from hausfeed.sources.sz import SzImmobilien
 
-ALL: list[Source] = [Immowelt(), Kleinanzeigen(), OhneMakler()]
+ALL: list[Source] = [Immowelt(), Kleinanzeigen(), OhneMakler(), SzImmobilien()]
 
 
 def by_name(names: list[str] | None = None) -> list[Source]:

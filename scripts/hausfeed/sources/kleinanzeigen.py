@@ -22,7 +22,7 @@ from hausfeed.core import (
 
 BASE = "https://www.kleinanzeigen.de"
 # (slug, location id) – ids from /s-ort-empfehlungen.json
-PLACES = {"bonn": 1038, "wachtberg": 1661}
+PLACES = {"bonn": 1038, "wachtberg": 1661, "alfter": 1630, "meckenheim": 1682}
 CATEGORIES: dict[Kind, tuple[str, int]] = {"flat": ("wohnung-kaufen", 196), "house": ("haus-kaufen", 208)}
 MAX_PAGES = 40
 PER_PAGE = 25

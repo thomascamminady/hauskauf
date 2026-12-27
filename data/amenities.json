@@ -1220,6 +1220,47 @@
    },
    "hbf_km": 6.5,
    "godesberg_km": 12.2
+  },
+  "Meckenheim": {
+   "supermarket": {
+    "m": 392,
+    "name": "durra Markt"
+   },
+   "supermarkets_1km": 8,
+   "primary_school": {
+    "m": 379,
+    "name": "Katholische Grundschule Meckenheim (Geb. 3)"
+   },
+   "secondary_school": {
+    "m": 1005,
+    "name": "Geschwister-Scholl-Hauptschule"
+   },
+   "kindergarten": {
+    "m": 165,
+    "name": "Kindergarten Villa Regenbogen"
+   },
+   "kindergartens_1km": 8,
+   "pharmacy": {
+    "m": 359,
+    "name": "Christophorus Apotheke"
+   },
+   "doctors_1km": 15,
+   "cafes_restaurants_1km": 27,
+   "rail": {
+    "m": 895,
+    "name": "Meckenheim"
+   },
+   "bus_stops_500m": 4,
+   "forest": {
+    "m": 1437,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 61,
+    "name": ""
+   },
+   "hbf_km": 12.9,
+   "godesberg_km": 11.4
   }
  },
  "source": "OpenStreetMap via Overpass API (© OpenStreetMap contributors, ODbL). Distances are straight-line from the approximate district centre, read 2026-12-02."

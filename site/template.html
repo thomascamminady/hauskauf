@@ -34,7 +34,6 @@
     </div>
     <p class="note" id="track-note"></p>
     <div class="tablewrap"><table id="rank-table"></table></div>
-    <details class="more" id="unconfirmed" hidden></details>
     <div class="legend"><span><i style="background:var(--text-3)"></i>Money</span><span><i style="background:var(--flat)"></i>The home</span><span><i style="background:var(--renovation)"></i>Neighbourhood</span><span><i style="background:var(--warn)"></i>Risk</span><span class="note">Score bar = where the points come from (hover for the breakdown). ▲▼ = places moved versus the default weights.</span></div>
     <p class="note">Click a column header to sort. <b>Monthly</b> = everything you'd pay per month – mortgage (70 % of the all-in cost at 4.15 %, 3 % repayment) plus running costs (service charge, heating, tax, insurance, repairs reserve). For your own down payment use “Calculate”. Range under “20 yrs” = worst/best of 9 market scenarios.</p>
   </div>
@@ -177,11 +176,9 @@ const TYPE_LABEL = {flat: "Flat", house: "House", renovation: "Renovation", inve
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const typeColor = t => css("--" + (t === "investment" || t === "sold" ? "muted" : t));
 const SHORT = {};
-// Only homes confirmed as available are shown; offline ones aren't even in the data. Homes that can't be checked
-// automatically (ImmoScout24 only) are listed separately under the ranking.
+// Only homes confirmed as available are shown; the others aren't even in the data.
 const available = l => l.now?.status === "listed";
 const shortlist = DATA.listings.filter(l => l.category === "shortlist" && DATA.model[l.id] && available(l));
-const unconfirmed = DATA.listings.filter(l => !available(l));
 shortlist.forEach(l => SHORT[l.id] = l.short || l.title);
 
 // ---------- weights & scores ----------
@@ -265,7 +262,7 @@ const hero = l => l.image
   ? `<a class="hero" href="${esc((l.also_on || [])[0]?.url || l.url)}" target="_blank" rel="noopener" style="background-image:url('${esc(l.image)}')" title="Photo from the portal – opens the listing"></a>`
   : `<div class="hero">${QC.districtMap(l.lat, l.lon, `${l.district} – approximate area, no photo available`)}</div>`;
 // ---------- is it still for sale? (data/tracking.json, matched from the offer feed at build time) ----------
-const PORTALS = {immowelt: "Immowelt", kleinanzeigen: "Kleinanzeigen", ohnemakler: "ohne-makler"};
+const PORTALS = {immowelt: "Immowelt", kleinanzeigen: "Kleinanzeigen", ohnemakler: "ohne-makler", sz: "SZ Immobilienmarkt"};
 const newPrice = l => l.now?.status === "listed" && l.now.price && Math.abs(l.now.price / l.asking - 1) >= 0.003 ? l.now.price : null;
 const askNow = l => newPrice(l) ?? l.asking;
 const day = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "short"});
@@ -318,10 +315,6 @@ function renderRanking() {
   t.querySelectorAll("th.sortable").forEach(th => th.onclick = () => { const k = th.dataset.k; if (sortKey === k) sortDir *= -1; else { sortKey = k; sortDir = -1; } renderRanking(); });
   const drops = shortlist.filter(newPrice).length;
   $("#track-note").innerHTML = `Only homes that are still online: <b>${shortlist.length}</b>${drops ? `, ${drops} with a new price` : ""}. Offline homes are removed automatically.`;
-  $("#unconfirmed").hidden = !unconfirmed.length;
-  $("#unconfirmed").innerHTML = `<summary>${unconfirmed.length} more homes I can't confirm are still available</summary>
-    <p class="note">They're only on portals that can't be checked automatically, mostly ImmoScout24, so they're left out of the ranking, map and charts.</p>
-    <ul>${unconfirmed.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)} ↗</a> <span class="note">${esc(l.district)} · ${fmtK(l.asking)} in November${l.category === "shortlist" ? " · was on the shortlist" : ""}</span></li>`).join("")}</ul>`;
   if (!rs.length) return;
   const top = [...rs].sort((a, b) => b.c - a.c);
   const best$ = [...rs].sort((a, b) => b.m.vs_ref_20y - a.m.vs_ref_20y)[0], bestQ = [...rs].sort((a, b) => b.q - a.q)[0];
@@ -402,7 +395,7 @@ function renderMarket() {
     el("text", {x: X(v.eur) + 6, y: y + 15}, s).textContent = "€" + v.eur.toLocaleString("en-US") + "  " + (v.trend || "");
   });
   if (city) { el("line", {x1: X(city), x2: X(city), y1: P.t, y2: H0 - P.b, class: "zero"}, s); el("text", {x: X(city), y: H0 - 26, class: "lab", "text-anchor": "middle"}, s).textContent = "Bonn average €" + city.toLocaleString("en-US"); }
-  $("#market-table").innerHTML = `<thead><tr><th>District</th><th class="num">Flats €/m²</th><th class="num">Trend</th><th class="num">Median flat</th><th class="num">Houses €/m²</th><th class="num">Trend</th><th class="num">Median house</th><th class="num">New listings 30 d (flats / houses)</th></tr></thead><tbody>${Object.entries(M.districts).sort((a, b) => (b[1].flat?.eur || 0) - (a[1].flat?.eur || 0)).map(([n, v]) => `<tr><td>${esc(n)}</td><td class="num">${fmtE(v.flat?.eur)}</td><td class="num">${esc(v.flat?.trend)}</td><td class="num">${esc(v.flat?.median_m2)}</td><td class="num">${fmtE(v.house?.eur)}</td><td class="num">${esc(v.house?.trend)}</td><td class="num">${esc(v.house?.median_m2)}</td><td class="num">${esc(v.flat?.new30)} / ${esc(v.house?.new30)}</td></tr>`).join("")}</tbody>`;
+  $("#market-table").innerHTML = `<thead><tr><th>District</th><th class="num">Flats €/m²</th><th class="num">Trend</th><th class="num">Median flat</th><th class="num">Houses €/m²</th><th class="num">Trend</th><th class="num">Median house</th><th class="num">New listings 30 d (flats / houses)</th></tr></thead><tbody>${Object.entries(M.districts).filter(([, v]) => v.flat || v.house).sort((a, b) => (b[1].flat?.eur || 0) - (a[1].flat?.eur || 0)).map(([n, v]) => `<tr><td>${esc(n)}</td><td class="num">${fmtE(v.flat?.eur)}</td><td class="num">${esc(v.flat?.trend)}</td><td class="num">${esc(v.flat?.median_m2)}</td><td class="num">${fmtE(v.house?.eur)}</td><td class="num">${esc(v.house?.trend)}</td><td class="num">${esc(v.house?.median_m2)}</td><td class="num">${esc(v.flat?.new30)} / ${esc(v.house?.new30)}</td></tr>`).join("")}</tbody>`;
 }
 document.querySelectorAll("#mk-kind button").forEach(b => b.onclick = () => { mkKind = b.dataset.k; document.querySelectorAll("#mk-kind button").forEach(x => x.classList.toggle("on", x === b)); renderMarket(); });
 
