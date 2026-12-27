@@ -2166,9 +2166,9 @@
  },
  {
   "id": "ippendorf-186-house",
-  "category": "screened",
-  "type": "house",
-  "title": "Detached house, 186 m² on 577 m² plot",
+  "category": "shortlist",
+  "type": "renovation",
+  "title": "Detached 186 m² house, energy class H",
   "district": "Ippendorf",
   "portal": "Immowelt",
   "url": "https://www.immowelt.de/expose/7f78d136-b552-4fad-81a9-5619e36aa307",
@@ -2177,7 +2177,6 @@
   "plot_m2": 577,
   "rooms": 5.5,
   "energy_class": "H",
-  "reason": "New find – energy class H, not yet evaluated in detail.",
   "first_seen": "2026-12-01",
   "lat": 50.7015,
   "lon": 7.0807,
@@ -2193,15 +2192,69 @@
   "built": "not stated",
   "service_charge": null,
   "broker_pct": 3.57,
-  "highlights": [],
-  "risks": [],
-  "checks": []
+  "highlights": [
+   "Detached, 186 m² on a 577 m² plot",
+   "Below the Ippendorf house average per m²"
+  ],
+  "risks": [
+   "Energy class H: heating, windows and insulation probably due",
+   "Renovation budget (~€230k) is an estimate; year and condition not confirmed"
+  ],
+  "checks": [
+   "Year built, heating type and age",
+   "Energy certificate",
+   "Surveyor + contractor quote before offering",
+   "Roof, wiring, damp in basement"
+  ],
+  "short": "Ippendorf 186 m² house",
+  "area_note": "",
+  "bedrooms": "not stated",
+  "heating": "not stated",
+  "energy": "Class H (value not read)",
+  "availability": "Not stated",
+  "extras": null,
+  "private_sale": false,
+  "verdict": "Best located of the three, but expensive once the energy renovation is included.",
+  "features": {
+   "guests": {
+    "s": 3,
+    "why": "186 m² and 5.5 rooms leave space for guests; bathrooms not stated"
+   },
+   "office": {
+    "s": 4,
+    "why": "5.5 rooms on 186 m²"
+   },
+   "garden": {
+    "s": 5,
+    "why": "Detached on a 577 m² plot, large garden"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "Layout not described; assumed several floors"
+   },
+   "condition": {
+    "s": 1.5,
+    "why": "Energy class H; year and heating not confirmed"
+   },
+   "quiet": {
+    "s": 3,
+    "why": "Street not described"
+   },
+   "location": {
+    "s": 5,
+    "why": "Ippendorf: top of the list"
+   },
+   "risk": {
+    "s": 2,
+    "why": "Condition not confirmed; renovation budget (~€230k) is an estimate"
+   }
+  }
  },
  {
   "id": "roettgen-164-house",
-  "category": "screened",
-  "type": "house",
-  "title": "Detached house, 164 m² on 800 m² plot",
+  "category": "shortlist",
+  "type": "renovation",
+  "title": "1958 architect bungalow, partly stripped out",
   "district": "Röttgen",
   "portal": "Immowelt",
   "url": "https://www.immowelt.de/expose/52faa38e-4eef-445a-9b45-d7def11365da",
@@ -2210,7 +2263,6 @@
   "plot_m2": 800,
   "rooms": 7,
   "energy_class": "H",
-  "reason": "New find – energy class H, large plot, not yet evaluated in detail.",
   "first_seen": "2026-12-16",
   "lat": 50.6783,
   "lon": 7.0718,
@@ -2223,12 +2275,67 @@
   ],
   "image": "https://mms.immowelt.de/d/5/f/5/d5f52c4f-95a2-4e4c-af9a-ecbed7c21f56.jpg?w=480&h=360",
   "baths": "not stated",
-  "built": "not stated",
+  "built": "1958 (extended 1988)",
   "service_charge": null,
   "broker_pct": 3.57,
-  "highlights": [],
-  "risks": [],
-  "checks": []
+  "highlights": [
+   "800 m² plot close to the Kottenforst",
+   "52 m² living room with fireplace and gallery"
+  ],
+  "risks": [
+   "Needs full renovation and is already partly stripped out; the ad also suggests demolition",
+   "Renovation budget (~€360k) is an estimate",
+   "Price plus works exceed what renovated houses in Röttgen usually cost"
+  ],
+  "checks": [
+   "Surveyor: is the building worth keeping?",
+   "What may be built on the plot (Bauvoranfrage)",
+   "Contractor quote before offering",
+   "Will a bank finance it in this state?"
+  ],
+  "short": "Röttgen 1958 bungalow",
+  "area_note": "Very quiet residential area by the Kottenforst",
+  "bedrooms": "not stated",
+  "heating": "Electric",
+  "energy": "384 kWh/m²·yr (demand, H)",
+  "availability": "Not stated",
+  "extras": "Garage",
+  "private_sale": false,
+  "verdict": "Really a building plot with an old house on it; only for a new-build project or a much lower price.",
+  "features": {
+   "guests": {
+    "s": 3.5,
+    "why": "7 rooms in separate wings; number of bathrooms not stated"
+   },
+   "office": {
+    "s": 5,
+    "why": "7 rooms, flexible use"
+   },
+   "garden": {
+    "s": 5,
+    "why": "800 m² plot with mature garden"
+   },
+   "stepfree": {
+    "s": 4,
+    "why": "Bungalow; only the gallery is upstairs"
+   },
+   "condition": {
+    "s": 0,
+    "why": "Needs full renovation, partly stripped out; 384 kWh/m²·yr, electric heating"
+   },
+   "quiet": {
+    "s": 5,
+    "why": "Ad describes a very quiet residential area"
+   },
+   "location": {
+    "s": 5,
+    "why": "Röttgen: top of the list, close to the Kottenforst"
+   },
+   "risk": {
+    "s": 0.5,
+    "why": "May be a teardown; large and uncertain renovation budget"
+   }
+  }
  },
  {
   "id": "ippendorf-dh-107",
@@ -2302,9 +2409,9 @@
  },
  {
   "id": "friesdorf-200-house",
-  "category": "screened",
-  "type": "house",
-  "title": "Detached house, 200 m² on 708 m² plot",
+  "category": "shortlist",
+  "type": "renovation",
+  "title": "Gutted 200 m² house with permits",
   "district": "Friesdorf",
   "portal": "Immowelt",
   "url": "https://www.immowelt.de/expose/837d1457-9f7a-4519-8f76-287b32c50229",
@@ -2312,7 +2419,6 @@
   "size_m2": 200,
   "plot_m2": 708,
   "rooms": 8,
-  "reason": "New find – large house, good €/m²; energy data missing, not yet evaluated.",
   "first_seen": "2026-11-15",
   "lat": 50.697,
   "lon": 7.1254,
@@ -2325,11 +2431,66 @@
   ],
   "image": "https://mms.immowelt.de/9/3/3/5/93351609-666b-42df-a88a-863b56721771.png?w=480&h=360",
   "baths": "not stated",
-  "built": "not stated",
+  "built": "c. 1950 (per ad excerpts)",
   "service_charge": null,
   "broker_pct": 3.57,
-  "highlights": [],
-  "risks": [],
-  "checks": []
+  "highlights": [
+   "Ad says conversion and new build are already approved",
+   "708 m² plot"
+  ],
+  "risks": [
+   "Gutted: only the shell with roof and windows remains (per ad excerpts)",
+   "Renovation budget (~€400k) is an estimate",
+   "Many months of paying rent and loan together"
+  ],
+  "checks": [
+   "See both building permits and their expiry dates",
+   "Detached or semi-detached? Ads disagree",
+   "Contractor quote before offering",
+   "Why did the current owner stop?"
+  ],
+  "short": "Friesdorf 200 m² shell",
+  "area_note": "",
+  "bedrooms": "not stated",
+  "heating": "None confirmed (gutted)",
+  "energy": "not stated",
+  "availability": "Immediately",
+  "extras": null,
+  "private_sale": false,
+  "verdict": "A building project, not a house to move into; too expensive at the asking price.",
+  "features": {
+   "guests": {
+    "s": 4,
+    "why": "200 m² and 8 rooms; layout can still be planned"
+   },
+   "office": {
+    "s": 5,
+    "why": "8 rooms"
+   },
+   "garden": {
+    "s": 5,
+    "why": "708 m² plot"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "House over several floors assumed; layout could still change"
+   },
+   "condition": {
+    "s": 0,
+    "why": "Gutted down to the shell"
+   },
+   "quiet": {
+    "s": 3,
+    "why": "Street not described"
+   },
+   "location": {
+    "s": 4,
+    "why": "Friesdorf: fine"
+   },
+   "risk": {
+    "s": 0.5,
+    "why": "Full building project; large and uncertain budget"
+   }
+  }
  }
 ]
