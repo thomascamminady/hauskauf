@@ -18,6 +18,7 @@ USER_AGENT = (
 HEADERS = {"User-Agent": USER_AGENT, "Accept-Language": "de-DE,de;q=0.9,en;q=0.8", "Accept": "text/html"}
 
 Getter = Callable[[str], str]
+RETRY_WAITS = (5.0, 20.0, 60.0)  # seconds before each new try after a dropped connection
 
 
 @dataclass(slots=True)
@@ -34,10 +35,20 @@ class CrawlResult:
         return self.complete and self.requests > 0 and not self.errors
 
 
-def http_getter(client: httpx.Client, delay: float) -> Getter:
+def http_getter(client: httpx.Client, delay: float, sleep: Callable[[float], None] = time.sleep) -> Getter:
+    """Dropped connections (Mac asleep, network just back) are retried. An answer from the portal never is:
+    a 403 or 429 means it doesn't want the request."""
+
     def get(url: str) -> str:
-        time.sleep(delay * (0.75 + random.random() / 2))
-        r = client.get(url)
+        sleep(delay * (0.75 + random.random() / 2))
+        for wait in RETRY_WAITS:
+            try:
+                r = client.get(url)
+                break
+            except httpx.TransportError:
+                sleep(wait)
+        else:
+            r = client.get(url)
         r.raise_for_status()
         return r.text
 

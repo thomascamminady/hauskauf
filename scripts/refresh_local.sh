@@ -2,9 +2,10 @@
 # Daily Kleinanzeigen refresh for a Mac (the portal refuses GitHub's servers): scrape, rebuild, check, publish.
 #
 #   scripts/refresh_local.sh            run once
-#   scripts/refresh_local.sh install    run every day at 07:30 (or when the Mac next wakes up)
+#   scripts/refresh_local.sh install    run once a day, as soon as the Mac is properly awake after 07:00
 #   scripts/refresh_local.sh uninstall  stop the daily run
 #
+# Keeps the Mac awake while it runs (caffeinate): falling asleep mid-crawl drops connections.
 # Works in its own clone, so it never touches your working copy. Nothing is published if the scrape is
 # incomplete, a check fails or the feed contains something that looks like an address or a name.
 set -euo pipefail
@@ -27,8 +28,8 @@ install)
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
   <key>Label</key><string>$LABEL</string>
-  <key>ProgramArguments</key><array><string>/bin/bash</string><string>$CLONE/scripts/refresh_local.sh</string></array>
-  <key>StartCalendarInterval</key><dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>30</integer></dict>
+  <key>ProgramArguments</key><array><string>/usr/bin/caffeinate</string><string>-is</string><string>/bin/bash</string><string>$CLONE/scripts/refresh_local.sh</string><string>daily</string></array>
+  <key>StartInterval</key><integer>1800</integer>
   <key>StandardOutPath</key><string>$LOG</string>
   <key>StandardErrorPath</key><string>$LOG</string>
   <key>ProcessType</key><string>Background</string>
@@ -36,13 +37,21 @@ install)
 PLIST
   launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
   launchctl bootstrap "gui/$(id -u)" "$PLIST"
-  echo "installed: daily at 07:30, log in $LOG"
+  echo "installed: once a day after 07:00, log in $LOG"
   exit ;;
 uninstall)
   launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
   rm -f "$PLIST"
   echo "daily run removed (the clone in $BASE can be deleted)"
   exit ;;
+daily) # called every 30 minutes; goes on only if today's run is still due
+  [ "$(date +%H)" -ge 7 ] || exit 0
+  [ "$(cat "$BASE/last-success" 2>/dev/null)" != "$(date +%F)" ] || exit 0
+  # Asleep with the lid closed, macOS wakes for seconds at a time (no "Graphics"): a crawl would be cut off.
+  pmset -g systemstate | grep -q Graphics || exit 0
+  tries="$(grep -c "^$(date +%F)$" "$BASE/attempts" 2>/dev/null || true)"
+  [ "${tries:-0}" -lt 3 ] || exit 0
+  date +%F >> "$BASE/attempts" ;;
 run) ;;
 *) echo "usage: $0 [install|uninstall]" >&2; exit 2 ;;
 esac
@@ -84,6 +93,7 @@ main() {
     echo "attempt failed ($rc) – trying once more"; sleep 60; attempt
   fi
   echo "=== $(date '+%F %T') $([ "$rc" -eq 0 ] && echo published || echo "failed ($rc)")"
+  if [ "$rc" -eq 0 ]; then date +%F > "$BASE/last-success"; rm -f "$BASE/attempts"; fi
   exit "$rc"
 }
 main

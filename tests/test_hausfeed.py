@@ -6,6 +6,7 @@ import sys
 from dataclasses import replace
 from pathlib import Path
 
+import httpx
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
@@ -23,7 +24,7 @@ from hausfeed.core import (
     parse_rooms,
     squash,
 )
-from hausfeed.fetch import CrawlResult, crawl
+from hausfeed.fetch import CrawlResult, crawl, http_getter
 from hausfeed.repost import full_history
 from hausfeed.sources.immowelt import Immowelt
 from hausfeed.sources.kleinanzeigen import Kleinanzeigen, search_url
@@ -518,3 +519,22 @@ def test_track_online_flag_expires() -> None:
     home = _home(online="2026-12-01")
     assert track.status(home, {}, None, "2026-12-15")["status"] == "listed"
     assert track.status(home, {}, None, "2026-12-16")["status"] == "unknown"
+
+
+def test_getter_retries_dropped_connections_but_not_refusals() -> None:
+    calls: list[str] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        calls.append(request.url.path)
+        if request.url.path == "/blocked":
+            return httpx.Response(403)
+        if len(calls) < 3:
+            raise httpx.ReadError("Connection reset by peer")
+        return httpx.Response(200, text="ok")
+
+    get = http_getter(httpx.Client(transport=httpx.MockTransport(handler)), 0.0, lambda _: None)
+    assert get("https://example.test/list") == "ok"
+    assert len(calls) == 3
+    with pytest.raises(httpx.HTTPStatusError):
+        get("https://example.test/blocked")
+    assert calls.count("/blocked") == 1
