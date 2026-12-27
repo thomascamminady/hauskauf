@@ -2,30 +2,6 @@
  "updated": "2026-12-27",
  "runs": [
   {
-   "date": "2026-12-01",
-   "source": "immowelt",
-   "ok": true,
-   "requests": 87,
-   "offers": 395,
-   "errors": []
-  },
-  {
-   "date": "2026-12-01",
-   "source": "ohnemakler",
-   "ok": true,
-   "requests": 16,
-   "offers": 11,
-   "errors": []
-  },
-  {
-   "date": "2026-12-04",
-   "source": "immowelt",
-   "ok": true,
-   "requests": 87,
-   "offers": 396,
-   "errors": []
-  },
-  {
    "date": "2026-12-04",
    "source": "ohnemakler",
    "ok": true,
@@ -485,6 +461,30 @@
    "ok": true,
    "requests": 29,
    "offers": 10,
+   "errors": []
+  },
+  {
+   "date": "2026-12-27",
+   "source": "ohnemakler",
+   "ok": true,
+   "requests": 30,
+   "offers": 10,
+   "errors": []
+  },
+  {
+   "date": "2026-12-27",
+   "source": "sz",
+   "ok": true,
+   "requests": 54,
+   "offers": 449,
+   "errors": []
+  },
+  {
+   "date": "2026-12-27",
+   "source": "immowelt",
+   "ok": true,
+   "requests": 121,
+   "offers": 433,
    "errors": []
   }
  ],
@@ -40779,6 +40779,30 @@
     [
      "2026-12-09",
      968000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
     ]
    ],
    "reposts": 1,
@@ -40816,6 +40840,30 @@
     [
      "2026-11-15",
      918000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
     ],
     [
      "2026-12-09",
@@ -41024,7 +41072,7 @@
    "district": "Röttgen",
    "plot_m2": null,
    "energy_class": "G",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzYzMDYyL20waWJyeXdp?sig=Welz3WKfYYanISO_yfUcFOxGIyqz0014ZBoiFRWjhG8&exp=1798407640",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzYzMDYyL20waWJyeXdp?sig=TKjRJxKxn6UcAZ1sYjugdFIHVDVaq7hnvLK0sGlFvQA&exp=1798415241",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41053,7 +41101,7 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": "C",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzkzODM2LzB2MTdvNXBv?sig=uk2-bpfI9u5n3GMJEhD-pzkTZCzYL6sKEiHNvpknQkc&exp=1798407640",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzkzODM2LzB2MTdvNXBv?sig=zqb5HgipxML2_X0KJGh5FDUl0kxgKokqGJVWgqfvEqc&exp=1798415241",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41115,7 +41163,7 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": "G",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDI4MTk4L2Jzb25nYjVx?sig=eskE2VOLgqK_uIGSp6YteZXB4lGP5m-lcTNOL-umUv4&exp=1798407640",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDI4MTk4L2Jzb25nYjVx?sig=coyTFusuUDLwlS5vsSUdVqzAMEOdEJipSm43H2OFB2Y&exp=1798415241",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41146,7 +41194,7 @@
    "district": "Lengsdorf",
    "plot_m2": null,
    "energy_class": "E",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDQxOTczL2xibWd4djR6?sig=FDCoHkumDIo9yxkjaRgOX2q2aKGpOF0hOoPtlo9hglY&exp=1798407631",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDQxOTczL2xibWd4djR6?sig=hl7nvrmW70BifgFo0hjWbC-URdXZr5E8hvkeD0kK9DQ&exp=1798415230",
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
@@ -41177,7 +41225,7 @@
    "district": null,
    "plot_m2": null,
    "energy_class": "D",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDU4ODY2L2tkYW9td2dt?sig=ni-USF44G3Xj5Vi722abIBFDZkGfQ-djqqTJsEIK1NM&exp=1798407640",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDU4ODY2L2tkYW9td2dt?sig=2LlZSNEfwfin5P3a422van8_jQf_hs7BPprmGxvobH4&exp=1798415241",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41208,7 +41256,7 @@
    "district": "Brüser Berg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDY0MTk4L3V2czcyZ3R4?sig=7a6LQFsviO3aGCeZ5OJmrT7zjnkg1dls_Qj0-WBAyIM&exp=1798407640",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDY0MTk4L3V2czcyZ3R4?sig=FPBj5wx8h65KeeCvhXa6iiJ6PB4NkzWog9WCcY3QUPI&exp=1798415241",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41237,7 +41285,7 @@
    "district": "Muffendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTEyNS9jMzBhMHU0ZA?sig=L08qcF3eiW9IMN2wHhSI10YExl2srmogW83PJ0X5qh0&exp=1798407631",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTEyNS9jMzBhMHU0ZA?sig=oFmie6dMnuDxvoT3I0bT5mDgegZkhh23Hl_MZu4z5oc&exp=1798415230",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41267,7 +41315,7 @@
    "district": "Auerberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTcwMC9xdWphZnkwZQ?sig=320KJjLTGy2S5Fsra5YVatdrir_9q8irt_CKkczruoo&exp=1798407631",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzQ3NTcwMC9xdWphZnkwZQ?sig=aekYqsf_R4WJf8TyGFqYGkF-7H0NWy-bHpOXmN5T4TQ&exp=1798415230",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41383,7 +41431,7 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": "F",
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDk3ODg4L2I0cXYwaTZj?sig=qs66DxWwmECOr_V6ScygUa97KWA8ubVPx5hL20LXRAE&exp=1798407640",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDk3ODg4L2I0cXYwaTZj?sig=81MUz7lED-vNd3i7mKXvAp43mTBmp9gbE65OW_JNa28&exp=1798415241",
    "seller": "private",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-27",
@@ -41416,7 +41464,7 @@
    "district": "Alfter",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzUwMDIwNy80dTdpdXNybg?sig=O1-CNrI6GZA-0saYtQMIZkoeuhkmGsLETm62dXMp4s8&exp=1798407640",
+   "image": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvZXh0LzUwMDIwNy80dTdpdXNybg?sig=rikmPzwKl8mKAmzEejBWiHGmNNtGpecsuaZgbmYmdUU&exp=1798415241",
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
@@ -46312,7 +46360,7 @@
    "size_m2": 134.08,
    "rooms": 5.0,
    "zip": "53229",
-   "district": null,
+   "district": "Beuel-Mitte",
    "plot_m2": null,
    "energy_class": null,
    "image": "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHETaHz7NncfLOVzd8iobzqpv2_8sTV35nXGfD-B1MJ96R921hkMhjoeuigiFcnIvn1RbaPGDQ_epTvuiZLnSHdCrcC1D70wIWuXmg42x0AYrmkoMrokD4vuRvQ7RShUxq4JBCnD7iaJd-y_k_AVsnLyVbv7P88wadDu4zT8_L0Ax;safescale=543x407,crop=543x407",
@@ -46678,7 +46726,7 @@
    "size_m2": 71.0,
    "rooms": 2.0,
    "zip": "53229",
-   "district": null,
+   "district": "Beuel-Mitte",
    "plot_m2": null,
    "energy_class": null,
    "image": "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHLIZ-QNZIcfiBjQLEc9W-lot9ArACUR2pMdZ_8ssGJIzruxc73lDjvIpKA6UHv29uHsZnb1zC5hRUiGITttYnZ0Kesblk1Eq8sBNW2m1GJWXwJ9Hni0g99nh7ZqK92HDjfN5nf09BZaH7FpTYj_kNTZklZWj71pghm-_fbS_G4nE;safescale=543x407,crop=543x407",
@@ -54682,7 +54730,7 @@
    "size_m2": 449.0,
    "rooms": 20.0,
    "zip": "53229",
-   "district": null,
+   "district": "Beuel-Mitte",
    "plot_m2": null,
    "energy_class": null,
    "image": "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHNsNzOp_QETChyr-zDI30P8Z-2XVbZ17zxygo9lrcCFRjJ-gLI4PPtOGthNDNApgu98ocZqZ5wC3ds52SIBo-XhCZZC1n6A6ixLrMKiWn7oPd2q2GJ0-t_99HG5Vj1lmoy1Be78aMF03r22-cW4bI_1i26PKTN0Vqh_ySfN-F_r1;safescale=543x407,crop=543x407",
