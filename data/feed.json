@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "runs": [
-  {
-   "date": "2026-12-04",
-   "source": "ohnemakler",
-   "ok": true,
-   "requests": 16,
-   "offers": 11,
-   "errors": []
-  },
   {
    "date": "2026-12-05",
    "source": "immowelt",
@@ -485,6 +477,14 @@
    "ok": true,
    "requests": 121,
    "offers": 433,
+   "errors": []
+  },
+  {
+   "date": "2026-12-28",
+   "source": "kleinanzeigen",
+   "ok": true,
+   "requests": 42,
+   "offers": 446,
    "errors": []
   }
  ],
@@ -4476,6 +4476,7 @@
    ],
    "same_as": [
     "immowelt:852feb3d-64f3-4d19-b4a4-c21817c3917b",
+    "kleinanzeigen:3608674875",
     "sz:H8MCMD",
     "sz:H8W2WY"
    ]
@@ -12509,6 +12510,7 @@
    ],
    "same_as": [
     "immowelt:29423d74-9aef-4fc2-b081-3f870037d391",
+    "kleinanzeigen:3608674875",
     "sz:H8MCMD",
     "sz:H8W2WY"
    ]
@@ -14371,7 +14373,6 @@
    "gone": "2026-12-04",
    "reappeared": "2026-12-23",
    "same_as": [
-    "kleinanzeigen:3525097241",
     "ohnemakler:458866",
     "sz:GXHTTR"
    ]
@@ -23152,11 +23153,11 @@
    "district": "Friesdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/51/51fc98b4-8c03-4486-8409-ca590cd1dc28?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/af/afc2d4e8-eb0f-457b-bb7c-036f54ee7405?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23193,11 +23194,11 @@
    "district": "Friesdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecd54881-1549-47bc-8517-0ca00bbeca89?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8af7842f-7fb2-48c9-929a-6e64b900857a?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23230,11 +23231,11 @@
    "district": "Tannenbusch",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/71a59452-e008-4beb-b1d7-7e7d2b276289?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/01/0122d359-5531-4e82-b01f-5d628db6b75e?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23274,11 +23275,11 @@
    "district": "Brüser Berg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a57b829c-6065-4f73-ae80-e0d2a1f93cc7?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/be5fe5d1-c035-4d0e-9790-16911a8a2b74?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23315,11 +23316,11 @@
    "district": "Tannenbusch",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/929fd171-d3f2-41fb-946c-19224c00220d?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bf4fe666-dcac-429c-a841-7a070204b7c4?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23355,11 +23356,11 @@
    "district": "Brüser Berg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ff7b6522-f2af-48e7-86bb-85abfe62195c?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d069f078-c28e-4075-aeb8-c727465701a0?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23396,7 +23397,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23418,10 +23419,10 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/23/230d4562-db3d-42a2-afce-a02c40ef96ba?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5b8a8bb6-941e-4545-aaa1-b36e103a4355?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23451,7 +23452,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/6615c39f-6893-45bd-9b6a-221e550a5ef1?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23483,7 +23484,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23509,11 +23510,11 @@
    "district": "Lengsdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/91/9146e9f6-e019-41f5-8430-6d9decc3beb6?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5ed6badd-596b-491a-99ac-913061ba1f59?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23552,11 +23553,11 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d5bd1a3-48ba-4d03-ae67-262317b8bf5b?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2ca70b0b-393e-482f-817c-0352dc0e9870?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23643,10 +23644,10 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/22/229e3c1e-a62b-477a-bf4c-f84e7985ee5d?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/58/58d522b6-9d53-4eff-9100-d4da55367292?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23682,10 +23683,10 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4da675f4-e690-4213-b3c4-4c95911e76ba?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c0/c0cf2319-5598-41c3-89a9-035435af4950?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23724,7 +23725,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ea/eab0a97c-5d08-4b60-b68f-4b6d7a93d99a?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23751,7 +23752,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23780,11 +23781,11 @@
    "district": "Lengsdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/26/26a6d1b4-558e-4931-af12-929535b8d321?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/875774a8-3b2e-448d-9b83-ee7abc966e39?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23823,11 +23824,11 @@
    "district": "Lengsdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17e1b58b-7020-4801-bafd-09759e261dee?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6c/6c8b8c6e-a13b-4790-9621-ae011c41c502?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23869,7 +23870,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ad/ade6ade5-0625-4a8d-97f1-5c20916f35c0?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23894,11 +23895,11 @@
    "district": "Tannenbusch",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b9/b9da06d6-6e1a-49e3-8625-1a552ffcf415?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/96954bb1-0a24-48e6-a736-5c5487563f1d?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23931,11 +23932,11 @@
    "district": "Oberkassel",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5c/5ca98763-5281-42ce-b31f-12cb58f6606d?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/64b92872-da1a-432d-b341-effb289c336b?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -23965,7 +23966,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24021,11 +24022,11 @@
    "district": "Tannenbusch",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b0e01b04-eff9-4c83-a959-5ffafd50fb47?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/06/06ec7c37-ab89-443b-972a-62c9c85f5e84?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24061,7 +24062,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24096,7 +24097,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24132,7 +24133,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24164,7 +24165,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24196,7 +24197,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24250,10 +24251,10 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9a513259-b579-4903-b0f8-dfeabfc48f1b?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2cf8fe8d-78d8-4318-9b3d-818bf68a8fda?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24283,7 +24284,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e3a6c1d-dc92-4a4c-94b7-58a49fb3dbef?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24341,7 +24342,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24398,7 +24399,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24426,7 +24427,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/6878c796-9d71-459c-a215-44a9b90c1856?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24453,7 +24454,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24514,7 +24515,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24536,10 +24537,10 @@
    "district": "Endenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c8a9658f-88ad-4b4b-b584-0b68bbc481d7?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8af85076-1b0c-47eb-b5e5-d840bf4d98fc?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24575,10 +24576,10 @@
    "district": "Endenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6a/6ad29620-5627-4a7d-86b9-e40cfff95ad1?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c1/c16ae006-87a1-4efd-ad20-88d634347816?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24609,10 +24610,10 @@
    "district": "Endenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a2ba4ee-4c8e-42fd-86d5-02f4764409a5?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a5c03b33-677d-4fe3-b190-e0af75725d10?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24648,10 +24649,10 @@
    "district": "Lessenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d8/d834b1d4-2c10-4abe-b52c-768278491eca?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/86/86b4283e-5daf-428b-82b4-58566f472bf7?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24688,7 +24689,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24720,7 +24721,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24751,7 +24752,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24783,7 +24784,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/51/5177681d-c628-4f8a-8f10-0503cee36536?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24814,7 +24815,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24845,7 +24846,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24877,7 +24878,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3ea6f66a-e7ea-47ae-bf21-d38148af50e5?rule=$_1.AUTO",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "new_build": false,
@@ -24902,7 +24903,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/858982ee-d523-403b-9e47-a1de860bbbb7?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24959,7 +24960,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -24989,7 +24990,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25014,7 +25015,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/6881610d-0fb0-43f8-a906-a36e0841cdca?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25049,7 +25050,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25077,7 +25078,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f7b9501a-90e7-4962-9673-fbdc3649ae00?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25108,7 +25109,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25139,7 +25140,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25169,7 +25170,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25202,7 +25203,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25232,7 +25233,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25265,7 +25266,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25291,7 +25292,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25317,7 +25318,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25348,7 +25349,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25380,7 +25381,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25410,7 +25411,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fa/fae479f4-2928-4827-bbc9-43b42e68065e?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25443,7 +25444,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25473,7 +25474,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25505,7 +25506,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8411038-c81d-4430-abc5-3233593dbebd?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25535,7 +25536,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/0436e5a4-b65b-453b-ab76-0430da7772b1?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25621,7 +25622,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87a4bd7a-10a5-491f-8329-b3a49b3b3840?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25650,7 +25651,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d522bfe5-d989-42fd-b778-a541f691aa43?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25675,11 +25676,11 @@
    "district": "Dottendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/35/356e2e35-33d1-41cb-b74b-cc92847167e3?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ec99a67e-a13b-489c-aa7f-8b105046a223?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25706,7 +25707,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25736,7 +25737,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25762,7 +25763,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25789,7 +25790,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25815,7 +25816,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25844,7 +25845,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25869,11 +25870,11 @@
    "district": "Meckenheim",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b0032d7-47e2-40aa-a856-19eaa15f45f9?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/05/056d6fb8-b19c-449d-89ec-ee4eee01b2b4?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25903,7 +25904,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25935,7 +25936,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/40/40ede01e-8e14-41f7-b28d-d79b72cd505c?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25964,7 +25965,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/73/73e7a312-02a2-4c67-8d20-3ab8f7da57c8?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -25993,7 +25994,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d76c1e4-2d01-4d28-86b5-34363efdc981?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26050,7 +26051,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/549f86d1-f445-4e77-b7d4-0d26b1f760de?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26077,11 +26078,11 @@
    "district": "Meckenheim",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/32/329cbfc4-5ead-4952-a973-4a0d44123ba6?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d510db88-0e99-49ca-9161-020113cb3a1f?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26111,7 +26112,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26147,7 +26148,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b8/b835121a-ce7e-4c4a-8895-95c04c271586?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26178,7 +26179,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26209,7 +26210,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26263,7 +26264,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26293,7 +26294,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26346,7 +26347,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26377,7 +26378,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26408,7 +26409,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26437,7 +26438,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26466,7 +26467,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26498,7 +26499,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26531,10 +26532,10 @@
    "district": "Ippendorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/56defa37-b38a-4cf9-a930-1555499e7c34?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/56defa37-b38a-4cf9-a930-1555499e7c34?rule=$_59.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26592,7 +26593,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/7185bb5f-5ddb-4e72-85bf-47f889fb7eb6?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26653,7 +26654,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26690,7 +26691,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26718,11 +26719,11 @@
    "district": "Beuel-Mitte",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bf342d7e-876c-4611-8c79-da38d304d4cb?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bd/bd24efa3-08d4-4fbd-a126-07425fffbf00?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26752,7 +26753,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26809,7 +26810,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e9/e95dd5c3-e8eb-404b-9fc2-dcb6f81161ab?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26840,7 +26841,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26873,7 +26874,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26902,7 +26903,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26927,11 +26928,11 @@
    "district": "Zentrum",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/78431db5-bb6b-45c7-a2b7-e97ac10f5c67?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/23/23f5b1a3-323c-41d2-a74e-f5d6e5d98c59?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26961,7 +26962,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -26987,10 +26988,10 @@
    "district": "Mehlem",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecb54ccd-702e-4897-88d8-3c1d110d00b3?rule=$_59.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecb54ccd-702e-4897-88d8-3c1d110d00b3?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27020,7 +27021,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b0e186bb-41d0-4c8b-a688-dfe4c5a5c7b5?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27050,7 +27051,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/19/1922cb72-077e-427a-bb43-eeeaa517767c?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27079,7 +27080,7 @@
    "image": null,
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27133,7 +27134,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27160,7 +27161,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27193,7 +27194,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27230,7 +27231,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27266,7 +27267,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8efb3d18-13b7-4807-b096-bfac691ec944?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27349,7 +27350,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27375,7 +27376,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07cfa934-9ada-4433-87d9-d53bdc47c815?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27406,7 +27407,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27467,7 +27468,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27496,7 +27497,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27527,7 +27528,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "gone": "2026-12-11",
@@ -27554,7 +27555,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "gone": "2026-12-11",
@@ -27581,7 +27582,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "listed_since": "2026-11-15"
@@ -27603,7 +27604,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27661,7 +27662,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "listed_since": "2026-11-15"
@@ -27683,7 +27684,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27713,7 +27714,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27746,7 +27747,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27779,7 +27780,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27807,7 +27808,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f70c4d8-f2d3-41a6-b83a-b878699bc74b?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27840,7 +27841,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "gone": "2026-12-21",
@@ -27867,7 +27868,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/42/42bf0719-a451-4c8f-8803-f1011ef70e1e?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27899,7 +27900,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e2/e2f8c430-8f58-453f-888a-71908ad5bfc8?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27932,7 +27933,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8ca2279-c2e5-4895-a47b-de34c56f40b5?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -27992,7 +27993,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28021,7 +28022,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/6714176d-c229-4bd3-96d9-d30b2485a3fc?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28053,7 +28054,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28082,7 +28083,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28105,11 +28106,11 @@
    "district": "Graurheindorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cb/cbb1e1c0-6bad-4cb1-8055-71238c2349d2?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17fbad3b-36c6-49a5-bdf7-9ae5d23973fd?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28167,7 +28168,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28200,7 +28201,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28257,7 +28258,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28339,7 +28340,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "gone": "2026-12-09",
@@ -28367,7 +28368,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28400,7 +28401,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28489,7 +28490,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28520,7 +28521,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28550,7 +28551,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28581,7 +28582,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28608,7 +28609,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28635,7 +28636,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28662,7 +28663,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28693,7 +28694,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "gone": "2026-12-11",
@@ -28717,7 +28718,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28750,7 +28751,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28782,7 +28783,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28871,7 +28872,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/84/84566e33-257a-4328-96e6-aeb8f990f906?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28898,7 +28899,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -28928,7 +28929,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29017,14 +29018,15 @@
    "new_build": false,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-27",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-21",
      699000
     ]
    ],
-   "listed_since": "2026-11-15"
+   "listed_since": "2026-11-15",
+   "gone": "2026-12-28"
   },
   "kleinanzeigen:3508736868": {
    "source": "kleinanzeigen",
@@ -29043,7 +29045,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29099,7 +29101,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29155,7 +29157,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29183,7 +29185,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6fa973d8-903b-4922-96a3-c8755f9a4eba?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29214,7 +29216,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29265,7 +29267,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/85979c38-6006-495a-be36-376a52117bc9?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29298,7 +29300,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29353,7 +29355,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d4119f9-1c34-4397-9888-8f5e49ac1caa?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29381,7 +29383,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1d9ea7a1-4520-4561-8f9f-782462928621?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29409,7 +29411,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/89/89c85ffa-c923-4688-a359-352da94a03b4?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29441,7 +29443,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29469,7 +29471,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/69/696b0efa-ebef-46c0-ac7e-36507aa75a54?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29527,7 +29529,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29587,7 +29589,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29733,7 +29735,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "listed_since": "2026-11-15",
@@ -29759,7 +29761,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29787,7 +29789,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98845e4e-e5ed-4a3f-b23e-30ffc625418b?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29818,7 +29820,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29871,7 +29873,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c8b30ad-2cf9-4bce-bfda-d2430ba5f8cb?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29960,7 +29962,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -29992,7 +29994,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd99c1ca-7de5-466c-8c32-6948069a991e?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30027,7 +30029,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30060,7 +30062,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30089,7 +30091,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/777045f2-9c2a-483b-87b5-90fc6b04444c?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30116,7 +30118,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30143,7 +30145,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30198,11 +30200,11 @@
    "district": "Meckenheim",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c1/c1866cc8-1fe3-4460-80d5-6856dcc6f629?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e1/e1e657a0-f5f3-4750-8a8e-d881a773358c?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30232,21 +30234,16 @@
    "new_build": false,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-27",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
      729000
     ]
    ],
-   "gone": "2026-12-11",
+   "gone": "2026-12-28",
    "reappeared": "2026-12-21",
-   "listed_since": "2026-11-15",
-   "same_as": [
-    "immowelt:9935d600-e3a1-4f8b-9a0c-a6e7d01068fc",
-    "ohnemakler:458866",
-    "sz:GXHTTR"
-   ]
+   "listed_since": "2026-11-15"
   },
   "kleinanzeigen:3525387919": {
    "source": "kleinanzeigen",
@@ -30264,7 +30261,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/66f092ff-eec2-4536-83cd-08ec073d24cd?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30297,7 +30294,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30327,7 +30324,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30392,7 +30389,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30418,11 +30415,11 @@
    "district": "Friesdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/020ce301-0aa9-4572-9200-95b4e34d6a8f?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/ab2c390e-fc64-46b7-884f-127cdad00cd8?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30453,7 +30450,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30484,7 +30481,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30514,7 +30511,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30566,7 +30563,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5ea47635-51b3-421f-b20f-e0d37cc924cd?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30602,7 +30599,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30630,7 +30627,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0bbd2c09-b6dc-4072-b866-593937ab28e8?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30683,7 +30680,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8e077447-273c-497a-bbeb-70ae2b2e479c?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30713,7 +30710,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/137d4af8-6461-43bd-a5c1-d43ca5387878?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30745,7 +30742,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30778,7 +30775,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30806,7 +30803,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1c/1c0cb68c-6692-44f6-9482-5cfa9ccd955d?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30867,7 +30864,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/8044155e-eb90-4c68-8f0d-e600839d843f?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30926,7 +30923,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30953,7 +30950,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -30980,7 +30977,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31006,7 +31003,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31038,7 +31035,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/09/09bc1f15-14df-4d62-9371-62ddc8ff81c6?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31091,7 +31088,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/68cf24eb-cd76-4f3a-b180-348af2e6208f?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31125,7 +31122,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/25/2541b8c1-90e2-4144-9262-0a702d0d7eea?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31153,7 +31150,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5c/5ce89996-01fc-4ed1-95cf-e651c013f456?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31194,7 +31191,8 @@
    ],
    "new_build": false,
    "gone": "2026-12-21",
-   "reappeared": "2026-12-16"
+   "reappeared": "2026-12-16",
+   "replaced_by": "kleinanzeigen:3608674875"
   },
   "kleinanzeigen:3539969311": {
    "source": "kleinanzeigen",
@@ -31212,7 +31210,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/ddabd193-d6d3-4094-8a6e-7593dc738a5a?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31247,7 +31245,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f284b79f-9597-4d6f-a293-ca3cd5fc64c8?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31275,7 +31273,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/21de126d-8d94-4fb3-b802-f115b78d8e77?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31328,10 +31326,10 @@
    "district": "Vilich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/28/2871d64f-f167-4837-abed-a3e41b45541a?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/76/76abf8a2-9db2-4ee1-b1c2-006169e61d54?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31387,7 +31385,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31412,7 +31410,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a7f035c-f10c-491a-afc7-d9bbe039896e?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31442,7 +31440,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f73bfc75-2ee9-4004-a97b-00b1966518b1?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31474,7 +31472,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fb96fb3-cf40-4ac9-8f18-c4f9d7877599?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31537,7 +31535,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31572,7 +31570,8 @@
    ],
    "new_build": false,
    "gone": "2026-12-21",
-   "reappeared": "2026-12-16"
+   "reappeared": "2026-12-16",
+   "replaced_by": "kleinanzeigen:3608723320"
   },
   "kleinanzeigen:3542587831": {
    "source": "kleinanzeigen",
@@ -31590,7 +31589,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/44/44d05dc7-fd0b-4f95-b816-f86bf409f803?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31619,7 +31618,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31645,10 +31644,10 @@
    "district": "Beuel-Mitte",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/95/9585341f-0787-4b93-987c-6b6ed4396372?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/1713424c-b784-4e49-a287-cd37dbb2e500?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31676,7 +31675,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bb/bb80cbdf-3276-4f80-b5bd-7a661f393f2f?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31737,7 +31736,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31762,7 +31761,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9b/9bb2ee55-d9ba-4055-95ba-3857e3edeed6?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31792,7 +31791,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/4523f8b1-b7f9-4ccb-81dd-319ab33d3976?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31847,11 +31846,11 @@
    "district": "Alfter",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/51/51379d00-cc9d-450a-b4ca-a288adea2776?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5e1572bd-3d09-437b-b6e2-81f24c974d2e?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31880,7 +31879,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4c/4c7ab65b-851e-442e-a248-6811e3e2afb7?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31907,7 +31906,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31940,7 +31939,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -31966,7 +31965,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32134,7 +32133,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c440660e-439c-4baa-b5a6-979de7892ddf?rule=$_1.AUTO",
    "seller": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "new_build": false,
@@ -32158,7 +32157,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32187,7 +32186,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4b/4b84f506-bee7-4bd3-a0aa-7817d338e512?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32214,7 +32213,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32243,7 +32242,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32299,7 +32298,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32326,7 +32325,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "listed_since": "2026-11-15",
@@ -32351,7 +32350,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8e92aaa8-ae5e-45e3-8415-0d1d74dfb91b?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32384,7 +32383,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32443,7 +32442,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32471,7 +32470,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/09/099e8bb4-da35-4690-a995-7cd9d6b9fe20?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32504,7 +32503,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32556,10 +32555,10 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae1545f8-cfd3-4ce9-9460-e946fa6be3d4?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c66cf534-15a0-4db2-a8dc-9493f9d47065?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32592,10 +32591,10 @@
    "district": null,
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8db48a28-737f-4fcb-9e7c-5824d4bd30ae?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c90b7af3-cd51-4b7f-99c3-6c4a85079e72?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32632,11 +32631,11 @@
    "district": "Endenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/1474f6f2-1b38-4687-b2e1-eb073874c686?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bd/bda76752-6d89-474b-817b-99f9f649a761?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32668,7 +32667,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32699,7 +32698,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32760,7 +32759,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32792,7 +32791,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0bb8d9ef-f1a6-4713-95f1-47f7331aa266?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32820,7 +32819,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41805700-de37-4f80-9e87-d6ce0a083814?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32849,7 +32848,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/eb8b6b0c-5155-4d13-b2bb-f0a05c5b5156?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32905,7 +32904,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "listed_since": "2026-11-15"
@@ -32926,7 +32925,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b3491448-64b0-4274-a5c4-bdb414ed3d5f?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32963,7 +32962,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -32995,7 +32994,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f32ddb0a-6afc-4242-afb1-cc8e64b248f5?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33026,7 +33025,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33078,11 +33077,11 @@
    "district": "Alfter",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b715516a-9873-4c37-ad3f-c1f5fdfb6343?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e0/e0f1f3d3-f71b-4d99-a718-fea8c645b6bd?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33112,7 +33111,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33143,7 +33142,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33198,7 +33197,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33225,7 +33224,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33254,11 +33253,11 @@
    "district": "Auerberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/71f6d304-1c32-4006-a22e-291a9a2aac52?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/47e547df-e39a-4c99-895b-ba18e9dcf524?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33288,7 +33287,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33347,7 +33346,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d8/d8289054-222b-4ea3-9c3b-cc8f9b4585aa?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33406,7 +33405,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e8da5cf-bffa-4b5c-a3dc-d63cd96cfd82?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33435,7 +33434,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33474,7 +33473,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bd/bd1f144b-29bc-4dae-89a3-b958f7effcac?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33502,7 +33501,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f426ffab-b6f9-4479-baa1-0cc1d8940723?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33559,7 +33558,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81a9d0a1-e0b7-48fa-8bcc-f67f21c143b9?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33591,7 +33590,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33617,7 +33616,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33646,7 +33645,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33678,7 +33677,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33734,7 +33733,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33760,7 +33759,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33793,7 +33792,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33822,7 +33821,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33853,7 +33852,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f659751c-ba7d-45f1-b081-fd7538f93c39?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33884,7 +33883,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33918,7 +33917,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -33975,7 +33974,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/59c8b9ad-be01-411c-b42b-8ae77e16293d?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34006,7 +34005,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34032,7 +34031,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/559d4c78-41a4-4d18-9ebe-a6d46724c223?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34086,7 +34085,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4e/4ebb225c-647d-4f80-b563-b7a13d790edc?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34144,7 +34143,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34192,7 +34191,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cb/cb4b783e-9d73-4b6b-85ff-f112bee40fbd?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34225,7 +34224,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9e/9ee1f76e-318c-4e62-a0ea-95f0700d36af?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34255,7 +34254,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b0b8fa7-8cb8-48b6-b18f-28a354bf1b4c?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34287,7 +34286,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4c/4c1b4912-0bdc-4af1-9bc5-5d5287fe431e?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34315,7 +34314,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/36/36207d4b-bbb5-49a2-bc4a-5ddcaaa0da11?rule=$_1.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34372,7 +34371,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c42a8dc3-c39f-472a-98e3-a419b57b5f46?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34483,7 +34482,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8284522-9e9c-4020-9f34-a4825429fa21?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34600,7 +34599,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/ca0058d8-5199-4cba-92e3-229c1de15a78?rule=$_2.AUTO",
    "seller": "private",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34633,7 +34632,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34662,7 +34661,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/da692b5c-04fd-43a5-9a65-b4a12f96cb05?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34690,7 +34689,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/661f941e-f3db-4c74-9be4-f2dc03da0e36?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34881,7 +34880,7 @@
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ac/acd7da9d-7126-434d-ade9-bef655645884?rule=$_2.AUTO",
    "seller": "agent",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -34975,7 +34974,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35012,7 +35011,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35078,7 +35077,8 @@
     ]
    ],
    "gone": "2026-12-21",
-   "reappeared": "2026-12-21"
+   "reappeared": "2026-12-21",
+   "replaced_by": "kleinanzeigen:3608649773"
   },
   "kleinanzeigen:3574108552": {
    "source": "kleinanzeigen",
@@ -35093,11 +35093,11 @@
    "district": "Meckenheim",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f5adf747-b37c-4cd9-bd28-1ae1320bc86f?rule=$_2.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae103a90-c965-4864-913d-22b96a92c83f?rule=$_2.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35231,7 +35231,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35261,7 +35261,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35371,7 +35371,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35403,7 +35403,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35429,7 +35429,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35486,7 +35486,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35523,7 +35523,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35550,7 +35550,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35614,7 +35614,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35645,7 +35645,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35671,7 +35671,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35699,7 +35699,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35727,7 +35727,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35760,7 +35760,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35786,7 +35786,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35812,7 +35812,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35839,7 +35839,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35866,7 +35866,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35948,7 +35948,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -35975,7 +35975,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36040,7 +36040,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": []
   },
@@ -36117,7 +36117,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36143,7 +36143,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36198,11 +36198,11 @@
    "district": "Geislar",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd3dba37-8bfa-4ab7-9f99-5ac73e885492?rule=$_59.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fd3dba37-8bfa-4ab7-9f99-5ac73e885492?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36232,7 +36232,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36259,7 +36259,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36311,7 +36311,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36343,7 +36343,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36380,7 +36380,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36429,6 +36429,32 @@
     ]
    ],
    "reposts": 1
+  },
+  "kleinanzeigen:3582436660": {
+   "source": "kleinanzeigen",
+   "source_id": "3582436660",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/viel-raum-fuer-familienglueck-hochwertige-doppelhaushaelfte-mit-garten-in-alfter-witterschlick/3582436660-208-1631",
+   "kind": "house",
+   "title": "Viel Raum für Familienglück – hochwertige Doppelhaushälfte mit Garten in Alfter-Witterschlick",
+   "price": 585000,
+   "size_m2": 153.0,
+   "rooms": 6.0,
+   "zip": "53347",
+   "district": "Alfter",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/3315951d-bf99-4420-a95a-1b145f726bb4?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-28",
+     585000
+    ]
+   ]
   },
   "kleinanzeigen:3582617638": {
    "source": "kleinanzeigen",
@@ -36612,7 +36638,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36671,7 +36697,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36751,7 +36777,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36843,7 +36869,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36869,7 +36895,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36906,7 +36932,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36936,7 +36962,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36962,7 +36988,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -36988,7 +37014,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37015,7 +37041,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37042,7 +37068,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37068,7 +37094,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37098,7 +37124,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37125,7 +37151,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37155,7 +37181,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37181,7 +37207,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37215,7 +37241,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37248,11 +37274,11 @@
    "district": "Pützchen",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/89/893b0497-09dc-4db2-9057-390de5ab94b9?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/89/893b0497-09dc-4db2-9057-390de5ab94b9?rule=$_59.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37335,7 +37361,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37362,7 +37388,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37390,7 +37416,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37419,7 +37445,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37478,7 +37504,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37534,7 +37560,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37723,7 +37749,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37807,7 +37833,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "gone": "2026-12-11",
@@ -37829,7 +37855,7 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-anwesen-am-waldrand-mit-440-m-wohn-nutzflaeche/3593113051-208-1662",
    "kind": "house",
    "title": "Provisionsfrei – Anwesen am Waldrand mit 440 m² Wohn / Nutzfläche",
-   "price": 1150000,
+   "price": 1050000,
    "size_m2": 440.0,
    "rooms": 11.0,
    "zip": "53343",
@@ -37840,7 +37866,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37854,6 +37880,10 @@
     [
      "2026-12-27",
      1150000
+    ],
+    [
+     "2026-12-28",
+     1050000
     ]
    ]
   },
@@ -37874,7 +37904,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37904,7 +37934,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37934,7 +37964,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37966,7 +37996,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -37992,7 +38022,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38028,7 +38058,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "gone": "2026-12-16",
@@ -38061,7 +38091,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "gone": "2026-12-16",
@@ -38094,7 +38124,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38122,7 +38152,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38332,7 +38362,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38361,7 +38391,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38387,7 +38417,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38454,7 +38484,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38483,7 +38513,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38512,7 +38542,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38543,7 +38573,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38572,7 +38602,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38600,7 +38630,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38631,7 +38661,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38659,7 +38689,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38684,10 +38714,10 @@
    "plot_m2": null,
    "energy_class": null,
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/eeb87956-69fd-4b31-941f-95ba816f32fe?rule=$_59.AUTO",
-   "seller": "agent",
+   "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38713,7 +38743,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38743,7 +38773,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38809,7 +38839,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38837,7 +38867,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38922,7 +38952,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38953,7 +38983,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -38981,7 +39011,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39011,7 +39041,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39033,11 +39063,11 @@
    "district": "Lannesdorf",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d565f722-b156-4b0c-b6c1-eb78bd1ff951?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/69/69873e5d-3acf-443b-b53c-7cc06daf50b1?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39067,7 +39097,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39098,7 +39128,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39131,11 +39161,11 @@
    "district": "Endenich",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/30/300278da-e3af-45df-87ff-173bb0f448fe?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/30/300278da-e3af-45df-87ff-173bb0f448fe?rule=$_59.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39245,7 +39275,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39276,7 +39306,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39302,7 +39332,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39340,7 +39370,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39366,7 +39396,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39388,11 +39418,11 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/77a176b5-9c0a-4221-b2a0-10e39ae16945?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/77a176b5-9c0a-4221-b2a0-10e39ae16945?rule=$_59.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39422,7 +39452,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39459,7 +39489,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39497,7 +39527,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "same_as": [
@@ -39521,7 +39551,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [],
    "same_as": [
@@ -39545,7 +39575,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39571,7 +39601,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39608,7 +39638,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39634,7 +39664,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39660,7 +39690,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39690,7 +39720,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39728,7 +39758,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39765,7 +39795,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39901,7 +39931,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39931,7 +39961,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39957,7 +39987,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -39983,7 +40013,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40009,7 +40039,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40050,7 +40080,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40081,7 +40111,7 @@
    "seller": null,
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": []
   },
@@ -40102,7 +40132,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40128,7 +40158,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40150,11 +40180,11 @@
    "district": "Meckenheim",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/59616079-efb3-45f2-a9b1-7cbcf0e73ee8?rule=$_1.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/15/15452ba3-0dd7-4a66-8f6a-f6e54a331bb2?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40184,7 +40214,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40210,7 +40240,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40240,7 +40270,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40278,7 +40308,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40320,7 +40350,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40350,7 +40380,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40380,7 +40410,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40406,7 +40436,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40431,11 +40461,11 @@
    "district": "Wachtberg",
    "plot_m2": null,
    "energy_class": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c1/c1ff7bf6-5378-4a8a-b3e4-c85c30f2199f?rule=$_59.AUTO",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c1/c1ff7bf6-5378-4a8a-b3e4-c85c30f2199f?rule=$_1.AUTO",
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40464,7 +40494,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40490,7 +40520,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40528,7 +40558,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40566,7 +40596,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40604,7 +40634,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40630,7 +40660,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40643,6 +40673,14 @@
     [
      "2026-11-15",
      918000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
     ],
     [
      "2026-12-09",
@@ -40827,7 +40865,7 @@
    "seller": "private",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -40840,6 +40878,14 @@
     [
      "2026-11-15",
      918000
+    ],
+    [
+     "2026-12-09",
+     888000
+    ],
+    [
+     "2026-12-09",
+     968000
     ],
     [
      "2026-12-09",
@@ -41024,7 +41070,7 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
@@ -41050,12 +41096,224 @@
    "seller": "agent",
    "new_build": false,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true,
    "price_history": [
     [
      "2026-12-27",
      480000
+    ]
+   ]
+  },
+  "kleinanzeigen:3608571177": {
+   "source": "kleinanzeigen",
+   "source_id": "3608571177",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hier-haengen-die-decken-tief-und-die-herzen-hoch/3608571177-208-1055",
+   "kind": "house",
+   "title": "Hier hängen die Decken tief und die Herzen hoch",
+   "price": 239000,
+   "size_m2": null,
+   "rooms": null,
+   "zip": "53225",
+   "district": "Beuel-Mitte",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1b/1b80916c-dc7c-441e-b495-4f99d70f5c77?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-28",
+     239000
+    ]
+   ]
+  },
+  "kleinanzeigen:3608649773": {
+   "source": "kleinanzeigen",
+   "source_id": "3608649773",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegig-wohnen-mit-2-balkonen/3608649773-196-23739",
+   "kind": "flat",
+   "title": "Großzügig Wohnen mit 2 Balkonen",
+   "price": 310000,
+   "size_m2": 102.0,
+   "rooms": 3.0,
+   "zip": "53177",
+   "district": "Muffendorf",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d8/d8ade392-e8f0-41ef-9cd1-0f6979f80e67?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-28",
+     310000
+    ]
+   ],
+   "listed_since": "2026-11-18",
+   "earlier_prices": [
+    [
+     "2026-11-18",
+     310000
+    ]
+   ],
+   "reposts": 1
+  },
+  "kleinanzeigen:3608674875": {
+   "source": "kleinanzeigen",
+   "source_id": "3608674875",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ihr-neues-zuhause-4-zimmer-mit-balkon/3608674875-196-1039",
+   "kind": "flat",
+   "title": "Ihr neues Zuhause ! 4 Zimmer mit Balkon",
+   "price": 299000,
+   "size_m2": 92.0,
+   "rooms": 4.0,
+   "zip": "53179",
+   "district": null,
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/19/1999c77b-8287-4fc5-89c1-3f1c3ca195a7?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-28",
+     299000
+    ]
+   ],
+   "listed_since": "2026-11-15",
+   "earlier_prices": [
+    [
+     "2026-11-15",
+     299000
+    ]
+   ],
+   "reposts": 1,
+   "same_as": [
+    "immowelt:29423d74-9aef-4fc2-b081-3f870037d391",
+    "immowelt:852feb3d-64f3-4d19-b4a4-c21817c3917b",
+    "sz:H8MCMD",
+    "sz:H8W2WY"
+   ]
+  },
+  "kleinanzeigen:3608723320": {
+   "source": "kleinanzeigen",
+   "source_id": "3608723320",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gruenderzeithaus-im-musikerviertel/3608723320-208-23685",
+   "kind": "house",
+   "title": "Gründerzeithaus im Musikerviertel",
+   "price": 1290000,
+   "size_m2": 195.17,
+   "rooms": 6.0,
+   "zip": "53115",
+   "district": "Zentrum",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a78e6be-4ed5-4f04-9779-ca409f4af5b5?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-28",
+     1290000
+    ]
+   ],
+   "listed_since": "2026-11-15",
+   "earlier_prices": [
+    [
+     "2026-11-15",
+     1290000
+    ]
+   ],
+   "reposts": 1
+  },
+  "kleinanzeigen:3608743786": {
+   "source": "kleinanzeigen",
+   "source_id": "3608743786",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mehrfamilienhaus-in-rheinnaehe/3608743786-208-23770",
+   "kind": "house",
+   "title": "Mehrfamilienhaus in Rheinnähe",
+   "price": 1390000,
+   "size_m2": null,
+   "rooms": null,
+   "zip": "53225",
+   "district": "Schwarzrheindorf",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/42/4282cd97-9af1-48bb-90f9-56a4174ef025?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-28",
+     1390000
+    ]
+   ]
+  },
+  "kleinanzeigen:3608758985": {
+   "source": "kleinanzeigen",
+   "source_id": "3608758985",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mehrfamilienhaus-in-schwarzrheindorf/3608758985-208-23770",
+   "kind": "house",
+   "title": "Mehrfamilienhaus in Schwarzrheindorf",
+   "price": 980000,
+   "size_m2": null,
+   "rooms": null,
+   "zip": "53225",
+   "district": "Schwarzrheindorf",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/43070590-0e11-46e1-a6eb-269872c18109?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-28",
+     980000
+    ]
+   ]
+  },
+  "kleinanzeigen:3609017662": {
+   "source": "kleinanzeigen",
+   "source_id": "3609017662",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/familienfreundliches-teilsaniertes-efh-in-ruhiger-lage-von-meckenheim/3609017662-208-1684",
+   "kind": "house",
+   "title": "Familienfreundliches, teilsaniertes EFH in ruhiger Lage von Meckenheim",
+   "price": 489000,
+   "size_m2": 144.79,
+   "rooms": 5.0,
+   "zip": "53340",
+   "district": "Meckenheim",
+   "plot_m2": null,
+   "energy_class": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34401d35-68e2-4b25-a3d9-a2504fe0ad57?rule=$_2.AUTO",
+   "seller": "private",
+   "new_build": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-28",
+     489000
     ]
    ]
   },
@@ -41239,7 +41497,6 @@
    "new_build": false,
    "same_as": [
     "immowelt:9935d600-e3a1-4f8b-9a0c-a6e7d01068fc",
-    "kleinanzeigen:3525097241",
     "sz:GXHTTR"
    ]
   },
@@ -45225,7 +45482,6 @@
    ],
    "same_as": [
     "immowelt:9935d600-e3a1-4f8b-9a0c-a6e7d01068fc",
-    "kleinanzeigen:3525097241",
     "ohnemakler:458866"
    ]
   },
@@ -51247,6 +51503,7 @@
    "same_as": [
     "immowelt:29423d74-9aef-4fc2-b081-3f870037d391",
     "immowelt:852feb3d-64f3-4d19-b4a4-c21817c3917b",
+    "kleinanzeigen:3608674875",
     "sz:H8W2WY"
    ]
   },
@@ -51591,6 +51848,7 @@
    "same_as": [
     "immowelt:29423d74-9aef-4fc2-b081-3f870037d391",
     "immowelt:852feb3d-64f3-4d19-b4a4-c21817c3917b",
+    "kleinanzeigen:3608674875",
     "sz:H8MCMD"
    ]
   },

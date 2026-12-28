@@ -9,7 +9,7 @@
   "status": "listed",
   "price": 620000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -27,7 +27,7 @@
   "status": "listed",
   "price": 649000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -41,7 +41,7 @@
   "status": "listed",
   "price": 399000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -119,7 +119,7 @@
   "status": "listed",
   "price": 478000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -159,7 +159,7 @@
   "status": "listed",
   "price": 495000,
   "price_since": "2026-12-22",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -179,7 +179,7 @@
   "status": "listed",
   "price": 575000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -197,7 +197,7 @@
   "status": "listed",
   "price": 495000,
   "price_since": "2026-12-22",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -211,7 +211,7 @@
   "status": "listed",
   "price": 549000,
   "price_since": "2026-12-22",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -225,7 +225,7 @@
   "status": "listed",
   "price": 625000,
   "price_since": "2026-12-22",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -259,7 +259,7 @@
   "status": "listed",
   "price": 580000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -274,7 +274,7 @@
   "status": "listed",
   "price": 435000,
   "price_since": "2026-12-22",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -308,7 +308,7 @@
   "status": "listed",
   "price": 475000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -344,7 +344,7 @@
   ]
  },
  "ippendorf-midterrace": {
-  "status": "listed",
+  "status": "gone",
   "price": 699000,
   "price_since": "2026-12-21",
   "last_seen": "2026-12-27",
@@ -355,13 +355,14 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/vielseitiges-reihenmittelhaus-in-ruhiger-und-begehrter-lage-von-ippendorf/3508733652-208-23715",
   "keys": [
    "kleinanzeigen:3508733652"
-  ]
+  ],
+  "gone": "2026-12-28"
  },
  "ueckesdorf-1995": {
   "status": "listed",
   "price": 655000,
   "price_since": "2026-12-09",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -378,7 +379,7 @@
   "status": "listed",
   "price": 659000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -448,7 +449,7 @@
   "status": "listed",
   "price": 495000,
   "price_since": "2026-12-09",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "immowelt",
@@ -481,7 +482,7 @@
   "status": "listed",
   "price": 629000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -515,7 +516,7 @@
   "status": "listed",
   "price": 349000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -547,7 +548,7 @@
   "status": "listed",
   "price": 699000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -566,7 +567,7 @@
   "status": "listed",
   "price": 659000,
   "price_since": "2026-12-22",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -580,7 +581,7 @@
   "status": "listed",
   "price": 539000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -611,7 +612,7 @@
   "status": "listed",
   "price": 590000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "kleinanzeigen",
@@ -628,7 +629,7 @@
   "status": "listed",
   "price": 495000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -646,7 +647,7 @@
   "status": "listed",
   "price": 559000,
   "price_since": "2026-12-09",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -660,7 +661,7 @@
   "status": "listed",
   "price": 409000,
   "price_since": "2026-12-22",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -674,7 +675,7 @@
   "status": "listed",
   "price": 470000,
   "price_since": "2026-12-16",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -688,7 +689,7 @@
   "status": "listed",
   "price": 479000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -702,7 +703,7 @@
   "status": "listed",
   "price": 445000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -716,7 +717,7 @@
   "status": "listed",
   "price": 649000,
   "price_since": "2026-11-29",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -730,7 +731,7 @@
   "status": "listed",
   "price": 570000,
   "price_since": "2026-11-29",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -744,7 +745,7 @@
   "status": "listed",
   "price": 599000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -762,7 +763,7 @@
   "status": "listed",
   "price": 629000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -780,7 +781,7 @@
   "status": "listed",
   "price": 590000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
@@ -794,7 +795,7 @@
   "status": "listed",
   "price": 469000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "kleinanzeigen",
   "sources": [
    "kleinanzeigen"
