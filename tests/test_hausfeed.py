@@ -664,3 +664,18 @@ def test_track_ignores_a_lookalike_on_the_same_portal() -> None:
     assert track.match(home, {"own": own, "twin": twin}, ["own", "twin"]) == ["own"]
     own["active"] = False  # a re-post under a new id still counts
     assert track.match(home, {"own": own, "twin": twin}) == ["own", "twin"]
+
+
+@pytest.mark.parametrize(
+    ("title", "kept"),
+    [
+        ("Familie mit drei Kindern sucht freistehendes Einfamilienhaus", False),
+        ("SUCHE 3 - 5 Zimmer Wohnung zum Kauf", False),
+        ("Eigentumswohnung mit Balkon gesucht.", False),
+        ("Haus sucht Familie!", True),
+        ("Kapitalanlage gesucht? Solide 4-Zimmer-Wohnung mit Loggia", True),
+    ],
+)
+def test_wanted_ads_are_dropped(title: str, kept: bool) -> None:
+    config = store.load(Path(__file__).parent.parent / "data" / "feed_config.json")
+    assert store.keep_record(_feed_offer(title=title), config) is kept

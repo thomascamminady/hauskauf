@@ -258,16 +258,18 @@
  "zentrum-maisonette": {
   "status": "listed",
   "price": 580000,
-  "price_since": "2026-11-15",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-28",
-  "source": "kleinanzeigen",
+  "source": "sz",
   "sources": [
-   "kleinanzeigen"
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.kleinanzeigen.de/s-anzeige/architektenwohnung-mit-sonnenterasse-ueber-den-daechern-bonns-inkl-pkw-stellplatz/3555631062-196-23683",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/architektenwohnung-mit-sonnenterasse-ueber-den-daechern-bonns-inkl-pkw-stellplatz-H77KDY",
   "keys": [
    "immowelt:b365a9bf-f1e8-4123-acf4-f982ed659e69",
-   "kleinanzeigen:3555631062"
+   "kleinanzeigen:3555631062",
+   "sz:H77KDY"
   ]
  },
  "poppelsdorf-terrace": {
@@ -331,7 +333,7 @@
   "status": "listed",
   "price": 598000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -433,7 +435,7 @@
   "status": "listed",
   "price": 498000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -466,7 +468,7 @@
   "status": "listed",
   "price": 679000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -500,7 +502,7 @@
   "status": "listed",
   "price": 430000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -534,7 +536,7 @@
   "status": "listed",
   "price": 648000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "immowelt",
   "sources": [
    "immowelt"
@@ -595,7 +597,7 @@
   "status": "listed",
   "price": 540000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "source": "sz",
   "sources": [
    "ohnemakler",
