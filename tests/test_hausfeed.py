@@ -689,3 +689,16 @@ def test_east_of_the_rhine_is_searched_for_houses_only() -> None:
         assert len(east) == 1 and "haus" in east[0]
     house = replace(_offer("1", 500_000), kind="house", zip="53773")
     assert store.keep(house, {}) and not store.keep(replace(house, kind="flat"), {})
+
+
+def test_track_follows_village_homes_through_copies_only() -> None:
+    home = _home(district="Königswinter-Eudenbach", url="https://k/own")
+    town = {"district": "Königswinter", "zip": "53639"}
+    offers = {
+        "own": _feed_offer(source="kleinanzeigen", url="https://k/own", same_as=["copy"], **town),
+        "copy": _feed_offer(url="https://i/copy", **town),
+        "lookalike": _feed_offer(url="https://i/other", **town),
+    }
+    assert track.match(home, offers) == ["copy", "own"]
+    offers["own"]["active"] = False
+    assert track.status(home, offers, {"keys": ["copy", "own"]})["status"] == "listed"

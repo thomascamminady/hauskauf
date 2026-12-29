@@ -690,57 +690,73 @@
  "pech-kottenforst": {
   "status": "listed",
   "price": 479000,
-  "price_since": "2026-11-15",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-29",
-  "source": "kleinanzeigen",
+  "source": "sz",
   "sources": [
-   "kleinanzeigen"
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.kleinanzeigen.de/s-anzeige/efh-in-ruhiger-lage-in-wachtberg-pech/3513878875-208-1662",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/provisionsfreies-einfamilienhaus-in-ruhiger-lage-in-wachtberg-pech-H56JY7",
   "keys": [
-   "kleinanzeigen:3513878875"
+   "immowelt:39b73274-15cb-4e08-84fa-4b1d6e85ae5c",
+   "kleinanzeigen:3513878875",
+   "sz:H56JY7"
   ]
  },
  "villip-two-family": {
   "status": "listed",
   "price": 445000,
-  "price_since": "2026-11-15",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-29",
-  "source": "kleinanzeigen",
+  "source": "sz",
   "sources": [
-   "kleinanzeigen"
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-ruhiges-zwei-oder-einfamilienhaus-bezugsfrei-ab-01-02-2027-/3532842768-208-1662",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/grosszuegiges-ruhiges-zwei-oder-einfamilienhaus-bezugsfrei-ab-01-02-2027-H5YH6W",
   "keys": [
-   "kleinanzeigen:3532842768"
+   "immowelt:77f73f32-6d9e-4bb7-b85c-b6ceef555eb8",
+   "kleinanzeigen:3532842768",
+   "sz:H5YH6W"
   ]
  },
  "niederbachem-renovated": {
   "status": "listed",
   "price": 649000,
-  "price_since": "2026-11-29",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-29",
-  "source": "kleinanzeigen",
+  "source": "sz",
   "sources": [
-   "kleinanzeigen"
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.kleinanzeigen.de/s-anzeige/kernsaniertes-einfamilienhaus-mit-6-zimmern-in-niederbachem/3424425708-208-1662",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/kernsaniertes-einfamilienhaus-mit-6-zimmern-in-niederbachem-GXCJBT",
   "keys": [
-   "kleinanzeigen:3424425708"
+   "immowelt:10b4762f-2f44-4017-a4cd-976d4d12bf58",
+   "kleinanzeigen:3424425708",
+   "sz:GXCJBT"
   ]
  },
  "niederbachem-1992": {
   "status": "listed",
   "price": 570000,
-  "price_since": "2026-11-29",
+  "price_since": "2026-12-27",
   "last_seen": "2026-12-29",
-  "source": "kleinanzeigen",
+  "source": "sz",
   "sources": [
-   "kleinanzeigen"
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
   ],
-  "url": "https://www.kleinanzeigen.de/s-anzeige/geraeumiges-zuhause-am-fusse-des-rodderberges/3539118483-208-1662",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/geraeumiges-zuhause-am-fusse-des-rodderberges-H695HT",
   "keys": [
-   "kleinanzeigen:3539118483"
+   "immowelt:cb5dba6c-4406-4d77-9945-8a81a341d349",
+   "kleinanzeigen:3539118483",
+   "sz:H695HT"
   ]
  },
  "wachtberg-three-units": {
@@ -805,6 +821,98 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegiges-gepflegtes-zweifamilienhaus-mit-garage-und-saunahaus-am-bach-in-wachtberg-kuerrighoven/3522695557-208-1662",
   "keys": [
    "kleinanzeigen:3522695557"
+  ]
+ },
+ "eudenbach-2004": {
+  "status": "listed",
+  "price": 499000,
+  "price_since": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "source": "immowelt",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
+  ],
+  "url": "https://www.immowelt.de/expose/9f1ec0c3-a937-4b9f-bf7c-05b2920bf2b7",
+  "keys": [
+   "immowelt:9f1ec0c3-a937-4b9f-bf7c-05b2920bf2b7",
+   "kleinanzeigen:3456033823",
+   "sz:GZ94XG"
+  ]
+ },
+ "ersdorf-1994": {
+  "status": "listed",
+  "price": 489000,
+  "price_since": "2026-12-28",
+  "last_seen": "2026-12-29",
+  "source": "immowelt",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
+  ],
+  "url": "https://www.immowelt.de/expose/955c7be2-b033-4d00-b822-c64627f6e562",
+  "keys": [
+   "immowelt:955c7be2-b033-4d00-b822-c64627f6e562",
+   "kleinanzeigen:3609017662",
+   "sz:HBQ488"
+  ]
+ },
+ "graefenhohn-2001": {
+  "status": "listed",
+  "price": 599000,
+  "price_since": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "source": "immowelt",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
+  ],
+  "url": "https://www.immowelt.de/expose/78799859-ce52-4b2f-bfa0-a6b3c3f33ff1",
+  "keys": [
+   "immowelt:78799859-ce52-4b2f-bfa0-a6b3c3f33ff1",
+   "kleinanzeigen:3502368186",
+   "sz:H49F9V"
+  ]
+ },
+ "aegidienberg-1994": {
+  "status": "listed",
+  "price": 590000,
+  "price_since": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "source": "immowelt",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
+  ],
+  "url": "https://www.immowelt.de/expose/804bea76-61eb-4e9e-bac9-3a5402947e30",
+  "keys": [
+   "immowelt:804bea76-61eb-4e9e-bac9-3a5402947e30",
+   "kleinanzeigen:3605600141",
+   "sz:HB9Z7M"
+  ]
+ },
+ "altenrath-two-units": {
+  "status": "listed",
+  "price": 629000,
+  "price_since": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "source": "immowelt",
+  "sources": [
+   "immowelt",
+   "kleinanzeigen",
+   "sz"
+  ],
+  "url": "https://www.immowelt.de/expose/0d65a3c3-b466-4e5b-908d-614aaeb2892e",
+  "keys": [
+   "immowelt:0d65a3c3-b466-4e5b-908d-614aaeb2892e",
+   "immowelt:15090ba4-2e50-4b9b-9095-81185da60c90",
+   "kleinanzeigen:3539517538",
+   "sz:H52G4T",
+   "sz:H5H5LH"
   ]
  }
 }

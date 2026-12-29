@@ -255,7 +255,7 @@ def write_csv(data: dict[str, Any], path: Path) -> None:
             w.writerow({**row, **data["model"].get(row["id"], {})})
 
 
-def main(out: str = "overview.html", private_model: str | None = None, updated: str = "27 Dec 2026") -> None:
+def main(out: str = "overview.html", private_model: str | None = None, updated: str = "29 Dec 2026") -> None:
     """Render the page. A private model file adds personal columns; never publish that output."""
     pm = ROOT / private_model if private_model else None
     data = payload(pm, updated)

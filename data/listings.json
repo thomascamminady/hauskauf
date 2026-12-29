@@ -3704,5 +3704,399 @@
     "why": "Stream next to the plot; oil heating; tenant until February 2027"
    }
   }
+ },
+ {
+  "id": "eudenbach-2004",
+  "category": "shortlist",
+  "type": "house",
+  "title": "2004 house with garden-level studio",
+  "district": "Königswinter-Eudenbach",
+  "area_note": "Village at the edge of the Siebengebirge; shops and schools in Oberpleis",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/efh-mit-garage-gartenhaus-garten-terrasse-und-balkon-in-koenigswinter-eudenbach/3456033823-208-1686",
+  "asking": 499000,
+  "extras": "Garage + parking spaces",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 126,
+  "plot_m2": 543,
+  "rooms": 6,
+  "bedrooms": "4",
+  "baths": "2 + guest WC",
+  "built": "2004",
+  "heating": "Gas (2004)",
+  "energy": "Class C",
+  "service_charge": null,
+  "availability": "Not stated",
+  "highlights": [
+   "41 m² garden-level studio with kitchenette, wood stove and its own entrance",
+   "Shower room and sauna next to the studio",
+   "Garden with terrace, greenhouse and shed"
+  ],
+  "risks": [
+   "Gas heating from 2004; €10k assumed",
+   "The studio isn't counted as living area",
+   "Bus only"
+  ],
+  "checks": [
+   "May the studio be used as living space?",
+   "Travel time at rush hour",
+   "Age and service record of the heating"
+  ],
+  "verdict": "Young house, real garden and a near-separate guest studio for under €500k; the distance is the price.",
+  "price_history": [],
+  "first_seen": "2026-12-29",
+  "lat": 50.687,
+  "lon": 7.338,
+  "short": "Eudenbach 2004 house",
+  "features": {
+   "guests": {
+    "s": 4.5,
+    "why": "Garden-level studio with kitchenette, shower room next to it and its own entrance"
+   },
+   "office": {
+    "s": 4.5,
+    "why": "Ground-floor room for an office, guests in the studio"
+   },
+   "garden": {
+    "s": 5,
+    "why": "543 m² plot with terrace, greenhouse and covered lounge"
+   },
+   "stepfree": {
+    "s": 2.5,
+    "why": "Living area, one room and WC on the ground floor; full baths up and down a floor"
+   },
+   "condition": {
+    "s": 4,
+    "why": "2004, class C, well kept; heating from 2004"
+   },
+   "quiet": {
+    "s": 4,
+    "why": "Village of about 1,000 people"
+   },
+   "location": {
+    "s": 2.5,
+    "why": "Beyond the Siebengebirge, well outside Bonn"
+   },
+   "risk": {
+    "s": 4,
+    "why": "No major works mentioned; heating is getting old"
+   }
+  }
+ },
+ {
+  "id": "ersdorf-1994",
+  "category": "shortlist",
+  "type": "house",
+  "title": "1994 house beside the apple orchards",
+  "district": "Meckenheim-Ersdorf",
+  "area_note": "Beside the orchards; primary school and doctors in the village",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/familienfreundliches-teilsaniertes-efh-in-ruhiger-lage-von-meckenheim/3609017662-208-1684",
+  "asking": 489000,
+  "extras": "Garage + parking spaces",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 145,
+  "plot_m2": 594,
+  "rooms": 5,
+  "bedrooms": "4",
+  "baths": "2",
+  "built": "1994 (extended 2003)",
+  "heating": "Gas (2018)",
+  "energy": "Class C",
+  "service_charge": null,
+  "availability": "By arrangement",
+  "highlights": [
+   "11 kWp solar panels with battery (2023)",
+   "Conservatory, fireplace and underfloor heating in the living area",
+   "Full bathroom and an extra room on the ground floor"
+  ],
+  "risks": [
+   "Most windows are double-glazed wooden ones from 1993; €20k assumed",
+   "Finished cellar room isn't approved as living space",
+   "Orchards next door: spraying and harvest traffic"
+  ],
+  "checks": [
+   "Condition of the windows and loft insulation",
+   "Damp in the cellar: why was a drain laid in 2003?",
+   "Heavy-rain map; damage in 2021?"
+  ],
+  "verdict": "Sensible family house with solar panels and a ground-floor guest room and bath.",
+  "price_history": [],
+  "first_seen": "2026-12-29",
+  "lat": 50.5946,
+  "lon": 7.0059,
+  "short": "Ersdorf 1994 house",
+  "features": {
+   "guests": {
+    "s": 4,
+    "why": "Ground-floor room next to a shower room"
+   },
+   "office": {
+    "s": 4,
+    "why": "Four bedrooms, plus a finished cellar room"
+   },
+   "garden": {
+    "s": 5,
+    "why": "594 m² plot, about 350 m² of it garden, with conservatory"
+   },
+   "stepfree": {
+    "s": 3.5,
+    "why": "Room and full bathroom on the ground floor"
+   },
+   "condition": {
+    "s": 4,
+    "why": "1994, class C, boiler 2018, solar 2023; old windows"
+   },
+   "quiet": {
+    "s": 4.5,
+    "why": "Quiet residential street beside orchards"
+   },
+   "location": {
+    "s": 2,
+    "why": "Village beyond Meckenheim"
+   },
+   "risk": {
+    "s": 3.5,
+    "why": "Windows due; check the cellar for damp"
+   }
+  }
+ },
+ {
+  "id": "graefenhohn-2001",
+  "category": "shortlist",
+  "type": "house",
+  "title": "2001 family house with an 800 m² garden",
+  "district": "Königswinter-Gräfenhohn",
+  "area_note": "In the Siebengebirge near Ittenbach and the A3",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/familienparadies-modernes-einfamilienhaus-in-begehrter-lage-koenigswinter/3502368186-208-1686",
+  "asking": 599000,
+  "extras": "Garage + parking space",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 155,
+  "plot_m2": 806,
+  "rooms": 6,
+  "bedrooms": "4",
+  "baths": "1 + guest WC",
+  "built": "2001",
+  "heating": "Gas (2023)",
+  "energy": "114 kWh/m²·yr (consumption, D)",
+  "service_charge": null,
+  "availability": "From 31 December 2026",
+  "highlights": [
+   "Gas heating from 2023",
+   "Large garden and terrace, balcony across the whole width",
+   "Four bedrooms upstairs"
+  ],
+  "risks": [
+   "Only one full bathroom",
+   "No cellar mentioned",
+   "Class D for a 2001 house"
+  ],
+  "checks": [
+   "Room for a shower in the guest WC or utility room?",
+   "Noise from the A3",
+   "Travel time at rush hour"
+  ],
+  "verdict": "Move-in ready with a large garden; one bathroom is the compromise.",
+  "price_history": [],
+  "first_seen": "2026-12-29",
+  "lat": 50.6872,
+  "lon": 7.2783,
+  "short": "Gräfenhohn 2001 house",
+  "features": {
+   "guests": {
+    "s": 2.5,
+    "why": "Four bedrooms, but guests share the only bathroom"
+   },
+   "office": {
+    "s": 4,
+    "why": "Four bedrooms: office and guest room both possible"
+   },
+   "garden": {
+    "s": 5,
+    "why": "806 m² plot with large terrace and lawn"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "All bedrooms and the bathroom are upstairs"
+   },
+   "condition": {
+    "s": 4.5,
+    "why": "2001, very well kept, heating 2023; class D"
+   },
+   "quiet": {
+    "s": 4,
+    "why": "Quiet area of one- and two-family houses"
+   },
+   "location": {
+    "s": 3,
+    "why": "Siebengebirge: green, near the A3"
+   },
+   "risk": {
+    "s": 4.5,
+    "why": "No major works expected"
+   }
+  }
+ },
+ {
+  "id": "aegidienberg-1994",
+  "category": "shortlist",
+  "type": "house",
+  "title": "1994 brick house on a 1,035 m² plot",
+  "district": "Bad Honnef-Aegidienberg",
+  "area_note": "Shops, doctors and primary school in the village",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/massiv-gebautes-einfamilienhaus-mit-grossem-grundstueck-und-blick-ins-gruene-in-bad-honnef-aegidienberg/3605600141-208-1629",
+  "asking": 590000,
+  "extras": "Garage + parking spaces",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 141,
+  "plot_m2": 1035,
+  "rooms": 4,
+  "bedrooms": "3 + cellar guest room",
+  "baths": "2 + guest WC",
+  "built": "1994",
+  "heating": "Gas (1994)",
+  "energy": "96 kWh/m²·yr (consumption, C)",
+  "service_charge": null,
+  "availability": "By arrangement",
+  "highlights": [
+   "1,035 m² fenced plot with covered terrace and open views",
+   "Cellar guest room with its own shower room",
+   "Underfloor heating"
+  ],
+  "risks": [
+   "Heating from 1994 needs replacing; €30k assumed",
+   "Only four rooms count as living area"
+  ],
+  "checks": [
+   "Cost of a new heating system; does a heat pump suit the underfloor heating?",
+   "Is the cellar guest room approved as living space?",
+   "Noise from the A3 and the rail line"
+  ],
+  "verdict": "Lovely plot and solid house; budget for new heating and negotiate on it.",
+  "price_history": [],
+  "first_seen": "2026-12-29",
+  "lat": 50.662,
+  "lon": 7.304,
+  "short": "Aegidienberg 1994 house",
+  "features": {
+   "guests": {
+    "s": 4,
+    "why": "Cellar guest room with its own shower room"
+   },
+   "office": {
+    "s": 3.5,
+    "why": "Three bedrooms upstairs: one can be an office"
+   },
+   "garden": {
+    "s": 5,
+    "why": "1,035 m² fenced plot with covered terrace"
+   },
+   "stepfree": {
+    "s": 2,
+    "why": "Bedrooms upstairs, guest room in the cellar"
+   },
+   "condition": {
+    "s": 3.5,
+    "why": "1994, class C; original heating"
+   },
+   "quiet": {
+    "s": 4,
+    "why": "Sought-after residential area with green views"
+   },
+   "location": {
+    "s": 2.5,
+    "why": "Village above Bad Honnef, well outside Bonn"
+   },
+   "risk": {
+    "s": 3.5,
+    "why": "Heating replacement due; otherwise solid"
+   }
+  }
+ },
+ {
+  "id": "altenrath-two-units",
+  "category": "shortlist",
+  "type": "house",
+  "title": "Two units with a landscaped garden and pool",
+  "district": "Troisdorf-Altenrath",
+  "area_note": "Between the Wahner Heide and Lohmar",
+  "portal": "Kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/besondere-naturlage-ca-192-m-zwei-wohneinheiten-pool-sauna/3539517538-208-1799",
+  "asking": 629000,
+  "extras": "2 carports + 2 parking spaces",
+  "broker_pct": 3.57,
+  "private_sale": false,
+  "size_m2": 192,
+  "plot_m2": 2924,
+  "rooms": 7,
+  "bedrooms": "4",
+  "baths": "2 + sauna shower room",
+  "built": "2001, second unit about 1972",
+  "heating": "Gas (2019)",
+  "energy": "Class A",
+  "service_charge": null,
+  "availability": "Immediately",
+  "highlights": [
+   "Separate 58 m² flat with its own entrance, kitchen and shower room",
+   "2,924 m² garden laid out by a landscape gardener",
+   "Pool, sauna and 50 m² covered terrace"
+  ],
+  "risks": [
+   "Close to Cologne/Bonn airport: aircraft noise",
+   "Large garden and pool need time and money",
+   "Living area includes part of the covered terrace"
+  ],
+  "checks": [
+   "Visit in the evening and check the flight-noise map",
+   "How much of the plot is building land?",
+   "Does the class A certificate cover both parts?"
+  ],
+  "verdict": "The best garden and guest set-up on the list, if the aircraft noise is bearable.",
+  "price_history": [],
+  "first_seen": "2026-12-29",
+  "lat": 50.8574,
+  "lon": 7.1955,
+  "short": "Altenrath two-unit house",
+  "features": {
+   "guests": {
+    "s": 5,
+    "why": "Separate 58 m² flat with its own entrance, kitchen and bath"
+   },
+   "office": {
+    "s": 5,
+    "why": "Seven rooms across two units"
+   },
+   "garden": {
+    "s": 5,
+    "why": "2,924 m² landscaped plot with pool"
+   },
+   "stepfree": {
+    "s": 4,
+    "why": "Ground-floor flat; main unit has a room and bath on the entrance level"
+   },
+   "condition": {
+    "s": 4,
+    "why": "2001 main part, gas 2019; second unit from about 1972"
+   },
+   "quiet": {
+    "s": 2,
+    "why": "Green setting, but close to Cologne/Bonn airport"
+   },
+   "location": {
+    "s": 2,
+    "why": "Between Troisdorf and Lohmar, well outside Bonn"
+   },
+   "risk": {
+    "s": 3,
+    "why": "Aircraft noise, pool upkeep and an older second unit"
+   }
+  }
  }
 ]

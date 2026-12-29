@@ -2651,6 +2651,175 @@
    },
    "hbf_km": 34.4,
    "godesberg_km": 31.9
+  },
+  "Königswinter-Eudenbach": {
+   "supermarket": null,
+   "supermarkets_1km": 0,
+   "primary_school": {
+    "m": 148,
+    "name": "Kath. Grundschule Eudenbach"
+   },
+   "secondary_school": null,
+   "kindergarten": {
+    "m": 87,
+    "name": ""
+   },
+   "kindergartens_1km": 2,
+   "pharmacy": null,
+   "doctors_1km": 0,
+   "cafes_restaurants_1km": 1,
+   "rail": null,
+   "bus_stops_500m": 6,
+   "forest": {
+    "m": 271,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 2388,
+    "name": ""
+   },
+   "hbf_km": 17.7,
+   "godesberg_km": 12.7
+  },
+  "Meckenheim-Ersdorf": {
+   "supermarket": {
+    "m": 1923,
+    "name": "Norma"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": {
+    "m": 424,
+    "name": "Katholische Grundschule Altendorf-Ersdorf"
+   },
+   "secondary_school": {
+    "m": 2059,
+    "name": "Ahrtalschule Realschule plus Altenahr"
+   },
+   "kindergarten": {
+    "m": 363,
+    "name": "Kath. KiTa St. jakobus der Ältere"
+   },
+   "kindergartens_1km": 2,
+   "pharmacy": {
+    "m": 1729,
+    "name": "Hubertus Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 2,
+   "rail": null,
+   "bus_stops_500m": 5,
+   "forest": {
+    "m": 1542,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 2007,
+    "name": "Schloss Gelsdorf"
+   },
+   "hbf_km": 16.6,
+   "godesberg_km": 14.6
+  },
+  "Königswinter-Gräfenhohn": {
+   "supermarket": {
+    "m": 1025,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": {
+    "m": 1016,
+    "name": "Katholische Grundschule Ittenbach"
+   },
+   "secondary_school": {
+    "m": 2317,
+    "name": "Gesamtschule Oberpleis"
+   },
+   "kindergarten": {
+    "m": 1032,
+    "name": "Villa Kunterbunt"
+   },
+   "kindergartens_1km": 0,
+   "pharmacy": {
+    "m": 1126,
+    "name": "Carré Apotheke"
+   },
+   "doctors_1km": 2,
+   "cafes_restaurants_1km": 1,
+   "rail": null,
+   "bus_stops_500m": 2,
+   "forest": {
+    "m": 117,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 1181,
+    "name": ""
+   },
+   "hbf_km": 13.7,
+   "godesberg_km": 8.5
+  },
+  "Bad Honnef-Aegidienberg": {
+   "supermarket": {
+    "m": 331,
+    "name": "Penny"
+   },
+   "supermarkets_1km": 1,
+   "primary_school": null,
+   "secondary_school": null,
+   "kindergarten": {
+    "m": 363,
+    "name": "Kindertagesstätte „Die Wurzelkinder”"
+   },
+   "kindergartens_1km": 1,
+   "pharmacy": {
+    "m": 114,
+    "name": "Aegidius-Apotheke"
+   },
+   "doctors_1km": 2,
+   "cafes_restaurants_1km": 4,
+   "rail": null,
+   "bus_stops_500m": 3,
+   "forest": {
+    "m": 402,
+    "name": "Wald"
+   },
+   "park": null,
+   "hbf_km": 16.5,
+   "godesberg_km": 10.6
+  },
+  "Troisdorf-Altenrath": {
+   "supermarket": {
+    "m": 2102,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": null,
+   "secondary_school": {
+    "m": 2267,
+    "name": "Gesamtschule Lohmar"
+   },
+   "kindergarten": {
+    "m": 132,
+    "name": "Städt. Kindertageseinrichtung und Familienzentrum Rübkamp"
+   },
+   "kindergartens_1km": 1,
+   "pharmacy": {
+    "m": 2171,
+    "name": "Linden-Apotheke Lohmar"
+   },
+   "doctors_1km": 0,
+   "cafes_restaurants_1km": 3,
+   "rail": null,
+   "bus_stops_500m": 4,
+   "forest": {
+    "m": 227,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 2170,
+    "name": ""
+   },
+   "hbf_km": 15.6,
+   "godesberg_km": 19.5
   }
  },
  "source": "OpenStreetMap via Overpass API (© OpenStreetMap contributors, ODbL). Distances are straight-line from the approximate district centre, read 2026-12-29."

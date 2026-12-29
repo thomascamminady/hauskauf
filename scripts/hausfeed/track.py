@@ -4,6 +4,7 @@ The hand-picked homes mostly link to ImmoScout24, which can't be fetched, but ma
 A feed offer counts as the same home when kind, living area (±1 m²) and rooms (±1) fit and it either
 - is in the same district with an asking price within 3 % of one the home is known to have had, or
 - is in the district's postcode with exactly such a price (portals disagree about district names).
+Homes in a village of a neighbouring town are followed through their linked ad and its copies only.
 While the linked ad is online, other live ads on the same portal are different homes.
 Matches are likely, not certain, and a home that's offline here may still be on ImmoScout24.
 """
@@ -13,6 +14,8 @@ from __future__ import annotations
 from collections import Counter
 from datetime import date
 from typing import Any
+
+from hausfeed.core import TOWNS
 
 Record = dict[str, Any]
 SIZE_TOLERANCE_M2 = 1.0
@@ -30,6 +33,11 @@ def _fits(home: Record, offer: Record) -> bool:
     return not (isinstance(rooms, int | float) and offer_rooms and abs(rooms - offer_rooms) > 1)
 
 
+def _feed_district(district: str | None) -> str | None:
+    """ "Wachtberg-Pech" → "Wachtberg": portals and feed only name the town, not its villages."""
+    return next((t for t in TOWNS.values() if district and district.startswith(f"{t}-")), district)
+
+
 def _prices(offer: Record) -> set[float]:
     return {p for _, p in offer.get("price_history") or [] if p} | ({offer["price"]} if offer.get("price") else set())
 
@@ -44,13 +52,19 @@ def match(home: Record, offers: dict[str, Record], known: list[str] | None = Non
     """Feed keys of the same home, including re-posts under a new id. ``known`` are matches from earlier runs."""
     if not home.get("size_m2") or not home.get("asking"):
         return []
+    district = _feed_district(home.get("district"))
     own = {k for k, o in offers.items() if o["url"] == home.get("url")}
     live_portals = {offers[k]["source"] for k in own if offers[k].get("active")}
     # While a home's own ad is online, another live ad on the same portal is a different home.
     others = {k for k, o in offers.items() if k not in own and o.get("active") and o["source"] in live_portals}
     found = own | {k for k in known or [] if k in offers and k not in others}
     candidates = {k: o for k, o in offers.items() if k not in others and _fits(home, o)}
-    zip_code = _district_zip(home.get("district"), offers)
+    if home.get("district") != district:
+        # A village home: the feed only knows the town, where similar homes at similar prices are common.
+        # So follow the ad's own copies on other portals, not everything with a similar size and price.
+        copies = {c for k in found for c in offers[k].get("same_as") or []}
+        return sorted(found | {k for k in copies if k in offers and k not in others})
+    zip_code = _district_zip(district, offers)
     while True:
         prices = {home["asking"]}.union(*(_prices(offers[k]) for k in found))
         more = set()
@@ -58,7 +72,7 @@ def match(home: Record, offers: dict[str, Record], known: list[str] | None = Non
             if k in found:
                 continue
             near = any(abs(p - q) <= PRICE_TOLERANCE * q for p in _prices(o) for q in prices)
-            same_district = o.get("district") == home.get("district")
+            same_district = o.get("district") == district
             if (same_district and near) or (zip_code and o.get("zip") == zip_code and _prices(o) & prices):
                 more.add(k)
         if not more:

@@ -410,6 +410,8 @@ let map, priceLayer, mapKind = "flat";
 function renderMap() {
   if (!window.L) { $("#map").innerHTML = '<p style="padding:20px">Map library could not be loaded (offline?).</p>'; return; }
   map = L.map("map", {scrollWheelZoom: false}).setView([50.70, 7.11], 12);
+  const at = shortlist.filter(l => l.lat != null).map(l => [l.lat, l.lon]);
+  if (at.length) map.fitBounds(at, {padding: [24, 24], animate: false});
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 18, attribution: "© OpenStreetMap contributors"}).addTo(map);
   const counts = {}; MARKERS = [];
   DATA.listings.forEach(l => {
