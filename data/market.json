@@ -650,6 +650,58 @@
   "Vilich-Müldorf": {
    "lat": 50.7567,
    "lon": 7.1442
+  },
+  "Königswinter": {
+   "lat": 50.674,
+   "lon": 7.1931
+  },
+  "Bad Honnef": {
+   "lat": 50.6449,
+   "lon": 7.2273
+  },
+  "Sankt Augustin": {
+   "lat": 50.7753,
+   "lon": 7.1896
+  },
+  "Siegburg": {
+   "lat": 50.7928,
+   "lon": 7.2071
+  },
+  "Hennef": {
+   "lat": 50.7754,
+   "lon": 7.2848
+  },
+  "Lohmar": {
+   "lat": 50.8402,
+   "lon": 7.2127
+  },
+  "Troisdorf": {
+   "lat": 50.8153,
+   "lon": 7.1593
+  },
+  "Niederkassel": {
+   "lat": 50.8137,
+   "lon": 7.0352
+  },
+  "Much": {
+   "lat": 50.9044,
+   "lon": 7.4018
+  },
+  "Neunkirchen-Seelscheid": {
+   "lat": 50.8545,
+   "lon": 7.3295
+  },
+  "Ruppichteroth": {
+   "lat": 50.8442,
+   "lon": 7.4834
+  },
+  "Eitorf": {
+   "lat": 50.771,
+   "lon": 7.4504
+  },
+  "Windeck": {
+   "lat": 50.7977,
+   "lon": 7.5746
   }
  },
  "centres": "District centres from OpenStreetMap place nodes (27 Dec 2026)"

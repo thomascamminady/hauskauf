@@ -203,7 +203,26 @@ DISTRICT_ALIASES: dict[str, str] = {
 }
 
 # Neighbouring towns covered as a whole (their villages aren't told apart).
-TOWNS: dict[str, str] = {"53343": "Wachtberg", "53347": "Alfter", "53340": "Meckenheim"}
+NEIGHBOURS: dict[str, str] = {"53343": "Wachtberg", "53347": "Alfter", "53340": "Meckenheim"}
+# The Rhein-Sieg district east of the Rhine: searched for houses only.
+EAST: dict[str, str] = {
+    "53639": "Königswinter",
+    "53604": "Bad Honnef",
+    "53757": "Sankt Augustin",
+    "53721": "Siegburg",
+    "53773": "Hennef",
+    "53797": "Lohmar",
+    "53804": "Much",
+    "53819": "Neunkirchen-Seelscheid",
+    "53809": "Ruppichteroth",
+    "53783": "Eitorf",
+    "51570": "Windeck",
+    "53840": "Troisdorf",
+    "53842": "Troisdorf",
+    "53844": "Troisdorf",
+    "53859": "Niederkassel",
+}
+TOWNS: dict[str, str] = NEIGHBOURS | EAST
 
 _STREET = re.compile(r"(stra(ß|ss)e|str\.|weg\b|allee|platz|gasse|ring\b|ufer|chaussee|\d)", re.IGNORECASE)
 

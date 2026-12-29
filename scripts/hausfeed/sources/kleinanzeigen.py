@@ -21,8 +21,24 @@ from hausfeed.core import (
 )
 
 BASE = "https://www.kleinanzeigen.de"
-# (slug, location id) – ids from /s-ort-empfehlungen.json
+# (slug, location id) – ids from the links on /s-haus-kaufen/nordrhein-westfalen/c208l928
 PLACES = {"bonn": 1038, "wachtberg": 1661, "alfter": 1630, "meckenheim": 1682}
+EAST_PLACES = {  # houses only
+    "koenigswinter": 1685,
+    "bad-honnef": 1623,
+    "sankt-augustin": 1860,
+    "siegburg": 1669,
+    "hennef": 1696,
+    "lohmar": 1687,
+    "much": 1673,
+    "neunkirchen-seelscheid": 1675,
+    "ruppichteroth": 12520,
+    "eitorf": 1689,
+    "windeck": 1495,
+    "troisdorf": 1796,
+    "niederkassel": 1671,
+}
+ALL_PLACES = PLACES | EAST_PLACES
 CATEGORIES: dict[Kind, tuple[str, int]] = {"flat": ("wohnung-kaufen", 196), "house": ("haus-kaufen", 208)}
 MAX_PAGES = 40
 PER_PAGE = 25
@@ -31,7 +47,7 @@ PER_PAGE = 25
 def search_url(kind: Kind, place: str, page: int = 1) -> str:
     slug, cat = CATEGORIES[kind]
     seite = f"seite:{page}/" if page > 1 else ""
-    return f"{BASE}/s-{slug}/{place}/{seite}c{cat}l{PLACES[place]}"
+    return f"{BASE}/s-{slug}/{place}/{seite}c{cat}l{ALL_PLACES[place]}"
 
 
 def _page_of(url: str) -> int:
@@ -44,7 +60,7 @@ class Kleinanzeigen:
     label = "Kleinanzeigen"
 
     def seeds(self) -> list[str]:
-        return [search_url(k, p) for k in CATEGORIES for p in PLACES]
+        return [search_url(k, p) for k in CATEGORIES for p in PLACES] + [search_url("house", p) for p in EAST_PLACES]
 
     def parse(self, html: str, url: str) -> Page:
         tree = LexborHTMLParser(html)
@@ -95,7 +111,7 @@ class Kleinanzeigen:
         if total and n == 1:
             last = min(MAX_PAGES, -(-int(total.group(1).replace(".", "")) // PER_PAGE))
             place = re.search(r"/s-[^/]+/([^/]+)/", url)
-            if place and place.group(1) in PLACES:
+            if place and place.group(1) in ALL_PLACES:
                 page.follow.extend(search_url(kind, place.group(1), i) for i in range(2, last + 1))
         elif not total and tree.css("article[data-adid]") and n < MAX_PAGES:
             nxt = tree.css_first(f'a[href*="/seite:{n + 1}/"]')

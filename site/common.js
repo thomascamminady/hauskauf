@@ -153,15 +153,19 @@ const QC = (() => {
   // Fit with your weights, and over how many criteria: a search result doesn't reveal all 14.
   function offerFit(o, W) { const sc = offerScores(o); return {you: weighted(sc, W), you_n: Object.values(sc).filter(x => x && x.s != null).length}; }
   const byFit = o => -(o.you || 0) + (o.you_n < 5 ? 5 : 0) + (o.price ? 0 : 2);
-  const FILTER_DEFAULTS = {q: "", kind: "", size: 100, price: 900, rooms: "", area: "", src: "", new: "", sort: "you", private: false, invest: false};
+  const FILTER_DEFAULTS = {q: "", kind: "", size: 100, price: 900, rooms: "", area: "", src: "", new: "", sort: "you", private: false, invest: false, garden: false, energy: false};
   function passes(o, S) {
     if (o.purpose && !S.invest) return false;
     if (S.kind && o.kind !== S.kind) return false;
     if (S.size !== "" && o.size_m2 != null && o.size_m2 < S.size) return false;
     if (S.price !== "" && o.price != null && o.price > S.price * 1000) return false;
     if (S.rooms !== "" && o.rooms != null && o.rooms < S.rooms) return false;
-    if (S.area === "nohh" && o.district === "Heiderhof") return false;
-    return !(S.area && S.area !== "nohh" && (o.fit ?? 0) < +S.area);
+    if (S.garden && !(o.kind === "house" && (homeRows(o)[1][1]?.s ?? 0) >= 4)) return false;
+    if (S.energy && /^[E-H]/.test(o.energy_class || "")) return false;
+    if (S.area === "nohh") return o.district !== "Heiderhof";
+    if (S.area === "near") return !o.east;
+    if (S.area === "east") return !!o.east;
+    return !(S.area && (o.fit ?? 0) < +S.area);
   }
   return {AREA_IDS, homeRows, offerFit, byFit, FILTER_DEFAULTS, passes, districtMap, rule, CRITS, BY, GROUPS, AM, districtOf, area, space, forListing, weighted, breakdownTable, label, bar, explain, m, setExamples: f => { examplesFn = f; }};
 })();

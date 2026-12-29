@@ -22,7 +22,7 @@ import fire
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from hausfeed import store, track
-from hausfeed.core import zip_area
+from hausfeed.core import EAST, zip_area
 from hausfeed.purpose import is_leasehold, purpose
 from hausfeed.repost import full_history
 
@@ -141,6 +141,9 @@ def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict
         out["fit"] = scores.get(district or "")
         out["area"] = district or zip_area(rec.get("zip"))
         out["listed_since"] = min(r.get("listed_since", r["first_seen"]) for r in mates)
+        out["east"] = rec.get("zip") in EAST
+        # Already online when this area was added to the search, so not a new offer.
+        out["baseline"] = out["east"] and out["listed_since"] <= config.get("east_since", "")
         out["also_on"] = [{"source": r["source"], "url": r["url"]} for r in mates if r["source"] != rec["source"]]
         out["reposts"] = max(r.get("reposts", 0) for r in mates)
         out["price_history"] = hist = full_history(rec)
@@ -155,7 +158,9 @@ def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict
         "updated": updated,
         "offers": offers,
         "active": len(active),
-        "new_today": sum(1 for o in active if o["listed_since"] == updated and updated > first_run),
+        "new_today": sum(
+            1 for o in active if o["listed_since"] == updated and updated > first_run and not o["baseline"]
+        ),
         "first_run": first_run,
         "fit": sum(1 for o in active if (o["fit"] or 0) >= 4 and (o["size_m2"] or 0) >= 105),
         "sources": [{"name": s, "label": SOURCE_LABELS.get(s, s)} for s in used],
@@ -163,9 +168,7 @@ def feed_payload(listings: list[dict[str, Any]], market: dict[str, Any]) -> dict
     }
 
 
-CHANGE_FIELDS = (
-    "key same_as price price_history listed_since area district size_m2 rooms plot_m2 kind title fit image purpose"
-)
+CHANGE_FIELDS = "key same_as price price_history listed_since area district size_m2 rooms plot_m2 kind title fit image purpose east baseline energy_class"
 
 
 def change_payload(feed: dict[str, Any], listings: list[dict[str, Any]]) -> dict[str, Any]:

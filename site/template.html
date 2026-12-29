@@ -785,6 +785,7 @@ function changes(win) {
   const fresh = [], prices = [], mine = [];
   for (const h of CH.homes) {
     const known = snap ? [h.key, ...(h.same_as || [])].some(k => k in snap.homes) : h.listed_since <= since || h.listed_since <= f.first_run;
+    if (h.baseline && !known) continue;
     // Not known but listed earlier: found late, not new.
     if (!known) { if (h.listed_since >= since) fresh.push(h); continue; }
     const before = (snap && snap.homes[h.key]) || priceAt(h) || h.price_history?.[0]?.[1];

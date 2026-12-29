@@ -11,7 +11,7 @@
 <body>
 <header class="top"><div class="wrap">
   <h1>Hauskauf Bonn</h1>
-  <p class="sub">Every current offer in Bonn, Wachtberg, Alfter and Meckenheim · last run <span id="updated"></span></p>
+  <p class="sub">Every current offer in Bonn, Wachtberg, Alfter and Meckenheim, plus houses in the Rhein-Sieg towns east of the Rhine · last run <span id="updated"></span></p>
 </div></header>
 <nav class="sticky"><div class="wrap">
   <span class="navtabs"><a href="overview.html" class="tab">Shortlist</a><a href="offers.html" class="tab on">All offers<span class="count" id="offers-count"></span></a></span>
@@ -27,12 +27,14 @@
       <label>Min m²<input id="f-size" type="number" step="5"></label>
       <label>Max price (€k)<input id="f-price" type="number" step="25"></label>
       <label class="adv">Min rooms<input id="f-rooms" type="number" step="1"></label>
-      <label>Area<select id="f-area"><option value="">Bonn and neighbours</option><option value="4">Preferred (fit ≥ 4)</option><option value="3">Fit ≥ 3</option><option value="nohh">All except Heiderhof</option></select></label>
+      <label>Area<select id="f-area"><option value="">Everywhere</option><option value="near">Bonn and neighbours</option><option value="east">Rhein-Sieg east (houses)</option><option value="4">Preferred (fit ≥ 4)</option><option value="3">Fit ≥ 3</option><option value="nohh">All except Heiderhof</option></select></label>
       <label class="adv">Source<select id="f-src"><option value="">All portals</option></select></label>
       <label class="adv">Seen<select id="f-new"><option value="">Any time</option><option value="1">New in latest run</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></label>
       <label>Sort<select id="f-sort">
         <option value="you">Your weights</option><option value="new">Newest first</option><option value="old">Longest on the market</option><option value="price">Price ↑</option><option value="m2">€/m² ↑</option>
         <option value="vs">Cheapest vs district</option><option value="size">Largest first</option><option value="fit">Preferred area first</option><option value="hood">Best neighbourhood</option><option value="forest">Closest to forest</option></select></label>
+      <label class="check" title="Plot from 250 m², or the title mentions a garden"><input type="checkbox" id="f-garden"> House with garden</label>
+      <label class="check" title="Homes without a stated class stay in"><input type="checkbox" id="f-energy"> Skip energy class E–H</label>
       <label class="check adv"><input type="checkbox" id="f-private"> Private sellers only</label>
       <label class="check adv"><input type="checkbox" id="f-invest"> Include let and investment property</label>
       <label class="fbtns"><span><button class="btn" id="f-more" type="button">More filters</button> <button class="btn" id="f-reset" type="button">Reset</button></span></label>
@@ -86,7 +88,7 @@ $("#updated").textContent = F.updated; $("#offers-count").textContent = F.active
 // ---------- filters (kept on this device) ----------
 const DEF = QC.FILTER_DEFAULTS;
 let S = Object.assign({}, DEF, store.get("offer-filters", {}));
-const FIELDS = {q: "f-q", kind: "f-kind", size: "f-size", price: "f-price", rooms: "f-rooms", area: "f-area", src: "f-src", new: "f-new", sort: "f-sort", private: "f-private", invest: "f-invest"};
+const FIELDS = {q: "f-q", kind: "f-kind", size: "f-size", price: "f-price", rooms: "f-rooms", area: "f-area", src: "f-src", new: "f-new", sort: "f-sort", private: "f-private", invest: "f-invest", garden: "f-garden", energy: "f-energy"};
 F.sources.forEach(s => $("#f-src").add(new Option(s.label, s.name)));
 function syncInputs() { for (const [k, id] of Object.entries(FIELDS)) { const el = $("#" + id); if (el.type === "checkbox") el.checked = S[k]; else el.value = S[k]; } }
 for (const [k, id] of Object.entries(FIELDS)) {
@@ -104,7 +106,7 @@ function visible() {
   const list = OFFERS.filter(o => {
     if (!QC.passes(o, S)) return false;
     if (S.src && !o.sources.includes(S.src)) return false;
-    if (S.new && (o.listed_since <= F.first_run || dayDiff(o.listed_since) >= +S.new)) return false;
+    if (S.new && (o.baseline || o.listed_since <= F.first_run || dayDiff(o.listed_since) >= +S.new)) return false;
     if (S.private && o.seller !== "private") return false;
     if (q && !`${o.title} ${o.area} ${o.zip ?? ""}`.toLowerCase().includes(q)) return false;
     return true;
@@ -117,7 +119,7 @@ function visible() {
 
 // ---------- cards ----------
 // Homes from the very first run may have been online for longer, hence "at least".
-const marketTxt = o => { const d = dayDiff(o.listed_since); return `On the market ${o.listed_since <= F.first_run ? "at least " : ""}${d} day${d === 1 ? "" : "s"}, since ${o.listed_since}${o.listed_since <= F.first_run ? " or earlier" : ""}`; };
+const marketTxt = o => { const start = o.baseline || o.listed_since <= F.first_run, d = dayDiff(o.listed_since); return `On the market ${start ? "at least " : ""}${d} day${d === 1 ? "" : "s"}, since ${o.listed_since}${start ? " or earlier" : ""}`; };
 const PURPOSE = {let: "Let / investment", multi: "Apartment building", commercial: "Commercial", rights: "Restricted rights"};
 function badges(o) {
   const b = [];

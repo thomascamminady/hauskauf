@@ -33,6 +33,21 @@ PLACES = {
     "alfter": "nordrhein-westfalen/alfter-53347/ad08de2258",
     "meckenheim": "nordrhein-westfalen/meckenheim-53340/ad08de2265",
 }
+EAST_PLACES = {  # houses only
+    "koenigswinter": "nordrhein-westfalen/konigswinter-53639/ad08de2263",
+    "bad-honnef": "nordrhein-westfalen/bad-honnef-53604/ad08de2259",
+    "sankt-augustin": "nordrhein-westfalen/sankt-augustin-53757/ad08de2271",
+    "siegburg": "nordrhein-westfalen/siegburg-53721/ad08de2272",
+    "hennef": "nordrhein-westfalen/hennef-sieg-53773/ad08de2262",
+    "lohmar": "nordrhein-westfalen/lohmar-53797/ad08de2264",
+    "much": "nordrhein-westfalen/much-53804/ad08de2266",
+    "neunkirchen-seelscheid": "nordrhein-westfalen/neunkirchen-seelscheid-53819/ad08de2267",
+    "ruppichteroth": "nordrhein-westfalen/ruppichteroth-53809/ad08de2270",
+    "eitorf": "nordrhein-westfalen/eitorf-53783/ad08de2261",
+    "windeck": "nordrhein-westfalen/windeck-51570/ad08de2276",
+    "troisdorf": "nordrhein-westfalen/troisdorf-53840/ad08de2274",
+    "niederkassel": "nordrhein-westfalen/niederkassel-53859/ad08de2268",
+}
 KINDS: dict[str, Kind] = {"wohnung": "flat", "haus": "house"}
 
 
@@ -63,7 +78,8 @@ class Immowelt:
     label = "Immowelt"
 
     def seeds(self) -> list[str]:
-        return [f"{BASE}/suche/kaufen/{k}/{p}" for k in KINDS for p in PLACES.values()]
+        near = [f"{BASE}/suche/kaufen/{k}/{p}" for k in KINDS for p in PLACES.values()]
+        return near + [f"{BASE}/suche/kaufen/haus/{p}" for p in EAST_PLACES.values()]
 
     def parse(self, html: str, url: str) -> Page:
         tree = LexborHTMLParser(html)

@@ -115,7 +115,7 @@ def test_merge_drops_new_builds() -> None:
 
 def test_in_area() -> None:
     assert in_area("53127") and in_area("53229") and in_area("53343")
-    assert not in_area("53757") and not in_area(None)
+    assert not in_area("51545") and not in_area(None)
 
 
 # --- Immowelt ------------------------------------------------------------------------------------
@@ -138,7 +138,7 @@ IMMOWELT = """
 </div>
 <div data-testid="serp-core-classified-card-testid">
   <a data-testid="card-mfe-covering-link-testid" href="/expose/far-away"></a>
-  <div data-testid="cardmfe-description-box-address">Sankt Augustin (53757)</div>
+  <div data-testid="cardmfe-description-box-address">Köln (51149)</div>
 </div>
 """
 
@@ -170,7 +170,7 @@ KLEINANZEIGEN = """
   <div>53175 Friesdorf</div><h2>Von privat: Maisonette</h2>
   <p>134 m² · 5 Zi.</p><p>498.000 € VB</p>
 </article></li>
-<li><article data-adid="333" data-href="/s-anzeige/weit/333-196-1"><div>53842 Troisdorf</div><p>1 €</p></article></li>
+<li><article data-adid="333" data-href="/s-anzeige/weit/333-196-1"><div>51545 Waldbröl</div><p>1 €</p></article></li>
 </ul>
 <a href="/s-wohnung-kaufen/bonn/seite:2/c196l1038">2</a>
 """
@@ -679,3 +679,13 @@ def test_track_ignores_a_lookalike_on_the_same_portal() -> None:
 def test_wanted_ads_are_dropped(title: str, kept: bool) -> None:
     config = store.load(Path(__file__).parent.parent / "data" / "feed_config.json")
     assert store.keep_record(_feed_offer(title=title), config) is kept
+
+
+def test_east_of_the_rhine_is_searched_for_houses_only() -> None:
+    assert clean_location("53773 Hennef (Sieg), Beispielweg 3") == ("53773", "Hennef")
+    assert in_area("51570") and not in_area("51545")
+    for src in (Immowelt(), Kleinanzeigen(), OhneMakler(), SzImmobilien()):
+        east = [u for u in src.seeds() if "windeck" in u]
+        assert len(east) == 1 and "haus" in east[0]
+    house = replace(_offer("1", 500_000), kind="house", zip="53773")
+    assert store.keep(house, {}) and not store.keep(replace(house, kind="flat"), {})

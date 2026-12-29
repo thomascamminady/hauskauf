@@ -2148,7 +2148,510 @@
    },
    "hbf_km": 4.3,
    "godesberg_km": 8.1
+  },
+  "Königswinter": {
+   "supermarket": {
+    "m": 107,
+    "name": "Netto City"
+   },
+   "supermarkets_1km": 1,
+   "primary_school": {
+    "m": 1502,
+    "name": "Andreasschule"
+   },
+   "secondary_school": {
+    "m": 1640,
+    "name": "Johannes-Rau-Schule"
+   },
+   "kindergarten": {
+    "m": 238,
+    "name": "Kleiner Drache"
+   },
+   "kindergartens_1km": 2,
+   "pharmacy": {
+    "m": 68,
+    "name": "Adler Apotheke"
+   },
+   "doctors_1km": 12,
+   "cafes_restaurants_1km": 28,
+   "rail": {
+    "m": 140,
+    "name": "Königswinter Fähre"
+   },
+   "bus_stops_500m": 3,
+   "forest": {
+    "m": 362,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 52,
+    "name": "Park Haus Bachem"
+   },
+   "hbf_km": 9.3,
+   "godesberg_km": 2.7
+  },
+  "Bad Honnef": {
+   "supermarket": {
+    "m": 382,
+    "name": "Netto Marken-Discount"
+   },
+   "supermarkets_1km": 2,
+   "primary_school": {
+    "m": 225,
+    "name": "Montessori-Grundschule Bad Honnef"
+   },
+   "secondary_school": {
+    "m": 418,
+    "name": "Gesamtschule St. Josef"
+   },
+   "kindergarten": {
+    "m": 198,
+    "name": "Kindergarten Zedernpark"
+   },
+   "kindergartens_1km": 6,
+   "pharmacy": {
+    "m": 95,
+    "name": "Brunnenapotheke"
+   },
+   "doctors_1km": 18,
+   "cafes_restaurants_1km": 26,
+   "rail": {
+    "m": 676,
+    "name": "Bad Honnef (Rhein)"
+   },
+   "bus_stops_500m": 11,
+   "forest": {
+    "m": 548,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 293,
+    "name": ""
+   },
+   "hbf_km": 13.3,
+   "godesberg_km": 6.5
+  },
+  "Sankt Augustin": {
+   "supermarket": {
+    "m": 300,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 4,
+   "primary_school": {
+    "m": 618,
+    "name": "Katholische Grundschule Sankt Martin"
+   },
+   "secondary_school": {
+    "m": 489,
+    "name": "Rhein-Sieg-Gymnasium"
+   },
+   "kindergarten": {
+    "m": 363,
+    "name": "Kindertageseinrichtung \"Villa Lu\""
+   },
+   "kindergartens_1km": 10,
+   "pharmacy": {
+    "m": 417,
+    "name": "Rathaus-Apotheke"
+   },
+   "doctors_1km": 13,
+   "cafes_restaurants_1km": 16,
+   "rail": {
+    "m": 200,
+    "name": "Sankt Augustin Zentrum/Hochschule Bonn-Rhein-Sieg"
+   },
+   "bus_stops_500m": 11,
+   "forest": {
+    "m": 655,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 134,
+    "name": ""
+   },
+   "hbf_km": 8.1,
+   "godesberg_km": 10.4
+  },
+  "Siegburg": {
+   "supermarket": {
+    "m": 361,
+    "name": "NATURATA"
+   },
+   "supermarkets_1km": 9,
+   "primary_school": {
+    "m": 433,
+    "name": "GGS Siegburg Deichhaus-Zange"
+   },
+   "secondary_school": {
+    "m": 529,
+    "name": "Gymnasium Siegburg Alleestraße"
+   },
+   "kindergarten": {
+    "m": 345,
+    "name": "Kindertagesstätte Rabennest"
+   },
+   "kindergartens_1km": 7,
+   "pharmacy": {
+    "m": 277,
+    "name": "Apotheke am Europaplatz"
+   },
+   "doctors_1km": 15,
+   "cafes_restaurants_1km": 41,
+   "rail": {
+    "m": 292,
+    "name": "Siegburg Bahnhof"
+   },
+   "bus_stops_500m": 8,
+   "forest": {
+    "m": 645,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 255,
+    "name": ""
+   },
+   "hbf_km": 10.3,
+   "godesberg_km": 12.6
+  },
+  "Hennef": {
+   "supermarket": {
+    "m": 120,
+    "name": "HIT"
+   },
+   "supermarkets_1km": 5,
+   "primary_school": {
+    "m": 630,
+    "name": "Gemeinschaftsgrundschule Gartenstraße"
+   },
+   "secondary_school": {
+    "m": 677,
+    "name": "Gesamtschule Hennef-West (Neubau)"
+   },
+   "kindergarten": {
+    "m": 307,
+    "name": "Städt. Kindergarten Siegpiraten"
+   },
+   "kindergartens_1km": 12,
+   "pharmacy": {
+    "m": 53,
+    "name": "Adler-Apotheke"
+   },
+   "doctors_1km": 28,
+   "cafes_restaurants_1km": 18,
+   "rail": {
+    "m": 237,
+    "name": "Hennef (Sieg)"
+   },
+   "bus_stops_500m": 9,
+   "forest": {
+    "m": 315,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 368,
+    "name": ""
+   },
+   "hbf_km": 14.1,
+   "godesberg_km": 13.5
+  },
+  "Lohmar": {
+   "supermarket": {
+    "m": 105,
+    "name": "Edeka Klein-Hessling"
+   },
+   "supermarkets_1km": 4,
+   "primary_school": null,
+   "secondary_school": {
+    "m": 563,
+    "name": "Gesamtschule Lohmar"
+   },
+   "kindergarten": {
+    "m": 396,
+    "name": "Ev. Kindergarten"
+   },
+   "kindergartens_1km": 4,
+   "pharmacy": {
+    "m": 110,
+    "name": "Linden-Apotheke Lohmar"
+   },
+   "doctors_1km": 3,
+   "cafes_restaurants_1km": 10,
+   "rail": null,
+   "bus_stops_500m": 9,
+   "forest": {
+    "m": 303,
+    "name": "Lohmarer Wald"
+   },
+   "park": {
+    "m": 53,
+    "name": ""
+   },
+   "hbf_km": 14.5,
+   "godesberg_km": 17.8
+  },
+  "Troisdorf": {
+   "supermarket": {
+    "m": 153,
+    "name": "Joyway Asiamarkt"
+   },
+   "supermarkets_1km": 5,
+   "primary_school": {
+    "m": 143,
+    "name": "Katholische Grundschule Schloßstraße"
+   },
+   "secondary_school": {
+    "m": 435,
+    "name": "Städt. Realschule Am Heimbach"
+   },
+   "kindergarten": {
+    "m": 349,
+    "name": "Kath. Kindertagesstätte St. Hippolytus"
+   },
+   "kindergartens_1km": 6,
+   "pharmacy": {
+    "m": 105,
+    "name": "Alfred Nobel Apotheke"
+   },
+   "doctors_1km": 30,
+   "cafes_restaurants_1km": 34,
+   "rail": {
+    "m": 721,
+    "name": "Troisdorf"
+   },
+   "bus_stops_500m": 12,
+   "forest": {
+    "m": 554,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 235,
+    "name": ""
+   },
+   "hbf_km": 10.2,
+   "godesberg_km": 14.6
+  },
+  "Niederkassel": {
+   "supermarket": {
+    "m": 131,
+    "name": "Biomarkt Niederkassel"
+   },
+   "supermarkets_1km": 2,
+   "primary_school": {
+    "m": 377,
+    "name": "Gemeinschaftsgrundschule Niederkassel"
+   },
+   "secondary_school": null,
+   "kindergarten": {
+    "m": 651,
+    "name": "Förderverein KiTa Weidenstrasse"
+   },
+   "kindergartens_1km": 4,
+   "pharmacy": {
+    "m": 208,
+    "name": "Post-Apotheke"
+   },
+   "doctors_1km": 2,
+   "cafes_restaurants_1km": 8,
+   "rail": {
+    "m": 2055,
+    "name": "Urfeld"
+   },
+   "bus_stops_500m": 6,
+   "forest": {
+    "m": 183,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 1416,
+    "name": ""
+   },
+   "hbf_km": 10.1,
+   "godesberg_km": 16.8
+  },
+  "Much": {
+   "supermarket": {
+    "m": 367,
+    "name": "Penny"
+   },
+   "supermarkets_1km": 4,
+   "primary_school": {
+    "m": 526,
+    "name": "Grundschule Much"
+   },
+   "secondary_school": {
+    "m": 247,
+    "name": "Gesamtschule Much"
+   },
+   "kindergarten": {
+    "m": 594,
+    "name": ""
+   },
+   "kindergartens_1km": 3,
+   "pharmacy": {
+    "m": 183,
+    "name": "Bergische Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 7,
+   "rail": null,
+   "bus_stops_500m": 12,
+   "forest": {
+    "m": 485,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 458,
+    "name": ""
+   },
+   "hbf_km": 28.7,
+   "godesberg_km": 29.9
+  },
+  "Neunkirchen-Seelscheid": {
+   "supermarket": {
+    "m": 1216,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": {
+    "m": 1151,
+    "name": "Ritter Göttscheid Grundschule"
+   },
+   "secondary_school": {
+    "m": 1210,
+    "name": "Gesamtschule Neunkirchen"
+   },
+   "kindergarten": {
+    "m": 1147,
+    "name": "Aktion Kindergarten"
+   },
+   "kindergartens_1km": 0,
+   "pharmacy": {
+    "m": 1331,
+    "name": "Rathaus Apotheke"
+   },
+   "doctors_1km": 0,
+   "cafes_restaurants_1km": 0,
+   "rail": null,
+   "bus_stops_500m": 0,
+   "forest": {
+    "m": 76,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 2239,
+    "name": "Bicester Park"
+   },
+   "hbf_km": 21.3,
+   "godesberg_km": 22.5
+  },
+  "Ruppichteroth": {
+   "supermarket": {
+    "m": 55,
+    "name": "Aldi Süd"
+   },
+   "supermarkets_1km": 5,
+   "primary_school": null,
+   "secondary_school": null,
+   "kindergarten": {
+    "m": 382,
+    "name": ""
+   },
+   "kindergartens_1km": 1,
+   "pharmacy": {
+    "m": 218,
+    "name": "Bröltal-Apotheke"
+   },
+   "doctors_1km": 1,
+   "cafes_restaurants_1km": 2,
+   "rail": null,
+   "bus_stops_500m": 7,
+   "forest": {
+    "m": 376,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 83,
+    "name": ""
+   },
+   "hbf_km": 29.9,
+   "godesberg_km": 29.0
+  },
+  "Eitorf": {
+   "supermarket": {
+    "m": 82,
+    "name": "REWE am besten Petz"
+   },
+   "supermarkets_1km": 7,
+   "primary_school": {
+    "m": 154,
+    "name": "Mosaikschule Eitorf"
+   },
+   "secondary_school": {
+    "m": 492,
+    "name": "Siegtal Gymnasium Eitorf"
+   },
+   "kindergarten": {
+    "m": 228,
+    "name": "Kichererbse"
+   },
+   "kindergartens_1km": 3,
+   "pharmacy": {
+    "m": 63,
+    "name": "Markt-Apotheke"
+   },
+   "doctors_1km": 4,
+   "cafes_restaurants_1km": 20,
+   "rail": {
+    "m": 350,
+    "name": "Eitorf"
+   },
+   "bus_stops_500m": 18,
+   "forest": {
+    "m": 695,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 68,
+    "name": ""
+   },
+   "hbf_km": 25.2,
+   "godesberg_km": 22.7
+  },
+  "Windeck": {
+   "supermarket": {
+    "m": 1026,
+    "name": "Netto Marken-Discount"
+   },
+   "supermarkets_1km": 0,
+   "primary_school": null,
+   "secondary_school": null,
+   "kindergarten": {
+    "m": 1035,
+    "name": "Siegpiraten"
+   },
+   "kindergartens_1km": 0,
+   "pharmacy": {
+    "m": 1230,
+    "name": "St. Laurentius-Apotheke"
+   },
+   "doctors_1km": 0,
+   "cafes_restaurants_1km": 0,
+   "rail": {
+    "m": 1617,
+    "name": "Schladern (Sieg)"
+   },
+   "bus_stops_500m": 2,
+   "forest": {
+    "m": 70,
+    "name": "Wald"
+   },
+   "park": {
+    "m": 1094,
+    "name": ""
+   },
+   "hbf_km": 34.4,
+   "godesberg_km": 31.9
   }
  },
- "source": "OpenStreetMap via Overpass API (© OpenStreetMap contributors, ODbL). Distances are straight-line from the approximate district centre, read 2026-12-27."
+ "source": "OpenStreetMap via Overpass API (© OpenStreetMap contributors, ODbL). Distances are straight-line from the approximate district centre, read 2026-12-29."
 }

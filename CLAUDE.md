@@ -57,7 +57,8 @@ from `private/` into tracked files, commit messages, issues or PR descriptions.
 - **Only available homes are shown** (owner's rule). Offline and sold homes aren't sent to the pages. The feed decides this
   automatically; for homes it can't see (ImmoScout24, broker sites) set `"offline"` or `"online": "YYYY-MM-DD"` in
   `listings.json` (`online` counts for 14 days). Homes that can't be confirmed aren't shown at all.
-- **Area:** Bonn, Wachtberg, Alfter, Meckenheim. To add a town: `core.TOWNS` (postcode), the place lists in all adapters,
+- **Area:** Bonn, Wachtberg, Alfter, Meckenheim, plus houses only in the Rhein-Sieg towns east of the Rhine (`core.EAST`, `EAST_PLACES`
+  in the adapters; offers online when the area was added carry `baseline` and never count as new). To add a town: `core.TOWNS` (postcode), the place lists in all adapters,
   `location_score` in `feed_config.json`, a centre in `data/market.json`, then `uv run scripts/amenities.py`.
 - **SZ Immobilienmarkt** republishes other portals' ads (mostly Immowelt): foreclosures and prefab catalogues are dropped,
   copies whose original is gone are hidden (`store.hide_stale_copies`).

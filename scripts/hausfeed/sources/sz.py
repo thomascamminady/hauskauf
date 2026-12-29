@@ -23,6 +23,21 @@ from hausfeed.core import (
 
 BASE = "https://immobilienmarkt.sueddeutsche.de"
 PLACES = ("bonn", "wachtberg", "alfter", "meckenheim")
+EAST_PLACES = (
+    "koenigswinter",
+    "bad-honnef",
+    "sankt-augustin",
+    "siegburg",
+    "hennef-sieg",
+    "lohmar",
+    "much",
+    "neunkirchen-seelscheid",
+    "ruppichteroth",
+    "eitorf",
+    "windeck",
+    "troisdorf",
+    "niederkassel",
+)  # houses only
 SLUGS: dict[Kind, str] = {"flat": "wohnung", "house": "haus"}
 MAX_PAGES = 40
 # Foreclosure directories sell access to auction data; the price is a court valuation, not an asking price.
@@ -50,7 +65,8 @@ class SzImmobilien:
     label = "SZ Immobilienmarkt"
 
     def seeds(self) -> list[str]:
-        return [f"{BASE}/suche/kaufen-{s}-in-{p}" for s in SLUGS.values() for p in PLACES]
+        near = [f"{BASE}/suche/kaufen-{s}-in-{p}" for s in SLUGS.values() for p in PLACES]
+        return near + [f"{BASE}/suche/kaufen-haus-in-{p}" for p in EAST_PLACES]
 
     def parse(self, html: str, url: str) -> Page:
         tree = LexborHTMLParser(html)

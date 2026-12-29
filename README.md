@@ -4,7 +4,8 @@ A personal research tool for buying a home in Bonn (around Ippendorf, the Kotten
 listings, cost analysis, rankings, district price levels, a map and calculators, all in one standalone page.
 
 **Open the pages:** `overview.html` (shortlist, model, calculators) and `offers.html` (every current offer in Bonn
-and Wachtberg from Immowelt, Kleinanzeigen and ohne-makler.net, refreshed every other day with photos, price changes and a
+and its neighbours, plus houses in the Rhein-Sieg towns east of the Rhine, from Immowelt, Kleinanzeigen, ohne-makler.net
+and SZ Immobilienmarkt, refreshed every other day with photos, price changes and a
 preview), or the GitHub Pages site.
 
 ## What's inside

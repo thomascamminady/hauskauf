@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-from hausfeed.core import Offer, is_catalogue_price, is_new_build
+from hausfeed.core import EAST, Offer, is_catalogue_price, is_new_build
 from hausfeed.fetch import CrawlResult
 from hausfeed.repost import link_reposts
 
@@ -38,6 +38,8 @@ def save(feed: FeedDict, path: Path) -> None:
 
 def keep(offer: Offer, config: dict[str, Any]) -> bool:
     """Apply the coarse filters from data/feed_config.json (the page filters further)."""
+    if offer.kind == "flat" and offer.zip in EAST:
+        return False
     if offer.size_m2 is not None and offer.size_m2 < config.get("min_size_m2", 0):
         return False
     if offer.price is not None and offer.price > config.get("max_price", 10**9):

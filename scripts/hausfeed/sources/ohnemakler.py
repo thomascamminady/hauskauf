@@ -11,6 +11,21 @@ from hausfeed.core import Kind, Offer, Page, clean_location, in_area, is_new_bui
 
 BASE = "https://www.ohne-makler.net"
 PLACES = ["bonn", "wachtberg", "alfter", "meckenheim"]
+EAST_PLACES = (
+    "konigswinter",
+    "bad-honnef",
+    "sankt-augustin",
+    "siegburg",
+    "hennef-sieg",
+    "lohmar",
+    "much",
+    "neunkirchen-seelscheid",
+    "ruppichteroth",
+    "eitorf",
+    "windeck",
+    "troisdorf",
+    "niederkassel",
+)  # houses only
 SLUGS: dict[Kind, str] = {"flat": "wohnung-kaufen", "house": "haus-kaufen"}
 MAX_PAGES = 15
 
@@ -38,7 +53,8 @@ class OhneMakler:
     label = "ohne-makler"
 
     def seeds(self) -> list[str]:
-        return [f"{BASE}/immobilien/{SLUGS[k]}/nordrhein-westfalen/{p}/" for k in SLUGS for p in PLACES]
+        near = [f"{BASE}/immobilien/{SLUGS[k]}/nordrhein-westfalen/{p}/" for k in SLUGS for p in PLACES]
+        return near + [f"{BASE}/immobilien/haus-kaufen/nordrhein-westfalen/{p}/" for p in EAST_PLACES]
 
     def parse(self, html: str, url: str) -> Page:
         tree = LexborHTMLParser(html)

@@ -33,9 +33,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def main(
     sources: str | tuple[str, ...] = "",
-    max_requests: int = 150,
+    max_requests: int = 450,
     delay: float = 2.0,
-    budget: float = 600.0,
+    budget: float = 1500.0,
     dry_run: bool = False,
     feed: str = "data/feed.json",
 ) -> None:
