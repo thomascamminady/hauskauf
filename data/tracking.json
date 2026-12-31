@@ -309,18 +309,19 @@
  "mehlem-200": {
   "status": "listed",
   "price": 475000,
-  "price_since": "2026-12-27",
+  "price_since": "2026-12-31",
   "last_seen": "2026-12-31",
-  "source": "sz",
+  "source": "immowelt",
   "sources": [
    "immowelt",
    "kleinanzeigen",
    "sz"
   ],
-  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/6-zimmer-wohnung-mit-panoramablick-modernisierungspotenzial-option-auf-2-wohneinheiten-H7SWPP",
+  "url": "https://www.immowelt.de/expose/7537e9d3-ab31-4b2c-b90c-db712b598589",
   "keys": [
    "immowelt:08fba197-3666-460b-beff-00ce599407f7",
    "immowelt:15f762e6-f11d-4124-8d96-6a7e5da9baa1",
+   "immowelt:7537e9d3-ab31-4b2c-b90c-db712b598589",
    "kleinanzeigen:3568048601",
    "sz:H7SWPP",
    "sz:H9PMDB"
@@ -333,7 +334,7 @@
   "status": "listed",
   "price": 598000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -435,7 +436,7 @@
   "status": "listed",
   "price": 498000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -468,7 +469,7 @@
   "status": "listed",
   "price": 679000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -502,7 +503,7 @@
   "status": "listed",
   "price": 430000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -536,7 +537,7 @@
   "status": "listed",
   "price": 648000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "source": "immowelt",
   "sources": [
    "immowelt"
@@ -597,7 +598,7 @@
   "status": "listed",
   "price": 540000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "source": "sz",
   "sources": [
    "ohnemakler",
@@ -691,15 +692,13 @@
  "pech-kottenforst": {
   "status": "listed",
   "price": 479000,
-  "price_since": "2026-12-27",
+  "price_since": "2026-11-15",
   "last_seen": "2026-12-31",
-  "source": "sz",
+  "source": "kleinanzeigen",
   "sources": [
-   "immowelt",
-   "kleinanzeigen",
-   "sz"
+   "kleinanzeigen"
   ],
-  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/provisionsfreies-einfamilienhaus-in-ruhiger-lage-in-wachtberg-pech-H56JY7",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/efh-in-ruhiger-lage-in-wachtberg-pech/3513878875-208-1662",
   "keys": [
    "immowelt:39b73274-15cb-4e08-84fa-4b1d6e85ae5c",
    "kleinanzeigen:3513878875",
