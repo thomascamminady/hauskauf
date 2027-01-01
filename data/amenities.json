@@ -181,7 +181,7 @@
     "m": 64,
     "name": "Sebastian-Apotheke"
    },
-   "doctors_1km": 14,
+   "doctors_1km": 15,
    "cafes_restaurants_1km": 44,
    "rail": {
     "m": 1028,
@@ -304,7 +304,7 @@
     "m": 13,
     "name": "Münster-Apotheke"
    },
-   "doctors_1km": 70,
+   "doctors_1km": 69,
    "cafes_restaurants_1km": 200,
    "rail": {
     "m": 313,
@@ -345,7 +345,7 @@
     "m": 308,
     "name": "Beethoven-Apotheke"
    },
-   "doctors_1km": 31,
+   "doctors_1km": 32,
    "cafes_restaurants_1km": 79,
    "rail": {
     "m": 709,
@@ -755,7 +755,7 @@
     "m": 444,
     "name": "Robert-Koch-Apotheke"
    },
-   "doctors_1km": 16,
+   "doctors_1km": 15,
    "cafes_restaurants_1km": 48,
    "rail": {
     "m": 540,
@@ -796,7 +796,7 @@
     "m": 55,
     "name": "Turm-Apotheke"
    },
-   "doctors_1km": 4,
+   "doctors_1km": 3,
    "cafes_restaurants_1km": 13,
    "rail": {
     "m": 1106,
@@ -2822,5 +2822,5 @@
    "godesberg_km": 19.5
   }
  },
- "source": "OpenStreetMap via Overpass API (© OpenStreetMap contributors, ODbL). Distances are straight-line from the approximate district centre, read 2026-12-29."
+ "source": "OpenStreetMap via Overpass API (© OpenStreetMap contributors, ODbL). Distances are straight-line from the approximate district centre, read 2027-01-01."
 }

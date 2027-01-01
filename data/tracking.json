@@ -334,7 +334,7 @@
   "status": "listed",
   "price": 598000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -436,7 +436,7 @@
   "status": "listed",
   "price": 498000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -469,7 +469,7 @@
   "status": "listed",
   "price": 679000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -503,7 +503,7 @@
   "status": "listed",
   "price": 430000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "source": "sz",
   "sources": [
    "immowelt",
@@ -537,7 +537,7 @@
   "status": "listed",
   "price": 648000,
   "price_since": "2026-11-15",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "source": "immowelt",
   "sources": [
    "immowelt"
@@ -598,7 +598,7 @@
   "status": "listed",
   "price": 540000,
   "price_since": "2026-12-27",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "source": "sz",
   "sources": [
    "ohnemakler",
@@ -844,19 +844,20 @@
  "ersdorf-1994": {
   "status": "listed",
   "price": 489000,
-  "price_since": "2026-12-28",
+  "price_since": "2027-01-01",
   "last_seen": "2027-01-01",
-  "source": "immowelt",
+  "source": "sz",
   "sources": [
    "immowelt",
    "kleinanzeigen",
    "sz"
   ],
-  "url": "https://www.immowelt.de/expose/955c7be2-b033-4d00-b822-c64627f6e562",
+  "url": "https://immobilienmarkt.sueddeutsche.de/immobilien/familienfreundliches-teilsaniertes-efh-in-ruhiger-lage-von-meckenheim-HBVRC2",
   "keys": [
    "immowelt:955c7be2-b033-4d00-b822-c64627f6e562",
    "kleinanzeigen:3609017662",
-   "sz:HBQ488"
+   "sz:HBQ488",
+   "sz:HBVRC2"
   ]
  },
  "graefenhohn-2001": {
